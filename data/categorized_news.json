@@ -1,38 +1,37 @@
 {
   "headline": [
     {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-11-26 18:37",
-      "summary": "",
-      "title_en": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "title_vi": "Ra mắt bảng điều khiển benchmark llama.cpp cho AMD Ryzen và Radeon"
-    }
-  ],
-  "product": [
-    {
-      "title": "LG công bố cơ cấu tổ chức mới và tập trung vào mảng robot, AI",
-      "link": "https://genk.vn/lg-cong-bo-co-cau-to-chuc-moi-va-tap-trung-vao-mang-robot-ai-165261127163049152.chn",
-      "source": "GenK",
+      "title": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt",
+      "link": "https://thanhnien.vn/tron-4-nam-chatgpt-ra-doi-co-12-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat-185261129074720162.htm",
+      "source": "Thanh Niên",
       "lang": "vi",
-      "pub_date": "2026-11-27 16:30",
-      "summary": "LG tái cấu trúc bộ máy quản lý, mở rộng các đơn vị kinh doanh robot, làm mát trung tâm dữ liệu AI và công nghệ xe cộ, đồng thời bổ nhiệm 44 lãnh đạo cho năm 2027.",
-      "title_en": "LG announces new organizational structure and focuses on robotics, AI",
-      "title_vi": "LG công bố cơ cấu tổ chức mới và tập trung vào mảng robot, AI"
+      "pub_date": "2026-11-29 08:25",
+      "summary": "ChatGPT từng gây cú sốc cách đây 4 năm, mỗi tuần ứng dụng vẫn có 1,2 tỉ người dùng nhưng vị thế dẫn đầu đang bị đe dọa bởi AI Claude.",
+      "title_en": "4 years since ChatGPT's launch: 1.2 billion users but now being overtaken by Claude",
+      "title_vi": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt"
     },
     {
-      "title": "Nothing ra mắt tai nghe biết \"ghi chép hộ\", họp hành hay trò chuyện đều có AI lo!",
-      "link": "https://genk.vn/nothing-ra-mat-tai-nghe-biet-ghi-chep-ho-hop-hanh-hay-tro-chuyen-deu-co-ai-lo-165261126171549043.chn",
-      "source": "GenK",
+      "title": "Hai công ty AI lớn nhất thế giới OpenAI và Anthropic đang cạnh tranh ra sao?",
+      "link": "https://thanhnien.vn/hai-cong-ty-ai-lon-nhat-the-gioi-openai-va-anthropic-dang-canh-tranh-ra-sao-185261129065045169.htm",
+      "source": "Thanh Niên",
       "lang": "vi",
-      "pub_date": "2026-11-27 09:39",
-      "summary": "Nothing vừa công bố Ear (note), mẫu tai nghe tích hợp AI có khả năng ghi âm, chuyển giọng nói thành văn bản và tóm tắt nội dung các cuộc hội thoại, dự kiến ra mắt ngày 8/12.",
-      "title_en": "Nothing launches earbuds that can \"take notes for you\", AI handles meetings and conversations!",
-      "title_vi": "Nothing ra mắt tai nghe biết \"ghi chép hộ\", họp hành hay trò chuyện đều có AI lo!"
+      "pub_date": "2026-11-29 07:23",
+      "summary": "OpenAI mở ra kỷ nguyên AI agent với ChatGPT nhưng sau đó bị startup ra đời sau 6 năm là Anthropic vượt mặt với AI Claude.",
+      "title_en": "How are the world's two largest AI companies OpenAI and Anthropic competing?",
+      "title_vi": "Hai công ty AI lớn nhất thế giới OpenAI và Anthropic đang cạnh tranh ra sao?"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-11-29 03:45",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_vi": "Anthropic phủ nhận việc Claude 'được huấn luyện để phá hoại công việc'"
     }
   ],
+  "product": [],
   "funding": [],
   "research": [
     {
@@ -43,20 +42,40 @@
       "pub_date": "2026-11-28 02:16",
       "summary": "AI is collapsing centuries of math and science research into days — is The Singularity upon us? VentureBeat",
       "title_en": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "title_vi": "AI đang nén hàng thế kỷ nghiên cứu toán học và khoa học xuống còn vài ngày — Kỷ nguyên Điểm kỳ dị đã đến?"
-    },
-    {
-      "title": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "link": "https://www.london.edu/think/ai-bubble-about-to-burst",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-27 09:44",
-      "summary": "Article URL: https://www.london.edu/think/ai-bubble-about-to-burst Comments URL: https://news.ycombinator.com/item?id=50662153 Points: 38 # Comments: 24",
-      "title_en": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "title_vi": "Nghiên cứu AI mới cho thấy bong bóng AI sắp vỡ và dự kiến sụp đổ thị trường nghiêm trọng"
+      "title_vi": "AI đang rút ngắn hàng thế kỷ nghiên cứu toán học và khoa học xuống còn vài ngày — liệu Điểm Kỳ Dị có đang đến gần?"
     }
   ],
   "industry": [
+    {
+      "title": "OpenAI kiện ngược Apple, tố ép nhà cung cấp và lấy bí mật thiết bị",
+      "link": "https://genk.vn/openai-kien-nguoc-apple-to-ep-nha-cung-cap-va-lay-bi-mat-thiet-bi-165261128204651581.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-28 20:50",
+      "summary": "Đơn phản tố nộp ngày 27/11 cáo buộc Apple gây sức ép lên nhà cung cấp chung và lấy bí mật thiết bị của OpenAI, trong vụ kiện bắt đầu từ tháng 7.",
+      "title_en": "OpenAI countersues Apple, accusing it of pressuring vendors and stealing device secrets",
+      "title_vi": "OpenAI kiện ngược Apple, tố ép nhà cung cấp và lấy bí mật thiết bị"
+    },
+    {
+      "title": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại",
+      "link": "https://vnexpress.net/openai-kien-nguoc-apple-danh-cap-bi-mat-thuong-mai-5150060.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-11-28 19:46",
+      "summary": "OpenAI đệ đơn kiện lên tòa án liên bang California, cáo buộc Apple có hành vi kinh doanh bất hợp pháp, gây thiệt hại và cạnh tranh không công bằng.",
+      "title_en": "OpenAI countersues Apple for stealing trade secrets",
+      "title_vi": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại"
+    },
+    {
+      "title": "Apple bị OpenAI kiện ngược trong vụ đánh cắp bí mật thương mại",
+      "link": "https://thanhnien.vn/apple-bi-openai-kien-nguoc-trong-vu-danh-cap-bi-mat-thuong-mai-185261128154925953.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-11-28 17:56",
+      "summary": "Apple từng kiện OpenAI với cáo buộc đánh cắp bí mật thương mại nhưng giờ công ty mẹ ChatGPT lại đâm đơn kiện ngược lại nhà sản xuất iPhone, khiến vụ tranh chấp trở nên phức tạp hơn.",
+      "title_en": "Apple is countersued by OpenAI over trade secret theft",
+      "title_vi": "Apple bị OpenAI kiện ngược trong vụ đánh cắp bí mật thương mại"
+    },
     {
       "title": "Cơn khát GPU AI có dấu hiệu hạ nhiệt, công ty của ông Elon Musk giảm giá thuê chip NVIDIA tới 35%",
       "link": "https://genk.vn/con-khat-gpu-ai-co-dau-hieu-ha-nhiet-cong-ty-cua-ong-elon-musk-giam-gia-thue-chip-nvidia-toi-35-165261128093345874.chn",
@@ -64,110 +83,90 @@
       "lang": "vi",
       "pub_date": "2026-11-28 10:33",
       "summary": "Trước đó, ông Elon Musk nhiều lần còn cho biết nhu cầu thuê công suất tính toán vượt xa nguồn cung và vì vậy rất tự tin với kế hoạch mở rộng trung tâm dữ liệu AI của SpaceX.",
-      "title_en": "AI GPU thirst shows signs of cooling, Elon Musk's company cuts NVIDIA chip rental prices by up to 35%",
+      "title_en": "AI GPU thirst shows signs of cooling, Elon Musk's company slashes NVIDIA chip rental prices by up to 35%",
       "title_vi": "Cơn khát GPU AI có dấu hiệu hạ nhiệt, công ty của ông Elon Musk giảm giá thuê chip NVIDIA tới 35%"
-    },
-    {
-      "title": "The US Government Is Under AI Cyberattack",
-      "link": "https://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-27 04:26",
-      "summary": "Article URL: https://www.forbes.com/sites/the-wiretap/2026/11/25/us-government-under-ai-cyberattack Comments URL: https://news.ycombinator.com/item?id=50660004 Points: 24 # Comments: 3",
-      "title_en": "The US Government Is Under AI Cyberattack",
-      "title_vi": "Chính phủ Mỹ đang bị tấn công mạng bởi AI"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-27 03:03",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "title_en": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "title_vi": "Nvidia tạm dừng xuất xưởng chip sang Đông Nam Á"
     }
   ],
   "other": [
     {
-      "title": "Sunspring và cú tát vào nỗi sợ biên kịch AI: Khi kịch bản vô nghĩa lại tôn vinh bản lĩnh đạo diễn",
-      "link": "https://genk.vn/sunspring-va-cu-tat-vao-noi-so-bien-kich-ai-khi-kich-ban-vo-nghia-lai-ton-vinh-ban-linh-dao-dien-165261128103553184.chn",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-11-29 01:54",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
+      "title_en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "title_vi": "Samsung đang thử nghiệm tính năng thay đổi góc chụp của những bức ảnh bạn đã chụp"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-11-29 00:46",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title_vi": "Đơn kiện ngược mới của OpenAI cáo buộc Apple 'gây áp lực trái phép lên các nhà cung cấp'"
+    },
+    {
+      "title": "If AI takes every job who will buy things?",
+      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-11-28 23:09",
+      "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 54 # Comments: 166",
+      "title_en": "If AI takes every job who will buy things?",
+      "title_vi": "Nếu AI đảm nhận mọi công việc, ai sẽ mua hàng?"
+    },
+    {
+      "title": "AI Isn't That Dangerous",
+      "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-11-28 21:42",
+      "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 75",
+      "title_en": "AI Isn't That Dangerous",
+      "title_vi": "AI Không Nguy Hiểm Đến Vậy"
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-11-28 21:09",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 109 # Comments: 85",
+      "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "title_vi": "Tại sao dừng ở Emacs? Các ứng dụng gốc mà bạn hoặc AI lập trình lại bằng Clojure trong khi chúng đang chạy"
+    },
+    {
+      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "link": "https://koppar.ai/blog/lte-modem-bring-up/",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-11-28 21:06",
+      "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 47 # Comments: 36",
+      "title_en": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "title_vi": "Modem LTE USB-C do AI thiết kế đã được chế tạo và nó thực hiện cuộc gọi"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-11-28 21:00",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "title_vi": "CEO của Sakana AI cho biết các mô hình nội địa của họ không chỉ vì an ninh quốc gia của Nhật Bản"
+    },
+    {
+      "title": "Giữa lúc nhiều dự án AI bị chê ngốn điện, nhà đồng sáng lập Tesla lại đưa AI vào làm một việc thực tế trong bãi rác",
+      "link": "https://genk.vn/giua-luc-nhieu-du-an-ai-bi-che-ngon-dien-nha-dong-sang-lap-tesla-lai-dua-ai-vao-lam-mot-viec-thuc-te-trong-bai-rac-16526112819252062.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-11-28 11:08",
-      "summary": "Rất lâu trước khi ChatGPT khiến Hollywood chao đảo, một bộ phim ngắn 8 phút mang tên Sunspring đã dùng kịch bản hoàn toàn do máy móc viết ra để lọt vào top 10 một liên hoan phim - nhưng chính đống hỗn",
-      "title_en": "Sunspring and the slap in the face of AI screenwriting fears: When a nonsensical script celebrates director's courage",
-      "title_vi": "Sunspring và cú tát vào nỗi sợ biên kịch AI: Khi kịch bản vô nghĩa lại tôn vinh bản lĩnh đạo diễn"
-    },
-    {
-      "title": "Mỹ phê duyệt kế hoạch xây trung tâm dữ liệu AI ngoài không gian",
-      "link": "https://genk.vn/my-phe-duyet-ke-hoach-xay-trung-tam-du-lieu-ai-ngoai-khong-gian-165261128092806528.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-11-28 09:28",
-      "summary": "Trước làn sóng phản đối trung tâm dữ liệu AI trên mặt đất vì tiêu tốn điện, nước, SpaceX có kế hoạch triển khai hệ thống sử dụng năng lượng mặt trời ở quỹ đạo.",
-      "title_en": "US approves plan to build AI data center in space",
-      "title_vi": "Mỹ phê duyệt kế hoạch xây trung tâm dữ liệu AI ngoài không gian"
-    },
-    {
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 08:32",
-      "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 95 # Comments: 75",
-      "title_en": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "title_vi": "Người phụ nữ bị đuổi khỏi nhà sau khi trợ lý AI của chủ nhà nói rằng cô có thể trì hoãn tiền thuê"
-    },
-    {
-      "title": "AI là cơ hội để phụ nữ 'thể hiện vai trò quan trọng'",
-      "link": "https://vnexpress.net/ai-la-co-hoi-de-phu-nu-the-hien-vai-tro-quan-trong-5149809.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-11-28 07:12",
-      "summary": "AI được đánh giá đang thu hẹp khoảng cách năng lực lãnh đạo, giúp nữ giới có thể thực hiện vai trò trước đây chủ yếu thuộc về nam giới.",
-      "title_en": "AI is an opportunity for women to 'show important roles'",
-      "title_vi": "AI là cơ hội để phụ nữ 'thể hiện vai trò quan trọng'"
-    },
-    {
-      "title": "Thần đồng Terence Tao kêu gọi chuyển sang 'toán học 2.0' vì AI",
-      "link": "https://vnexpress.net/than-dong-terence-tao-keu-goi-chuyen-sang-toan-hoc-2-0-vi-ai-5149544.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-11-28 05:00",
-      "summary": "GS Terence Tao của UCLA cho rằng những phát hiện chấn động gần đây của AI về toán học đang buộc giới nghiên cứu phải thay đổi triệt để.",
-      "title_en": "Prodigy Terence Tao calls for shift to 'mathematics 2.0' due to AI",
-      "title_vi": "Thần đồng Terence Tao kêu gọi chuyển sang 'toán học 2.0' vì AI"
-    },
-    {
-      "title": "Banks look to dump AI debt",
-      "link": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 03:56",
-      "summary": "Article URL: https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt Comments URL: https://news.ycombinator.com/item?id=50671559 Points: 30 # Comments: 5",
-      "title_en": "Banks look to dump AI debt",
-      "title_vi": "Các ngân hàng tìm cách xả nợ liên quan đến AI"
-    },
-    {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "link": "https://github.com/skeeto/prospero",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 03:23",
-      "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 43 # Comments: 9",
-      "title_en": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "title_vi": "Prospero: Công cụ lập trình AI gọn nhẹ, không cồng kềnh với ImGui"
-    },
-    {
-      "title": "I'm Scared of AI",
-      "link": "https://thesoapbox.email/archive/3",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 00:45",
-      "summary": "Article URL: https://thesoapbox.email/archive/3 Comments URL: https://news.ycombinator.com/item?id=50669561 Points: 206 # Comments: 244",
-      "title_en": "I'm Scared of AI",
-      "title_vi": "Tôi Sợ AI"
+      "pub_date": "2026-11-28 19:25",
+      "summary": "Ngày 21/11/2026, công ty tái chế Redwood Materials do nhà đồng sáng lập Tesla JB Straubel điều hành công bố vận hành dây chuyền thị giác AI có khả năng tự động phân loại hàng tấn pin phế thải mỗi giờ ",
+      "title_en": "Amid criticism of AI projects consuming electricity, Tesla co-founder puts AI to practical use in a landfill",
+      "title_vi": "Giữa lúc nhiều dự án AI bị chê ngốn điện, nhà đồng sáng lập Tesla lại đưa AI vào làm một việc thực tế trong bãi rác"
     }
   ]
 }

@@ -1,60 +1,81 @@
 {
   "headline": [
     {
-      "title": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt",
-      "link": "https://thanhnien.vn/tron-4-nam-chatgpt-ra-doi-co-12-ti-nguoi-dung-nhung-dang-bi-claude-vuot-mat-185261129074720162.htm",
-      "source": "Thanh Niên",
+      "title": "OpenAI tiết lộ tiêu chí tuyển dụng trong kỷ nguyên AI: Biết viết code chưa đủ, công ty cần những người có khả năng làm chủ sản phẩm",
+      "link": "https://genk.vn/openai-tiet-lo-tieu-chi-tuyen-dung-trong-ky-nguyen-ai-biet-viet-code-chua-du-cong-ty-can-nhung-nguoi-co-kha-nang-lam-chu-san-pham-165261130091153673.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-11-29 08:25",
-      "summary": "ChatGPT từng gây cú sốc cách đây 4 năm, mỗi tuần ứng dụng vẫn có 1,2 tỉ người dùng nhưng vị thế dẫn đầu đang bị đe dọa bởi AI Claude.",
-      "title_en": "4 years since ChatGPT's launch: 1.2 billion users but now being overtaken by Claude",
-      "title_vi": "Tròn 4 năm ChatGPT ra đời: Có 1,2 tỉ người dùng nhưng đang bị Claude vượt mặt"
+      "pub_date": "2026-11-30 09:32",
+      "summary": "Khi AI ngày càng đảm nhận nhiều công việc lập trình, OpenAI đang tìm kiếm những kỹ sư không chỉ giỏi viết code mà còn biết tự giải quyết vấn đề, có tư duy sản phẩm và khả năng đưa ra phán đoán độc lập",
+      "title_en": "OpenAI reveals hiring criteria in the AI era: Knowing how to code is not enough, the company needs people who can master products",
+      "title_vi": "OpenAI tiết lộ tiêu chí tuyển dụng trong kỷ nguyên AI: Biết viết code chưa đủ, công ty cần những người có khả năng làm chủ sản phẩm"
     },
     {
-      "title": "Hai công ty AI lớn nhất thế giới OpenAI và Anthropic đang cạnh tranh ra sao?",
-      "link": "https://thanhnien.vn/hai-cong-ty-ai-lon-nhat-the-gioi-openai-va-anthropic-dang-canh-tranh-ra-sao-185261129065045169.htm",
-      "source": "Thanh Niên",
+      "title": "Gộp chung hạn mức cá nhân và công việc, OpenAI thừa nhận người dùng ChatGPT cường độ cao sẽ sớm chạm trần",
+      "link": "https://genk.vn/gop-chung-han-muc-ca-nhan-va-cong-viec-openai-thua-nhan-nguoi-dung-chatgpt-cuong-do-cao-se-som-cham-tran-165261130072820894.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-11-29 07:23",
-      "summary": "OpenAI mở ra kỷ nguyên AI agent với ChatGPT nhưng sau đó bị startup ra đời sau 6 năm là Anthropic vượt mặt với AI Claude.",
-      "title_en": "How are the world's two largest AI companies OpenAI and Anthropic competing?",
-      "title_vi": "Hai công ty AI lớn nhất thế giới OpenAI và Anthropic đang cạnh tranh ra sao?"
+      "pub_date": "2026-11-30 08:40",
+      "summary": "Hợp nhất hai chế độ trò chuyện cá nhân và làm việc chuyên sâu vào chung một đồng hồ đếm lượt dùng, OpenAI xác nhận những khách hàng sử dụng ChatGPT nhiều nhất sẽ bị hết hạn mức nhanh hơn trước.",
+      "title_en": "Combining personal and work limits, OpenAI admits high-intensity ChatGPT users will soon hit the ceiling",
+      "title_vi": "Gộp chung hạn mức cá nhân và công việc, OpenAI thừa nhận người dùng ChatGPT cường độ cao sẽ sớm chạm trần"
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-29 03:45",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "title_vi": "Anthropic phủ nhận việc Claude 'được huấn luyện để phá hoại công việc'"
+      "title": "Điều Anthropic thừa nhận về Claude",
+      "link": "https://genk.vn/dieu-anthropic-thua-nhan-ve-claude-165261129162346717.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-29 16:54",
+      "summary": "Một số nhà sáng lập startup cho rằng chatbot này làm hỏng công việc của họ, còn Anthropic gọi đó là hiện tượng quá thận trọng.",
+      "title_en": "What Anthropic admits about Claude",
+      "title_vi": "Điều Anthropic thừa nhận về Claude"
     }
   ],
-  "product": [],
+  "product": [
+    {
+      "title": "Công ty từng hồi sinh Nokia ra mắt điện thoại mới: Cấu hình thấp, giá rẻ vẫn có AI riêng",
+      "link": "https://genk.vn/cong-ty-tung-hoi-sinh-nokia-ra-mat-dien-thoai-moi-cau-hinh-thap-gia-re-van-co-ai-rieng-165261129172333285.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-29 18:23",
+      "summary": "HMD Rise có giá mở bán khoảng 2,82 triệu đồng tại Ấn Độ, đi kèm pin 5.000mAh và trợ lý Indus AI hỗ trợ 22 ngôn ngữ của nước này.",
+      "title_en": "Company that once revived Nokia launches new phone: Low specs, cheap price yet still has its own AI",
+      "title_vi": "Công ty từng hồi sinh Nokia ra mắt điện thoại mới: Cấu hình thấp, giá rẻ vẫn có AI riêng"
+    }
+  ],
   "funding": [],
   "research": [
     {
-      "title": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTzljR0lpUmFJRENZWEoyTDdUSFZpQ0tfWmltV25tRGNCa19RekZmWmdHc1F4NnY1SjVCakNvZUpDUWxyNDFYaU8zSy13YUdscDFjR1ZuaHEwSzNwaG9hQzZoenBVUXFVNlE0cWVmX0xHalYwaFdSeENuM3F5ZHZuNHBRbURvVjFYRnc1ejE5dERxU2dDUEx3cG8yeDR0UkVqZ281alpLTG5rUGhoVkxCNVh6eTJudWF6MENPd3V4clhGVWh1YlE?oc=5",
-      "source": "VentureBeat",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "link": "https://arxiv.org/abs/2611.33896",
+      "source": "Hacker News",
       "lang": "en",
-      "pub_date": "2026-11-28 02:16",
-      "summary": "AI is collapsing centuries of math and science research into days — is The Singularity upon us? VentureBeat",
-      "title_en": "AI is collapsing centuries of math and science research into days — is The Singularity upon us?",
-      "title_vi": "AI đang rút ngắn hàng thế kỷ nghiên cứu toán học và khoa học xuống còn vài ngày — liệu Điểm Kỳ Dị có đang đến gần?"
+      "pub_date": "2026-11-30 08:08",
+      "summary": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 28 # Comments: 3",
+      "title_en": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "title_vi": "Các nhà nghiên cứu làm tăng tốc độ tạo văn bản AI lên đến 7,5 lần mà không thay đổi đầu ra"
+    },
+    {
+      "title": "Learning Smalltalk with AI after reading a 1981 paper",
+      "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-11-29 11:05",
+      "summary": "Article URL: https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html Comments URL: https://news.ycombinator.com/item?id=50684898 Points: 26 # Comments: 4",
+      "title_en": "Learning Smalltalk with AI after reading a 1981 paper",
+      "title_vi": "Học Smalltalk với AI sau khi đọc một bài báo năm 1981"
     }
   ],
   "industry": [
     {
-      "title": "OpenAI kiện ngược Apple, tố ép nhà cung cấp và lấy bí mật thiết bị",
-      "link": "https://genk.vn/openai-kien-nguoc-apple-to-ep-nha-cung-cap-va-lay-bi-mat-thiet-bi-165261128204651581.chn",
+      "title": "Để nhân vật ảo nhắn tin nhạy cảm với trẻ vị thành niên, ứng dụng chatbot AI Trung Quốc bị Apple gỡ toàn cầu",
+      "link": "https://genk.vn/de-nhan-vat-ao-nhan-tin-nhay-cam-voi-tre-vi-thanh-nien-ung-dung-chatbot-ai-trung-quoc-bi-apple-go-toan-cau-16526113007230883.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-11-28 20:50",
-      "summary": "Đơn phản tố nộp ngày 27/11 cáo buộc Apple gây sức ép lên nhà cung cấp chung và lấy bí mật thiết bị của OpenAI, trong vụ kiện bắt đầu từ tháng 7.",
-      "title_en": "OpenAI countersues Apple, accusing it of pressuring vendors and stealing device secrets",
-      "title_vi": "OpenAI kiện ngược Apple, tố ép nhà cung cấp và lấy bí mật thiết bị"
+      "pub_date": "2026-11-30 07:59",
+      "summary": "Thu hút gần 11 triệu người dùng hàng tháng nhờ các nhân vật ảo biết trò chuyện tâm tình như người yêu, ứng dụng Talkie của hãng AI Thượng Hải MiniMax vừa bị Apple xóa khỏi kho App Store trên toàn thế ",
+      "title_en": "Allowing virtual characters to send sensitive messages to minors, Chinese chatbot AI app removed globally by Apple",
+      "title_vi": "Để nhân vật ảo nhắn tin nhạy cảm với trẻ vị thành niên, ứng dụng chatbot AI Trung Quốc bị Apple gỡ toàn cầu"
     },
     {
       "title": "OpenAI kiện ngược Apple đánh cắp bí mật thương mại",
@@ -73,100 +94,90 @@
       "lang": "vi",
       "pub_date": "2026-11-28 17:56",
       "summary": "Apple từng kiện OpenAI với cáo buộc đánh cắp bí mật thương mại nhưng giờ công ty mẹ ChatGPT lại đâm đơn kiện ngược lại nhà sản xuất iPhone, khiến vụ tranh chấp trở nên phức tạp hơn.",
-      "title_en": "Apple is countersued by OpenAI over trade secret theft",
+      "title_en": "Apple sued by OpenAI in trade secret theft case",
       "title_vi": "Apple bị OpenAI kiện ngược trong vụ đánh cắp bí mật thương mại"
-    },
-    {
-      "title": "Cơn khát GPU AI có dấu hiệu hạ nhiệt, công ty của ông Elon Musk giảm giá thuê chip NVIDIA tới 35%",
-      "link": "https://genk.vn/con-khat-gpu-ai-co-dau-hieu-ha-nhiet-cong-ty-cua-ong-elon-musk-giam-gia-thue-chip-nvidia-toi-35-165261128093345874.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-11-28 10:33",
-      "summary": "Trước đó, ông Elon Musk nhiều lần còn cho biết nhu cầu thuê công suất tính toán vượt xa nguồn cung và vì vậy rất tự tin với kế hoạch mở rộng trung tâm dữ liệu AI của SpaceX.",
-      "title_en": "AI GPU thirst shows signs of cooling, Elon Musk's company slashes NVIDIA chip rental prices by up to 35%",
-      "title_vi": "Cơn khát GPU AI có dấu hiệu hạ nhiệt, công ty của ông Elon Musk giảm giá thuê chip NVIDIA tới 35%"
     }
   ],
   "other": [
     {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-11-29 01:54",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Phot",
-      "title_en": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "title_vi": "Samsung đang thử nghiệm tính năng thay đổi góc chụp của những bức ảnh bạn đã chụp"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-29 00:46",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "title_vi": "Đơn kiện ngược mới của OpenAI cáo buộc Apple 'gây áp lực trái phép lên các nhà cung cấp'"
-    },
-    {
-      "title": "If AI takes every job who will buy things?",
-      "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 23:09",
-      "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 54 # Comments: 166",
-      "title_en": "If AI takes every job who will buy things?",
-      "title_vi": "Nếu AI đảm nhận mọi công việc, ai sẽ mua hàng?"
-    },
-    {
-      "title": "AI Isn't That Dangerous",
-      "link": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 21:42",
-      "summary": "Article URL: https://www.verysane.ai/p/ai-isnt-that-dangerous Comments URL: https://news.ycombinator.com/item?id=50678186 Points: 59 # Comments: 75",
-      "title_en": "AI Isn't That Dangerous",
-      "title_vi": "AI Không Nguy Hiểm Đến Vậy"
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 21:09",
-      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 109 # Comments: 85",
-      "title_en": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "title_vi": "Tại sao dừng ở Emacs? Các ứng dụng gốc mà bạn hoặc AI lập trình lại bằng Clojure trong khi chúng đang chạy"
-    },
-    {
-      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "link": "https://koppar.ai/blog/lte-modem-bring-up/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-11-28 21:06",
-      "summary": "Article URL: https://koppar.ai/blog/lte-modem-bring-up/ Comments URL: https://news.ycombinator.com/item?id=50677822 Points: 47 # Comments: 36",
-      "title_en": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "title_vi": "Modem LTE USB-C do AI thiết kế đã được chế tạo và nó thực hiện cuộc gọi"
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-28 21:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "title_vi": "CEO của Sakana AI cho biết các mô hình nội địa của họ không chỉ vì an ninh quốc gia của Nhật Bản"
-    },
-    {
-      "title": "Giữa lúc nhiều dự án AI bị chê ngốn điện, nhà đồng sáng lập Tesla lại đưa AI vào làm một việc thực tế trong bãi rác",
-      "link": "https://genk.vn/giua-luc-nhieu-du-an-ai-bi-che-ngon-dien-nha-dong-sang-lap-tesla-lai-dua-ai-vao-lam-mot-viec-thuc-te-trong-bai-rac-16526112819252062.chn",
+      "title": "'Thần đồng AI Ấn Độ' trả lời câu hỏi khó của Tổng thống Putin",
+      "link": "https://genk.vn/than-dong-ai-an-do-tra-loi-cau-hoi-kho-cua-tong-thong-putin-165261130102631563.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-11-28 19:25",
-      "summary": "Ngày 21/11/2026, công ty tái chế Redwood Materials do nhà đồng sáng lập Tesla JB Straubel điều hành công bố vận hành dây chuyền thị giác AI có khả năng tự động phân loại hàng tấn pin phế thải mỗi giờ ",
-      "title_en": "Amid criticism of AI projects consuming electricity, Tesla co-founder puts AI to practical use in a landfill",
-      "title_vi": "Giữa lúc nhiều dự án AI bị chê ngốn điện, nhà đồng sáng lập Tesla lại đưa AI vào làm một việc thực tế trong bãi rác"
+      "pub_date": "2026-11-30 10:26",
+      "summary": "Raul John Aju, người được mệnh danh \"thần đồng AI Ấn Độ\" đã thu hút sự chú ý trong cuộc trao đổi với Tổng thống Nga Vladimir Putin về ứng dụng AI trong giáo dục.",
+      "title_en": "'Indian AI prodigy' answers difficult question from President Putin",
+      "title_vi": "'Thần đồng AI Ấn Độ' trả lời câu hỏi khó của Tổng thống Putin"
+    },
+    {
+      "title": "Bài PowerPoint do AI làm đang gây sốc khắp thế giới",
+      "link": "https://thanhnien.vn/bai-powerpoint-do-ai-lam-dang-gay-soc-khap-the-gioi-185261129165328049.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-11-30 09:54",
+      "summary": "Slide thuyết trình PowerPoint do AI Claude tạo ra đang trở thành tâm điểm trên mạng xã hội khi thu hút hơn 12,5 triệu lượt xem, khiến nhiều người tò mò về sức mạnh của mô hình mới này.",
+      "title_en": "PowerPoint presentation made by AI is shocking the world",
+      "title_vi": "Bài PowerPoint do AI làm đang gây sốc khắp thế giới"
+    },
+    {
+      "title": "AI Nga viết tiếp tiểu thuyết bị đốt dở của Gogol sau 174 năm, nhưng không phải ai cũng công nhận",
+      "link": "https://genk.vn/ai-nga-viet-tiep-tieu-thuyet-bi-dot-do-cua-gogol-sau-174-nam-nhung-khong-phai-ai-cung-cong-nhan-165261130072358367.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-30 09:12",
+      "summary": "Hơn 170 năm sau khi đại văn hào Nikolai Gogol đốt bản thảo phần tiếp theo của “Những linh hồn chết”, mô hình GigaChat của Nga đã tạo ra một phiên bản mới.",
+      "title_en": "Russian AI continues Gogol's burned novel after 174 years, but not everyone accepts it",
+      "title_vi": "AI Nga viết tiếp tiểu thuyết bị đốt dở của Gogol sau 174 năm, nhưng không phải ai cũng công nhận"
+    },
+    {
+      "title": "'Thần đồng toan học' Terence Tao kêu gọi chuyển sang Toán học 2.0 vì cố đua giải bài với AI là vô ích",
+      "link": "https://genk.vn/than-dong-toan-hoc-terence-tao-keu-goi-chuyen-sang-toan-hoc-20-vi-co-dua-giai-bai-voi-ai-la-vo-ich-16526113007305229.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-30 08:59",
+      "summary": "Trước việc các mô hình trí tuệ nhân tạo liên tiếp giải được những bài toán mở hóc búa hàng chục năm, nhà toán học đoạt giải Fields Terence Tao cảnh báo giới học giả sẽ bị tụt hậu nếu còn cố giữ cách l",
+      "title_en": "'Math prodigy' Terence Tao calls for shift to Mathematics 2.0 because competing with AI in solving problems is futile",
+      "title_vi": "'Thần đồng toan học' Terence Tao kêu gọi chuyển sang Toán học 2.0 vì cố đua giải bài với AI là vô ích"
+    },
+    {
+      "title": "SAP chuẩn bị cắt giảm ít nhất 10.000 nhân sự để tái cơ cấu AI",
+      "link": "https://genk.vn/sap-chuan-bi-cat-giam-it-nhat-10000-nhan-su-de-tai-co-cau-ai-165261130072727516.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-11-30 08:21",
+      "summary": "Tập đoàn phần mềm quản trị doanh nghiệp lớn nhất châu Âu SAP SE đang xây dựng kế hoạch cắt giảm tối thiểu 10.000 việc làm nhằm tái cấu trúc bộ máy sang mô hình ưu tiên trí tuệ nhân tạo.",
+      "title_en": "SAP prepares to cut at least 10,000 jobs for AI restructuring",
+      "title_vi": "SAP chuẩn bị cắt giảm ít nhất 10.000 nhân sự để tái cơ cấu AI"
+    },
+    {
+      "title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm1RVmF4dkFMUUNyOTZZdVkxTGwwanFWaUR4Qm5WVEFBT1lPamR5d0ZZWnBoYWlHT2tsOEJLY3VkWndvLVpPVUdXVHlmT2pNeFVaZ1ZyR04zQ0VINGxCbEpNVHd6Z2R4eFcwcWw1TE5jalJSZ3F0NFZmRG95NTgzMmZZSGJUUWlWbE5ZdTRsa09NQ0NMc2lhdGpHdlkycFZHMTNGbFlGSjFrTTUtZVo1b2lDdlAyWndSNVhxSVZmMG1qejVIQkNkb0owcmtkLWdsVHZVbDRn?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-11-30 05:00",
+      "summary": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment VentureBeat",
+      "title_en": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "title_vi": "Cách cắt giảm chi phí vận hành các tác nhân AI bằng cách dành các mô hình tiên tiến cho những nhiệm vụ đòi hỏi sự phán đoán"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-11-30 04:54",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_vi": "Từ kính áp tròng thông minh đến băng gạc thông minh, công nghệ đang tiến gần hơn đến cơ thể con người"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-11-30 04:43",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+      "title_en": "Jensen Huang scheduled to testify before Congress this week",
+      "title_vi": "Jensen Huang dự kiến sẽ ra điều trần trước Quốc hội trong tuần này"
     }
   ]
 }

@@ -1,294 +1,284 @@
 {
   "headline": [
     {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 21:35",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "title_en": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title_vi": "OpenAI ra mắt tác nhân Dots cho ChatGPT Plus"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-02 21:30",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on Ch",
+      "title_en": "OpenAI just dropped the cost of Dots by $80 a month",
+      "title_vi": "OpenAI vừa giảm giá Dots 80 đô la một tháng"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 21:00",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "title_en": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title_vi": "AWS lần đầu tiên cung cấp Anthropic Claude tại chỗ"
+    }
+  ],
+  "product": [
+    {
+      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "link": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-02 23:23",
+      "summary": "Article URL: https://www.msn.com/en-us/news/other/ar-AA2ixkub Comments URL: https://news.ycombinator.com/item?id=50731275 Points: 31 # Comments: 2",
+      "title_en": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+      "title_vi": "Các công ty an ninh mạng quá tải từ chối nạn nhân bị tấn công khi các cuộc tấn công do AI tăng vọt"
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-02 22:59",
+      "summary": "",
+      "title_en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "title_vi": "Giới thiệu MolmoWeb 2: Phát triển tác nhân web trực quan mở với học tăng cường"
+    },
+    {
+      "title": "Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone",
+      "link": "https://genk.vn/meta-ra-mat-thiet-bi-ai-bo-tui-gia-79-trieu-dong-co-5g-pin-dung-ca-ngay-va-hoat-dong-doc-lap-voi-smartphone-165261202110508987.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-02 14:04",
+      "summary": "Muse Charm là thiết bị AI kích thước nhỏ gọn của Meta, tích hợp màn hình cảm ứng, camera kép, kết nối 5G và pin đủ dùng trong 24 giờ.",
+      "title_en": "Meta launches pocket AI device priced at 7.9 million VND, with 5G, all-day battery and standalone operation",
+      "title_vi": "Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone"
+    },
+    {
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 04:31",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "title_en": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "title_vi": "SpaceX có kế hoạch phóng 19 tỷ đô la chip vào không gian mỗi năm"
+    },
+    {
+      "title": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHJOaVZ2M1RObjhTdlc4dzJ6eFJDRlRwejM2cF9rWkItMVN6bHZhVUtOZ2UycldsMWZYZXgtTVdIcTk2MkgtcG1YdkVUSmRHd3p6YXhfdFQzVVl6bTlRZmppZDExQUUtZnhpcHZZNlJ0TmxIdkdiTGhfVkdud1EwS3BSV0N6d3FoZGhPN3hWbEFvVDNJS1RONU5leUJpMTJycl9mU0JQdlBRSHEzck82ME5MN1IzemRMNkNVZVo1MG9HbmxNQXBqSG51UzNDX1RnMHVVTA?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-02 02:48",
+      "summary": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips VentureBeat",
+      "title_en": "Amazon debuts open weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips",
+      "title_vi": "Amazon ra mắt mô hình AI trọng số mở Ergo chạy tới 2.200 token mỗi giây trên chip Trainium"
+    }
+  ],
+  "funding": [
+    {
+      "title": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc1NhWjFxai1aMEdWYzE1M0xvQ3RBZDgzM1dJaVhhWmdpaVFTQ3VsdmtkZTBsNERnWWNoaHFkcDNlb2cyeWJpdEZSS0lBQXhoMmxPcTdpTmtvd2duVkg3M1RyWHViaVBXUEpxVmdwcWhqUDJtNG5lRzdIZ0RjUEpYdUNIc0g1SHhCQnp2S1pyX2toZEtzdjM1eVhzU3VVWXZ4YXFfT0N4TUJ0MmRmaDJrUTVnelJ6NE1PaFhFaFh5UVZHLXFldkdrd1EwTENqeGVhNzNIaUpZMlhQNWc0WXNWeTU0dzU?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-01 23:05",
+      "summary": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet VentureBeat",
+      "title_en": "KERNEL Raises $60M Series B Led by Lightspeed to Build the Best Infrastructure Layer for AI Agents to Use the Internet",
+      "title_vi": "KERNEL huy động 60 triệu đô la vòng B do Lightspeed dẫn đầu để xây dựng lớp hạ tầng tốt nhất cho các tác nhân AI sử dụng Internet"
+    }
+  ],
+  "research": [
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-02 04:07",
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an in",
+      "title_en": "Anthropic seemed poised to end privacy — then its research dropped",
+      "title_vi": "Anthropic dường như sắp chấm dứt quyền riêng tư — rồi nghiên cứu của họ bị rò rỉ"
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "pub_date": "2026-12-02 02:17",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "title_en": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "title_vi": "Bỏ qua sự cường điệu. Đây là ý nghĩa thực sự của bài báo mã hóa của Anthropic."
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 00:45",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "title_vi": "Amazon phát hành mô hình trọng số mở đầu tiên, Ergo, để bảo vệ 'khí thải' doanh nghiệp"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "pub_date": "2026-12-02 00:01",
+      "summary": "",
+      "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "title_vi": "CellGemma: Dự đoán phản ứng của tế bào giúp đẩy nhanh nghiên cứu ung thư"
+    },
+    {
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "source": "MIT Technology Review",
       "lang": "en",
       "pub_date": "2026-12-01 17:25",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes afte",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which com",
       "title_en": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "title_vi": "Đột phá mã hóa gây chấn động của Anthropic thực ra cũng ổn"
-    },
-    {
-      "title": "Điều Google làm khiến giá Gemini AI tăng gấp đôi",
-      "link": "https://genk.vn/dieu-google-lam-khien-gia-gemini-ai-tang-gap-doi-165261201152856816.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 15:33",
-      "summary": "Mức giá khởi điểm của Gemini 4 Carbon hết hạn từ 30/11. Từ 1/12, mô hình mạnh nhất của Google đắt gấp đôi, trong khi bảng chi phí thực tế cho thấy giá mỗi token chưa phản ánh đúng hóa đơn.",
-      "title_en": "What Google did made Gemini AI price double",
-      "title_vi": "Điều Google làm khiến giá Gemini AI tăng gấp đôi"
-    },
-    {
-      "title": "Mô hình OpenAI có thể giải mã một bí ẩn lịch sử",
-      "link": "https://vnexpress.net/mo-hinh-openai-co-the-giai-ma-mot-bi-an-lich-su-5150840.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-01 11:13",
-      "summary": "ChatGPT 6.2 Astra được sử dụng để xác định danh tính một họa sĩ vô danh, mở ra đột phá trong lĩnh vực \"không mang tính xác định\".",
-      "title_en": "OpenAI model may solve a historical mystery",
-      "title_vi": "Mô hình OpenAI có thể giải mã một bí ẩn lịch sử"
-    }
-  ],
-  "product": [
-    {
-      "title": "Hãng AI phải hoãn ra mắt mô hình AI mới vì nguy cơ này",
-      "link": "https://genk.vn/hang-ai-phai-hoan-ra-mat-mo-hinh-ai-moi-vi-nguy-co-nay-165261201155651771.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 16:59",
-      "summary": "Giám đốc điều hành Dario Amodei cho biết Anthropic lùi ít nhất 6 tuần việc huấn luyện mô hình kế tiếp và đề xuất 5 nguyên tắc để đưa việc giữ nhịp AI vào luật. Lập luận của ông dựa trên vụ hàng trăm t",
-      "title_en": "AI company delays new AI model due to this risk",
-      "title_vi": "Hãng AI phải hoãn ra mắt mô hình AI mới vì nguy cơ này"
-    },
-    {
-      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-01 00:23",
-      "summary": "Article URL: https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns Comments URL: https://news.ycombinator.com/item?id=50702803 Points: 50 # Comments: 2",
-      "title_en": "Anthropic is pausing the release of advanced AI models to improve safety",
-      "title_vi": "Anthropic tạm hoãn phát hành các mô hình AI tiên tiến để cải thiện an toàn"
-    },
-    {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-11-30 23:17",
-      "summary": "",
-      "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "title_vi": "Giới thiệu Olmicro: Các mô hình lai nhỏ gọn, hiệu quả được xây dựng công khai"
-    },
-    {
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-30 20:47",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "title_en": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "title_vi": "Amazon ra mắt Docs, Sheets và Slides tích hợp AI để cạnh tranh với Microsoft và Google"
-    },
-    {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-11-30 20:14",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Qui",
-      "title_en": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "title_vi": "Amazon ra mắt các ứng dụng văn phòng AI để cạnh tranh với Microsoft và Google"
-    }
-  ],
-  "funding": [
-    {
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-01 15:00",
-      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-      "title_en": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "title_vi": "Startup cuộn AI Aries Global nhận 500 triệu USD tài trợ không pha loãng từ General Catalyst"
-    },
-    {
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-30 21:11",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "title_en": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "title_vi": "Startup CPU thế hệ mới Nuvacore đạt định giá 2,2 tỷ USD"
-    }
-  ],
-  "research": [
-    {
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-01 15:30",
-      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "title_en": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "title_vi": "Ấn Độ dẫn đầu vòng gọi vốn 27 triệu USD của Soket sau khi các VC ngần ngại tham vọng mô hình AI"
-    },
-    {
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-01 03:09",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "title_en": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "title_vi": "Mô hình mới nhất của OpenAI phá giải một bí ẩn lịch sử. Đó là lời cảnh báo cho tương lai."
-    },
-    {
-      "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOVNicEhyaEFRTGRCTlRnM1dOci1qWDBhdk5XbzFrSTJ2SG0xR2Q3YVhzT2Zyek8tQmZYRmxhZFNVQWVndk9pXzFHUU9fWkZPeVlXWkJ3T0MzNjRHNThIbmx0VldGZXBjTVJoc05IM0ZaTklqOEFjcHZMb19aZkxiQzNpaFdoeUJUSEZ1OFVPMm5oS3VIak44X3VnaFNVQ2Ntbnh6ek1jSzR0RlhCeXZrYWxFNEJVcDlZTGE3c0tFZWpUdDliaGxlLUc5MDJVTjRyNVB4d2w5R3U2b2xjNlYyWjE1UQ?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-01 02:13",
-      "summary": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers? VentureBeat",
-      "title_en": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?",
-      "title_vi": "CEO Anthropic nói mô hình AI lớn tiếp theo sẽ bị trì hoãn 6 tuần để cải thiện an toàn: Điều này có ý nghĩa gì đối với khách hàng?"
-    },
-    {
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-01 00:22",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "title_en": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "title_vi": "Anthropic trì hoãn huấn luyện mô hình AI để giải quyết các lo ngại về an toàn và \"tự cải thiện\""
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-11-30 22:59",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "title_en": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "title_vi": "Anthropic trì hoãn mô hình AI tiếp theo khi Amodei kêu gọi luật để làm chậm biên giới"
+      "title_vi": "Đột phá mật mã gây chấn động của Anthropic thực ra khá ổn"
     }
   ],
   "industry": [
     {
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "source": "NVIDIA",
-      "lang": "en",
-      "pub_date": "2026-12-01 17:00",
-      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts inform",
-      "title_en": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "title_vi": "NVIDIA thúc đẩy mạng không dây trở thành nền tảng cho AI vật lý"
-    },
-    {
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "source": "NVIDIA",
-      "lang": "en",
-      "pub_date": "2026-12-01 17:00",
-      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping m",
-      "title_en": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "title_vi": "Hệ thống AI cục bộ của NVIDIA mang đến cho Mỹ quyền truy cập riêng tư, an toàn vào các mô hình mã nguồn mở, tác nhân và hệ điều hành chạy trên thiết bị"
-    },
-    {
-      "title": "CHÍNH SÁCH AI: Trung Quốc xây dựng khung năng lực AI cho gần 200 triệu học sinh phổ thông",
-      "link": "https://genk.vn/chinh-sach-ai-trung-quoc-xay-dung-khung-nang-luc-ai-cho-gan-200-trieu-hoc-sinh-pho-thong-165261201101737916.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 10:17",
-      "summary": "(Chinhphu.vn) - Trung Quốc đang đẩy mạnh đưa trí tuệ nhân tạo (AI) vào giáo dục phổ thông, hướng tới mục tiêu đến năm 2030, toàn bộ học sinh có kiến thức và năng lực sử dụng AI. Cùng với việc trang bị",
-      "title_en": "AI POLICY: China builds AI competency framework for nearly 200 million school students",
-      "title_vi": "CHÍNH SÁCH AI: Trung Quốc xây dựng khung năng lực AI cho gần 200 triệu học sinh phổ thông"
-    },
-    {
-      "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-      "link": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-01 04:43",
-      "summary": "Article URL: https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50706892 Poi",
-      "title_en": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
-      "title_vi": "Nvidia cho biết hơn 200 nghìn GPU sẽ được triển khai tại các địa điểm AI ở Israel vào năm 2030"
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-11-30 23:44",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "title_en": "Google backtracks on controversial AI training policy",
-      "title_vi": "Google rút lại chính sách huấn luyện AI gây tranh cãi"
+      "pub_date": "2026-12-02 23:55",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "title_en": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "title_vi": "Phiên điều trần của CEO Nvidia Jensen Huang trong một từ: Kinh hoàng"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-02 21:48",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 141 # Comments: 121",
+      "title_en": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "title_vi": "GameMaker áp dụng chính sách AI của Godot, hy vọng thiết lập sự nhất quán"
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 20:01",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "title_en": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "title_vi": "Jio của Ambani nhắm vào thị trường AI doanh nghiệp Mỹ trong liên doanh 480 triệu đô la với Accenture"
+    },
+    {
+      "title": "AI bùng nổ, vì sao nhiều doanh nghiệp Việt vẫn chưa có ý định ứng dụng?",
+      "link": "https://dantri.com.vn/cong-nghe/ai-bung-no-vi-sao-nhieu-doanh-nghiep-viet-van-chua-co-y-dinh-ung-dung-20261202151854442.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-02 16:08",
+      "summary": "(Dân trí) - Khảo sát 1.509 doanh nghiệp và tổ chức tại Việt Nam cho thấy chỉ 7,4% đã ứng dụng AI rộng rãi, trong khi 55,9% chưa có kế hoạch triển khai công nghệ này.",
+      "title_en": "AI booms, why many Vietnamese enterprises still have no intention of applying it?",
+      "title_vi": "AI bùng nổ, vì sao nhiều doanh nghiệp Việt vẫn chưa có ý định ứng dụng?"
+    },
+    {
+      "title": "NVIDIA thu nhỏ cả hệ thống xuống chỉ còn 1/3 kích thước, 108 chip AI chuẩn bị cùng SpaceX tiến vào không gian",
+      "link": "https://genk.vn/nvidia-thu-nho-ca-he-thong-xuong-chi-con-1-3-kich-thuoc-108-chip-ai-chuan-bi-cung-spacex-tien-vao-khong-gian-165261202150937272.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-02 16:05",
+      "summary": "Hệ thống Kyber Galaxy kết hợp 72 GPU Rubin và 36 CPU Vera, mở đường đưa năng lực tính toán cấp trung tâm dữ liệu lên quỹ đạo Trái Đất.",
+      "title_en": "NVIDIA shrinks the entire system to one-third the size, 108 AI chips ready to go into space with SpaceX",
+      "title_vi": "NVIDIA thu nhỏ cả hệ thống xuống chỉ còn 1/3 kích thước, 108 chip AI chuẩn bị cùng SpaceX tiến vào không gian"
     }
   ],
   "other": [
     {
-      "title": "AI bẻ khoá thành công thuật toán mã hoá phổ biến nhất: thực hư ra sao?",
-      "link": "https://genk.vn/ai-be-khoa-thanh-cong-thuat-toan-ma-hoa-pho-bien-nhat-thuc-hu-ra-sao-165261201161202271.chn",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-03 00:02",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "title_en": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "title_vi": "Các nhà máy phần mềm AI vẫn cần sự trợ giúp của con người, CEO Sonar Tariq Shaukat nói"
+    },
+    {
+      "title": "AI 'Prepping' for the Medium Term",
+      "link": "https://anil.recoil.org/notes/ai-prepping",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-02 23:04",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 84 # Comments: 76",
+      "title_en": "AI 'Prepping' for the Medium Term",
+      "title_vi": "'Chuẩn bị' AI cho trung hạn"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-02 23:00",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "title_en": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "title_vi": "Instagram trấn áp nội dung AI thực tế không tiết lộ"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-02 23:00",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI lab",
+      "title_en": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "title_vi": "Instagram cấm 'nội dung AI thực tế không gắn nhãn' khỏi đề xuất"
+    },
+    {
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-02 22:06",
+      "summary": "",
+      "title_en": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "title_vi": "EVA-Bench đa ngôn ngữ: Điểm tiếng Anh không nói lên điều gì"
+    },
+    {
+      "title": "Orvera AI Named a High Performer Across AI Agents, Voice and Contact Center QA in G2's Winter 2027 Reports",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLW45WTlIME9pRFpsRjJpcVV6bkZjY0c0azlvaDJIQzhYNEpBMU50Qm4yVFVaU294U01MaHd4c0RqZ2dtQlRUazVQdkNKNlRkdTEwdnhkY0d3bkRTcWNMS2RxUk00cWtsbGRGNTVCZUxVd2N1SFY0S3FVOWRfVE9GZlpfaVctS1h5cWhWTHczZXNCbVhaOWo4ak9YbVlZSWxOMHphTkZZUUdaejJhRHAzMHZHejk5dHJYcUFpVHJRZVZsWExFdmlFdW5SOXdROUxUNWtJ?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-02 22:00",
+      "summary": "Orvera AI Named a High Performer Across AI Agents, Voice and Contact Center QA in G2's Winter 2027 Reports VentureBeat",
+      "title_en": "Orvera AI Named a High Performer Across AI Agents, Voice and Contact Center QA in G2's Winter 2027 Reports",
+      "title_vi": "Orvera AI được vinh danh là Nhà cung cấp hiệu suất cao trong các tác nhân AI, thoại và đảm bảo chất lượng trung tâm liên lạc trong báo cáo G2 mùa đông 2027"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "link": "https://eugenrochko.com/robots",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-02 21:34",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 394 # Comments: 543",
+      "title_en": "Objections to \"AI\"",
+      "title_vi": "Phản đối \"AI\""
+    },
+    {
+      "title": "Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý",
+      "link": "https://genk.vn/amazon-tung-ergo-ai-ma-nguon-mo-1100-ty-tham-so-toc-do-den-2200-token-giay-gia-moi-la-dieu-dang-chu-y-165261202181303823.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-01 17:00",
-      "summary": "Đến hết 30/11, chưa có thừa số, thuật toán hay bài báo nào cho thấy một phòng thí nghiệm AI đã phá RSA-2048, trong khi kỷ lục phân tích công khai vẫn dừng ở 896 bit.",
-      "title_en": "AI successfully cracks the most popular encryption algorithm: What's the real story?",
-      "title_vi": "AI bẻ khoá thành công thuật toán mã hoá phổ biến nhất: thực hư ra sao?"
-    },
-    {
-      "title": "Ai đang trả tiền cho cơn khát AI?",
-      "link": "https://genk.vn/ai-dang-tra-tien-cho-con-khat-ai-165261201155221673.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 16:29",
-      "summary": "Doanh thu chip nhớ DRAM quý 3 gấp gần 5 lần cùng kỳ dù lượng bán gần như đứng yên. Phần chênh đó đang rơi vào túi người mua điện thoại, máy tính và cả cử tri ở những nơi sắp mọc trung tâm dữ liệu.",
-      "title_en": "Who is paying for the AI thirst?",
-      "title_vi": "Ai đang trả tiền cho cơn khát AI?"
-    },
-    {
-      "title": "Tranh cãi về tin đồn 'ổ khóa' bảo vệ internet RSA-2048 bị AI giải mã",
-      "link": "https://thanhnien.vn/tranh-cai-ve-tin-don-o-khoa-bao-ve-internet-rsa-2048-bi-ai-giai-ma-185261201115622461.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-01 15:04",
-      "summary": "Tỉ phú Elon Musk và một số người nói đã nghe tin về việc thuật toán mã hóa quan trọng bậc nhất của internet suốt 50 năm qua là RSA-2048 đã bị phá nhưng số khác hoài nghi, đòi bằng chứng cụ thể.",
-      "title_en": "Controversy over rumors that RSA-2048, the internet's security 'lock', has been cracked by AI",
-      "title_vi": "Tranh cãi về tin đồn 'ổ khóa' bảo vệ internet RSA-2048 bị AI giải mã"
-    },
-    {
-      "title": "Công an cảnh báo người dân xem phim ngắn AI trên Facebook, TikTok",
-      "link": "https://genk.vn/cong-an-canh-bao-nguoi-dan-xem-phim-ngan-ai-tren-facebook-tiktok-165261201115149869.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 14:00",
-      "summary": "Cơ quan công an vừa phát cảnh báo nguy cơ mất tài khoản Facebook, bị rút sạch tiền khi “Cày phim” AI, truy cập đường dẫn lạ.",
-      "title_en": "Police warn people watching AI short films on Facebook, TikTok",
-      "title_vi": "Công an cảnh báo người dân xem phim ngắn AI trên Facebook, TikTok"
-    },
-    {
-      "title": "Dead Remain và cú hích 2,4 triệu lượt xem: Khán giả không ghét phim AI, họ chỉ ghét phim dở",
-      "link": "https://genk.vn/dead-remain-va-cu-hich-24-trieu-luot-xem-khan-gia-khong-ghet-phim-ai-ho-chi-ghet-phim-do-165261201111518209.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-01 12:00",
-      "summary": "Chỉ sau 2 ngày lên sóng YouTube, tập phim AI dài hơn 23 phút mang tên Dead Remain - Chapter one: The Mist của kênh Hayden Deng đã cán mốc 2,4 triệu lượt xem. Con số biết nói này là gáo nước lạnh dội t",
-      "title_en": "Dead Remain and the 2.4 million views boost: Audiences don't hate AI films, they just hate bad films",
-      "title_vi": "Dead Remain và cú hích 2,4 triệu lượt xem: Khán giả không ghét phim AI, họ chỉ ghét phim dở"
-    },
-    {
-      "title": "Tin tặc dùng AI tấn công dồn dập, công ty an ninh mạng quá tải phải từ chối khách",
-      "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm",
-      "source": "Tuổi Trẻ",
-      "lang": "vi",
-      "pub_date": "2026-12-01 11:49",
-      "summary": "Số vụ tấn công mạng tăng mạnh trong tháng 10-2026, có doanh nghiệp ghi nhận mức tăng gấp 3 lần khi tin tặc tận dụng AI.",
-      "title_en": "Hackers use AI to attack relentlessly, cybersecurity company overloaded has to turn away customers",
-      "title_vi": "Tin tặc dùng AI tấn công dồn dập, công ty an ninh mạng quá tải phải từ chối khách"
-    },
-    {
-      "title": "Vanuatu muốn học hỏi Việt Nam về AI, công nghệ số",
-      "link": "https://vnexpress.net/vanuatu-muon-hoc-hoi-viet-nam-ve-ai-cong-nghe-so-5150895.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-01 11:25",
-      "summary": "Thủ tướng Vanuatu Jotham Napat đề xuất hai nước hợp tác nghiên cứu, phát triển hạ tầng số, đào tạo nhân lực và chia sẻ kinh nghiệm phát triển, ứng dụng AI.",
-      "title_en": "Vanuatu wants to learn from Vietnam about AI, digital technology",
-      "title_vi": "Vanuatu muốn học hỏi Việt Nam về AI, công nghệ số"
-    },
-    {
-      "title": "9 chủ đề nhạy cảm không nên hỏi ChatGPT",
-      "link": "https://thanhnien.vn/9-chu-de-nhay-cam-khong-nen-hoi-chatgpt-185261129155652663.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-01 10:30",
-      "summary": "Dù có thể giải đáp hàng tỉ câu hỏi mỗi ngày, ChatGPT vẫn dễ đưa ra thông tin sai lệch hoặc gây rủi ro bảo mật trước các chủ đề nhạy cảm.",
-      "title_en": "9 sensitive topics you shouldn't ask ChatGPT",
-      "title_vi": "9 chủ đề nhạy cảm không nên hỏi ChatGPT"
+      "pub_date": "2026-12-02 20:41",
+      "summary": "Cho dù mô hình có 1.100 tỷ tham số, nhưng với kiến trúc Mixture of Experts (MoE), AI này chỉ kích hoạt khoảng 55 tỷ tham số cho mỗi token được xử lý.",
+      "title_en": "Amazon releases Ergo, open-source AI with 1.1 trillion parameters, speeds up to 2,200 tokens per second, the price is the notable factor",
+      "title_vi": "Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý"
     }
   ]
 }

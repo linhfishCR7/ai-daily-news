@@ -1,34 +1,34 @@
 {
   "headline": [
     {
-      "title": "AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ",
-      "link": "https://genk.vn/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn",
-      "source": "GenK",
+      "title": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot",
+      "link": "https://thanhnien.vn/nguoi-dung-chatgpt-plus-da-co-the-su-dung-tro-ly-ai-ca-nhan-dot-185261206084047654.htm",
+      "source": "Thanh Niên",
       "lang": "vi",
-      "pub_date": "2026-12-05 08:21",
-      "summary": "Bài kiểm tra an ninh mạng phải mất tới 5 tháng công sức của đội ngũ chuyên gia Anh để thiết kế vừa bị mô hình GPT-6.2 Astra của OpenAI phá giải ngay lần thử đầu tiên với chi phí chỉ khoảng 1,3 triệu đ",
-      "title_en": "OpenAI's AI breaks Britain's hardest cyber exam in 5 hours with $50, surprising experts",
-      "title_vi": "AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ"
+      "pub_date": "2026-12-06 09:22",
+      "summary": "Trợ lý AI của OpenAI được thiết kế để đồng hành cùng người dùng, ghi nhớ thói quen và xử lý các nhiệm vụ dài hạn.",
+      "title_en": "ChatGPT Plus users can now use personal AI assistant Dot",
+      "title_vi": "Người dùng ChatGPT Plus đã có thể sử dụng trợ lý AI cá nhân Dot"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-05 07:14",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "title_vi": "Doanh thu hàng năm của OpenAI được báo cáo dao động ở mức 50 tỷ USD"
+      "pub_date": "2026-12-06 03:22",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_vi": "OpenAI và Anthropic cho biết lỗ hổng mật mã mới phát hiện 'không phải mối đe dọa trước mắt'"
     },
     {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
+      "title": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
+      "source": "VentureBeat",
       "lang": "en",
-      "pub_date": "2026-12-05 04:02",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "title_vi": "OpenAI đang hạn chế các đơn vị đánh giá độc lập, theo giám đốc điều hành Apollo Research"
+      "pub_date": "2026-12-06 02:50",
+      "summary": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk VentureBeat",
+      "title_en": "One confidently wrong answer can drive employees away from AI. Here’s how a VC firm built its Claude integration around that risk",
+      "title_vi": "Một câu trả lời sai đầy tự tin có thể khiến nhân viên rời bỏ AI. Đây là cách một công ty VC xây dựng tích hợp Claude để đối phó rủi ro đó"
     }
   ],
   "product": [
@@ -40,17 +40,7 @@
       "pub_date": "2026-12-05 05:07",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "title_vi": "TSMC bổ sung 100 tỷ USD cho nhà máy Arizona vì mọi người đều khát chip"
-    },
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI Blog",
-      "lang": "en",
-      "pub_date": "2026-12-04 01:00",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "title_en": "Introducing mid-conversation instructions in the Gemini API",
-      "title_vi": "Giới thiệu hướng dẫn giữa cuộc trò chuyện trong Gemini API"
+      "title_vi": "TSMC rót thêm 100 tỷ USD vào nhà máy Arizona vì ai cũng khát chip"
     }
   ],
   "funding": [
@@ -61,21 +51,21 @@
       "lang": "vi",
       "pub_date": "2026-12-04 11:00",
       "summary": "Discovery Loop, startup AI do nhà khoa học Lê Viết Quốc đồng sáng lập, huy động 1,2 tỷ USD ở vòng gọi vốn hạt giống, sau bốn tháng thành lập.",
-      "title_en": "AI startup of 'wiz' Le Viet Quoc raises $1.2 billion",
+      "title_en": "AI startup of 'genius' Le Viet Quoc raises $1.2 billion",
       "title_vi": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD"
-    },
-    {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-03 23:27",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "title_en": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "title_vi": "Aikido tăng gấp bốn lần định giá lên 4 tỷ USD, trở thành startup an ninh mạng giá trị nhất châu Âu"
     }
   ],
   "research": [
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-05 04:02",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title_vi": "OpenAI đang hạn chế các đơn vị đánh giá độc lập, giám đốc Apollo Research nói"
+    },
     {
       "title": "Ash: a leading Physical AI model built for the edge",
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -84,30 +74,30 @@
       "pub_date": "2026-12-04 22:30",
       "summary": "",
       "title_en": "Ash: a leading Physical AI model built for the edge",
-      "title_vi": "Ash: mô hình AI vật lý hàng đầu được xây dựng cho biên"
-    },
-    {
-      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-04 08:51",
-      "summary": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap VentureBeat",
-      "title_en": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "title_vi": "Chúng tôi đã thử nghiệm 9 mô hình AI tiên tiến về gỡ lỗi thực tế: Gemini 4 Neon dẫn đầu, Amazon Ergo rẻ hơn Qwen 6,5 lần, và mọi mô hình đều mắc cùng một bẫy"
-    },
-    {
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-12-03 22:55",
-      "summary": "",
-      "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "title_vi": "Molmo 3: Mang hiểu biết 3D và grounding đến mô hình ngôn ngữ-thị giác mở"
+      "title_vi": "Ash: mô hình AI Vật lý hàng đầu được xây dựng cho thiết bị biên"
     }
   ],
   "industry": [
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-05 22:34",
+      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 78 ",
+      "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "title_vi": "Tấn công mạng AI nhằm vào Chính phủ Canada khiến quốc phòng dễ bị tổn thương"
+    },
+    {
+      "title": "AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới",
+      "link": "https://genk.vn/ai-se-tao-ra-hang-trieu-viec-lam-trong-5-nam-toi-165261205133531762.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-05 14:50",
+      "summary": "VTV.vn - Số lượng việc làm ròng tạo ra trong nền kinh tế toàn cầu từ nay đến năm 2032 có thể lên tới con số 89 triệu.",
+      "title_en": "AI will create millions of jobs in the next 5 years",
+      "title_vi": "AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -116,7 +106,7 @@
       "pub_date": "2026-12-05 08:29",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title_vi": "Trong hồ sơ SEC mới, Nvidia đổ lỗi cho chính các sếp của mình khi cuộc điều tra về Huang tiếp tục"
+      "title_vi": "Trong hồ sơ mới gửi SEC, Nvidia đổ lỗi cho chính lãnh đạo khi cuộc điều tra Huang tiếp tục"
     },
     {
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -126,7 +116,7 @@
       "pub_date": "2026-12-05 01:52",
       "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
       "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "title_vi": "Lời khai của Jensen Huang đã khiến rắc rối của Nvidia trở nên lớn hơn nhiều"
+      "title_vi": "Lời khai của Jensen Huang khiến rắc rối của Nvidia trở nên lớn hơn nhiều"
     },
     {
       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -136,109 +126,89 @@
       "pub_date": "2026-12-05 01:45",
       "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came",
       "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "title_vi": "Trump đang dao động về Jensen Huang — hay là không?"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-04 07:35",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "title_vi": "Uy tín của CEO Nvidia Jensen Huang bị tổn hại tại Thượng viện"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-04 02:52",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "title_en": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "title_vi": "CEO Nvidia Jensen Huang đổ lỗi cho 'rò rỉ' chuỗi cung ứng về việc buôn lậu chip"
+      "title_vi": "Trump đang lật lọng về Jensen Huang — hay là không?"
     }
   ],
   "other": [
     {
-      "title": "Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài",
-      "link": "https://genk.vn/apple-gom-hang-chuc-toa-soan-lon-ve-cho-siri-ai-new-york-times-dung-ngoai-165261205093753119.chn",
+      "title": "Lộ diện 10 startup vào chung kết khởi nghiệp quốc gia 2026: từ ruồi lính đen ăn rác đến quán net thành siêu máy tính AI",
+      "link": "https://genk.vn/lo-dien-10-startup-vao-chung-ket-khoi-nghiep-quoc-gia-2026-tu-ruoi-linh-den-an-rac-den-quan-net-thanh-sieu-may-tinh-ai-165261205150221364.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-05 09:37",
-      "summary": "Tập đoàn Apple vừa công bố thỏa thuận hợp tác thương mại với hàng chục cơ quan báo chí quốc tế nhằm giúp trợ lý ảo Siri AI trả lời chính xác tin tức thời sự kèm đường dẫn bài gốc.",
-      "title_en": "Apple brings dozens of major newsrooms to Siri AI, New York Times stays out",
-      "title_vi": "Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài"
+      "pub_date": "2026-12-06 09:20",
+      "summary": "Ban tổ chức vừa công bố 10 đội vào chung kết Cuộc thi Tìm kiếm tài năng khởi nghiệp sáng tạo quốc gia 2026. Đêm tranh tài diễn ra vào tối 11/12 tại TECHFEST Việt Nam 2026 trên phố đi bộ quanh hồ Hoàn ",
+      "title_en": "Revealing 10 startups in the 2026 national startup finals: from black soldier flies eating trash to internet cafes becoming AI supercomputers",
+      "title_vi": "Lộ diện 10 startup vào chung kết khởi nghiệp quốc gia 2026: từ ruồi lính đen ăn rác đến quán net thành siêu máy tính AI"
     },
     {
-      "title": "Hàn Quốc mua gấp 12.000 máy dò kim loại chống thiết bị gian lận thi cử sau bê bối 'quay cóp' bằng AI",
-      "link": "https://genk.vn/han-quoc-mua-gap-12000-may-do-kim-loai-chong-thiet-bi-gian-lan-thi-cu-sau-be-boi-quay-cop-bang-ai-165261205092844688.chn",
-      "source": "GenK",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-06 05:46",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents",
+      "title_en": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "title_vi": "Không gian nghệ thuật Brooklyn hứng chỉ trích sau khi tổ chức tiệc nghỉ lễ cho Palantir"
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-06 04:20",
+      "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 169 # Com",
+      "title_en": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "title_vi": "Brazil gửi hóa đơn cho Google vì các bác sĩ AI giả mạo trên YouTube"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-06 02:49",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our",
+      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_vi": "OpenAI và Anthropic phát hiện 'điểm yếu' trong mật mã internet"
+    },
+    {
+      "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
+      "link": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
+      "source": "VnExpress",
       "lang": "vi",
-      "pub_date": "2026-12-05 09:28",
-      "summary": "Trước thực trạng hàng trăm thí sinh lén mang kính AI và camera siêu nhỏ vào phòng thi, Bộ Giáo dục Hàn Quốc vừa quyết định mua bổ sung 12.000 máy dò kim loại, mở ra làn sóng đơn hàng mới.",
-      "title_en": "South Korea urgently buys 12,000 metal detectors to combat exam cheating devices after AI 'cheating' scandal",
-      "title_vi": "Hàn Quốc mua gấp 12.000 máy dò kim loại chống thiết bị gian lận thi cử sau bê bối 'quay cóp' bằng AI"
+      "pub_date": "2026-12-06 02:00",
+      "summary": "Mô hình AI Tianji có thể đưa ra dự báo chính xác biến năng lượng gió thành nguồn điện giá rẻ dồi dào cho các trung tâm dữ liệu.",
+      "title_en": "Weather AI helps Chinese data centers cut electricity costs",
+      "title_vi": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện"
     },
     {
-      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "link": "https://offlaneai.com/",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-06 01:51",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "title_en": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_vi": "YouTube cho biết sẽ cắt các bản nhạc 'hoàn toàn do AI' khỏi chi trả đăng ký"
+    },
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
       "source": "Hacker News",
       "lang": "en",
-      "pub_date": "2026-12-05 03:58",
-      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on boa",
-      "title_en": "Show HN: AI tools that run in browser via WebGPU with no uploads",
-      "title_vi": "Show HN: Các công cụ AI chạy trong trình duyệt qua WebGPU mà không cần tải lên"
+      "pub_date": "2026-12-06 00:04",
+      "summary": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 56 # Comments: 5",
+      "title_en": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "title_vi": "Google vội thay khóa P-256 của Chrome 11 ngày trước cảnh báo mật mã AI của NSA"
     },
     {
-      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-      "source": "Ars Technica",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-05 03:37",
-      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "title_en": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-      "title_vi": "Startup robot-lính sụp đổ sau khi sa thải đồng sáng lập, trả lương trễ"
-    },
-    {
-      "title": "AI may not be a bubble. But the way we're financing it might be",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-05 03:23",
-      "summary": "Article URL: https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html Comments URL: https://news.ycombinator.com/item?id=50766296 Points: 25 # Comments: 7",
-      "title_en": "AI may not be a bubble. But the way we're financing it might be",
-      "title_vi": "AI có thể không phải bong bóng. Nhưng cách chúng ta tài trợ cho nó thì có thể"
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-05 02:48",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-      "title_en": "Ars Live: How to make sure AI benefits society",
-      "title_vi": "Ars Live: Làm thế nào để đảm bảo AI mang lại lợi ích cho xã hội"
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "link": "https://github.com/needlestack/lest-c64",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-05 02:33",
-      "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 110 # Comments: 41",
-      "title_en": "C64 3D first person game written in assembly by an LLM",
-      "title_vi": "Trò chơi góc nhìn thứ nhất 3D trên C64 được viết bằng hợp ngữ bởi một LLM"
-    },
-    {
-      "title": "Who is accountable for the acts of AI systems?",
-      "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-05 02:20",
-      "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 47 # Comments: 63",
-      "title_en": "Who is accountable for the acts of AI systems?",
-      "title_vi": "Ai chịu trách nhiệm cho các hành động của hệ thống AI?"
+      "pub_date": "2026-12-05 23:45",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "title_en": "Jensen Huang does not recall",
+      "title_vi": "Jensen Huang không nhớ"
     }
   ]
 }

@@ -1,37 +1,47 @@
 {
   "headline": [
     {
-      "title": "OpenAI và Anthropic cảnh báo nguy cơ bảo mật internet từ AI",
-      "link": "https://thanhnien.vn/openai-va-anthropic-canh-bao-nguy-co-bao-mat-internet-tu-ai-185261206214244979.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-07 10:07",
-      "summary": "Những phát hiện mới trong quá trình thử nghiệm các mô hình trí tuệ nhân tạo đang thúc đẩy các công ty công nghệ nâng cấp hệ thống mật mã.",
-      "title_en": "OpenAI and Anthropic warn of internet security risks from AI",
-      "title_vi": "OpenAI và Anthropic cảnh báo nguy cơ bảo mật internet từ AI"
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-08 01:26",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit",
+      "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title_vi": "Nvidia, Microsoft và OpenAI hợp tác kết nối các tác nhân AI"
     },
     {
-      "title": "Trả 2,25 triệu đồng mỗi tháng, người dùng Gemini vẫn bị giảm 40% hạn mức",
-      "link": "https://thanhnien.vn/tra-225-trieu-dong-moi-thang-nguoi-dung-gemini-van-bi-giam-40-han-muc-185261207000612513.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-07 08:21",
-      "summary": "Dù trả phí hằng tháng, nhiều thuê bao Gemini AI Ultra cho biết họ bị giảm đáng kể dung lượng sử dụng sau đợt đặt lại hạn mức.",
-      "title_en": "Paying 2.25 million VND per month, Gemini users still get a 40% quota cut",
-      "title_vi": "Trả 2,25 triệu đồng mỗi tháng, người dùng Gemini vẫn bị giảm 40% hạn mức"
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-07 22:47",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "title_vi": "OpenAI tìm cách bác bỏ các vụ kiện vụ xả súng trường học khi thẩm phán bác yêu cầu niêm phong các cuộc trò chuyện ChatGPT"
     },
     {
-      "title": "Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?",
-      "link": "https://genk.vn/doanh-thu-openai-khong-dat-ky-vong-nguyen-nhan-do-model-moi-165261206165458769.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-06 18:30",
-      "summary": "Theo những người am hiểu vụ việc, công ty đứng sau ChatGPT đang hụt khoảng 20% so với mục tiêu nội bộ của quý cuối năm, trong lúc các khoản cam kết hạ tầng vẫn rất lớn.",
-      "title_en": "OpenAI revenue misses expectations, due to new model?",
-      "title_vi": "Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?"
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "pub_date": "2026-12-07 18:21",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
+      "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "title_vi": "Nhà khoa học trưởng của OpenAI: “Chúng ta phải thiết lập điểm dừng”"
     }
   ],
   "product": [
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-07 21:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "title_en": "Cohere updates its open source transcription model, launches a nano version",
+      "title_vi": "Cohere cập nhật mô hình phiên âm mã nguồn mở, ra mắt phiên bản nano"
+    },
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -40,17 +50,7 @@
       "pub_date": "2026-12-07 04:42",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
       "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "title_vi": "Startup vibe-coding Anything đóng cửa ứng dụng xây dựng AI sau một năm đạt định giá 100 triệu USD"
-    },
-    {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-07 03:29",
-      "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 196 # Comments: 179",
-      "title_en": "NSA weighing restrictions on AI-powered cryptography work",
-      "title_vi": "NSA cân nhắc hạn chế công việc mật mã dùng AI"
+      "title_vi": "Startup vibe-coding Anything đóng cửa trình xây dựng ứng dụng AI một năm sau khi đạt định giá 100 triệu USD"
     },
     {
       "title": "Apple could build an App Store for AI agents",
@@ -60,20 +60,30 @@
       "pub_date": "2026-12-07 02:11",
       "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get th",
       "title_en": "Apple could build an App Store for AI agents",
-      "title_vi": "Apple có thể xây App Store cho các tác nhân AI"
-    },
-    {
-      "title": "Anh công bố 10 nguyên tắc phát triển AI",
-      "link": "https://genk.vn/anh-cong-bo-10-nguyen-tac-phat-trien-ai-165261206141317928.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-06 15:19",
-      "summary": "VTV.vn - Quỹ Ditchley của Anh công bố 10 nguyên tắc định hướng phát triển AI có trách nhiệm, nhấn mạnh yêu cầu bảo đảm an toàn, minh bạch và duy trì quyền kiểm soát của con người.",
-      "title_en": "UK publishes 10 principles for AI development",
-      "title_vi": "Anh công bố 10 nguyên tắc phát triển AI"
+      "title_vi": "Apple có thể xây dựng App Store dành cho các tác nhân AI"
     }
   ],
   "funding": [
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-07 21:09",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "title_vi": "Tesla và SpaceX hủy bỏ sáp nhập do bất đồng về định giá"
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-07 20:00",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "title_en": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "title_vi": "QIZ Security huy động 19 triệu USD vòng Series A, hứa hẹn mã hóa tốt hơn trong thời điểm lo ngại an ninh mạng"
+    },
     {
       "title": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD",
       "link": "https://vnexpress.net/startup-viet-ai-hay-goi-von-tong-cong-hon-26-trieu-usd-5152920.html",
@@ -81,33 +91,52 @@
       "lang": "vi",
       "pub_date": "2026-12-07 07:25",
       "summary": "AI Hay, startup có trụ sở tại TP HCM hoàn tất vòng gọi vốn mới, nâng tổng vốn huy động lên hơn 26 triệu USD, đặt mục tiêu phát triển ra quốc tế.",
-      "title_en": "Vietnamese startup AI Hay raises total over $26 million",
+      "title_en": "Vietnamese startup AI Hay raises over $26 million in total funding",
       "title_vi": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD"
     }
   ],
-  "research": [
+  "research": [],
+  "industry": [
     {
-      "title": "StudyBolt – Every AI study tool combined into one platform",
-      "link": "https://studybolt.ai/",
-      "source": "Hacker News",
+      "title": "VB Intelligence - Enterprise AI buyer data, every month",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcFFoOU11VUhxM2lvRzJSU1JBWjdkNFdMNkRucUwyYVhfSGdKNUFwMloySHhLSGQwSXdyb2ZncWVDdTlBc2xiZmVkTjJCd29m?oc=5",
+      "source": "VentureBeat",
       "lang": "en",
-      "pub_date": "2026-12-07 03:59",
-      "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 102 # Comments: 0",
-      "title_en": "StudyBolt – Every AI study tool combined into one platform",
-      "title_vi": "StudyBolt – Mọi công cụ học tập AI kết hợp trong một nền tảng"
+      "pub_date": "2026-12-08 04:53",
+      "summary": "VB Intelligence - Enterprise AI buyer data, every month VentureBeat",
+      "title_en": "VB Intelligence - Enterprise AI buyer data, every month",
+      "title_vi": "VB Intelligence - Dữ liệu người mua AI doanh nghiệp, mỗi tháng"
     },
     {
-      "title": "AI is to academic research what the tractor was to farming",
-      "link": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
-      "source": "Hacker News",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-06 02:11",
-      "summary": "Article URL: https://lemire.me/blog/2026/12/05/smaller-teams-will-win/ Comments URL: https://news.ycombinator.com/item?id=50776770 Points: 21 # Comments: 3",
-      "title_en": "AI is to academic research what the tractor was to farming",
-      "title_vi": "AI đối với nghiên cứu học thuật như máy kéo đối với nông nghiệp"
-    }
-  ],
-  "industry": [
+      "pub_date": "2026-12-08 04:23",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title_vi": "Thỏa thuận bí mật của Nvidia với cơ quan quản lý Bắc Kinh giúp các phòng thí nghiệm AI Trung Quốc bắt kịp"
+    },
+    {
+      "title": "Hacker khai thác lỗ hổng driver GPU NVIDIA, tấn công trung tâm dữ liệu AI quốc gia Hàn Quốc",
+      "link": "https://genk.vn/hacker-khai-thac-lo-hong-driver-gpu-nvidia-tan-cong-trung-tam-du-lieu-ai-quoc-gia-han-quoc-165261207211404637.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-07 21:14",
+      "summary": "Tuy vậy, nhà cung cấp dịch vụ cloud của Hàn Quốc chưa xác nhận việc thông tin cá nhân hay dữ liệu khách hàng bị đánh cắp trong vụ tấn công này.",
+      "title_en": "Hackers exploit NVIDIA GPU driver vulnerability, attack South Korea's national AI data center",
+      "title_vi": "Hacker khai thác lỗ hổng driver GPU NVIDIA, tấn công trung tâm dữ liệu AI quốc gia Hàn Quốc"
+    },
+    {
+      "title": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI",
+      "link": "https://tuoitre.vn/chinh-phu-my-ra-tay-kiem-soat-cac-ong-lon-ai-100261207125707333.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-07 18:10",
+      "summary": "CEO OpenAI Sam Altman tiết lộ Mỹ muốn giám sát nghiên cứu mật mã của các hãng AI.",
+      "title_en": "US government steps in to control AI giants",
+      "title_vi": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI"
+    },
     {
       "title": "How to Build AI Agents That Enterprise Teams Can Trust",
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
@@ -116,129 +145,89 @@
       "pub_date": "2026-12-07 06:00",
       "summary": "How to Build AI Agents That Enterprise Teams Can Trust VentureBeat",
       "title_en": "How to Build AI Agents That Enterprise Teams Can Trust",
-      "title_vi": "Cách xây dựng tác nhân AI mà đội ngũ doanh nghiệp có thể tin tưởng"
-    },
-    {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-07 03:29",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "title_en": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "title_vi": "Tổng chưởng lý Todd Blanche không nghĩ Nvidia phạm tội"
-    },
-    {
-      "title": "Chip AI Nvidia giá cao 'cắt cổ' trên thị trường chợ đen Trung Quốc",
-      "link": "https://thanhnien.vn/chip-ai-nvidia-gia-cao-cat-co-tren-thi-truong-cho-den-trung-quoc-185261112082421954.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-06 12:56",
-      "summary": "Lệnh cấm của Mỹ khiến nguồn cung chip AI của Nvidia tại Trung Quốc ngày càng khan hiếm và được săn lùng trên chợ đen dù giá cao ngất ngưởng.",
-      "title_en": "Nvidia AI chips sold at exorbitant prices on Chinese black market",
-      "title_vi": "Chip AI Nvidia giá cao 'cắt cổ' trên thị trường chợ đen Trung Quốc"
-    },
-    {
-      "title": "Nvidia lập nhóm tình báo truy vết chip AI",
-      "link": "https://vnexpress.net/nvidia-lap-nhom-tinh-bao-truy-vet-chip-ai-5152839.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-06 11:00",
-      "summary": "Nvidia thành lập nhóm GINS với nhiệm vụ đánh giá rủi ro an ninh quốc gia từ sản phẩm và khách hàng của công ty.",
-      "title_en": "Nvidia forms intelligence team to track AI chips",
-      "title_vi": "Nvidia lập nhóm tình báo truy vết chip AI"
-    },
-    {
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "link": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-05 22:34",
-      "summary": "Article URL: https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/ Comments URL: https://news.ycombinator.com/item?id=50774533 Points: 82 ",
-      "title_en": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "title_vi": "Tấn công mạng AI vào Chính phủ Canada khiến quốc phòng dễ bị tổn thương"
+      "title_vi": "Cách xây dựng các tác nhân AI mà các nhóm doanh nghiệp có thể tin tưởng"
     }
   ],
   "other": [
     {
-      "title": "Hồ sơ thầu 2 kỹ sư làm 2 ngày, \"đồng nghiệp AI\" làm trong 4 giờ: startup Việt 7 tháng tuổi vào chung kết khởi nghiệp quốc gia",
-      "link": "https://genk.vn/ho-so-thau-2-ky-su-lam-2-ngay-dong-nghiep-ai-lam-trong-4-gio-startup-viet-7-thang-tuoi-vao-chung-ket-khoi-nghiep-quoc-gia-165261206205042363.chn",
+      "title": "Lớp học tương lai ở phố đi bộ: con học AI từ mấy tuổi?",
+      "link": "https://genk.vn/lop-hoc-tuong-lai-o-pho-di-bo-con-hoc-ai-tu-may-tuoi-165261207103434002.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-07 09:30",
-      "summary": "Minz AI (Hà Nội) là một trong 10 đội góp mặt ở chung kết Cuộc thi Tìm kiếm tài năng khởi nghiệp sáng tạo quốc gia 2026. Đêm thi diễn ra tối 11/12 tại TECHFEST Việt Nam 2026 trên phố đi bộ quanh hồ Hoà",
-      "title_en": "Bid documents by 2 engineers in 2 days, \"AI colleague\" does it in 4 hours: 7-month-old Vietnamese startup reaches national startup finals",
-      "title_vi": "Hồ sơ thầu 2 kỹ sư làm 2 ngày, \"đồng nghiệp AI\" làm trong 4 giờ: startup Việt 7 tháng tuổi vào chung kết khởi nghiệp quốc gia"
+      "pub_date": "2026-12-08 11:35",
+      "summary": "Nên cho con tiếp xúc AI từ sớm hay giữ con tránh xa để khỏi ỷ lại là câu hỏi khiến nhiều phụ huynh đau đầu. Từ 11 đến 13/12/2026 tại TECHFEST Việt Nam 2026 quanh hồ Hoàn Kiếm, loạt gian hàng giáo dục ",
+      "title_en": "Future classroom on pedestrian street: At what age should children learn AI?",
+      "title_vi": "Lớp học tương lai ở phố đi bộ: con học AI từ mấy tuổi?"
     },
     {
-      "title": "Startup AI Việt vừa được rót thêm vốn, nhưng đối thủ không phải ở trong nước",
-      "link": "https://genk.vn/startup-ai-viet-vua-duoc-rot-them-von-nhung-doi-thu-khong-phai-o-trong-nuoc-165261207085040136.chn",
+      "title": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử",
+      "link": "https://thanhnien.vn/hack-truoc-giai-ma-sau-them-noi-lo-ve-ai-va-may-tinh-luong-tu-185261208060628604.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-12-08 10:00",
+      "summary": "AI và công nghệ lượng tử có thể mở khóa những kho dữ liệu bí mật từng bị đánh cắp nhưng chưa được giải mã, đây mới là điều người dùng internet lo lắng.",
+      "title_en": "Hack first, decrypt later: More worries about AI and quantum computers",
+      "title_vi": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử"
+    },
+    {
+      "title": "Không cần mổ não cấy chip, chỉ cần đội chiếc mũ len này là AI đã đọc được điều bạn đang nghĩ",
+      "link": "https://genk.vn/khong-can-mo-nao-cay-chip-chi-can-doi-chiec-mu-len-nay-la-ai-da-doc-duoc-dieu-ban-dang-nghi-165261208080445611.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-07 08:00",
-      "summary": "Quỹ Gentree Fund dẫn dắt vòng gọi vốn mới, đưa tổng vốn huy động của AI Hay lên hơn 680 tỷ đồng, khi doanh thu 6 tháng gần đây tăng gấp 6 lần.",
-      "title_en": "Vietnamese AI startup just received additional funding, but competitors are not domestic",
-      "title_vi": "Startup AI Việt vừa được rót thêm vốn, nhưng đối thủ không phải ở trong nước"
+      "pub_date": "2026-12-08 08:40",
+      "summary": "Startup AI Sabi vừa giới thiệu mô hình Brain-LLM chỉ cần mũ đội đầu đo sóng điện não trong 10 giây đã có thể đoán trúng 40 nhóm khái niệm người dùng đang nghĩ tới mà không cần phẫu thuật cấy ghép.",
+      "title_en": "No need for brain chip implants, just wear this beanie and AI can read your thoughts",
+      "title_vi": "Không cần mổ não cấy chip, chỉ cần đội chiếc mũ len này là AI đã đọc được điều bạn đang nghĩ"
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "title": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
+      "link": "https://thanhnien.vn/ai-tro-thanh-tro-thu-bat-ngo-cua-phu-huynh-khi-kem-con-hoc-185261207095017359.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-12-08 07:43",
+      "summary": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
+      "title_en": "AI becomes an unexpected assistant for parents when tutoring their children",
+      "title_vi": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học"
+    },
+    {
+      "title": "Chuyên gia: Đừng để AI biến con người thành công cụ trung gian",
+      "link": "https://dantri.com.vn/cong-nghe/chuyen-gia-dung-de-ai-bien-con-nguoi-thanh-cong-cu-trung-gian-20261206221207239.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-08 07:29",
+      "summary": "(Dân trí) - Sinh viên có thể nộp những bài tập xuất sắc nhờ AI, nhưng khi phải giải thích kiến thức hoặc làm việc độc lập lại gặp khó khăn. Chuyên gia cảnh báo nguy cơ mai một tư duy.",
+      "title_en": "Expert: Don't let AI turn humans into intermediary tools",
+      "title_vi": "Chuyên gia: Đừng để AI biến con người thành công cụ trung gian"
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-08 07:00",
+      "summary": "",
+      "title_en": "Post-quantum SSH on the Hub",
+      "title_vi": "SSH hậu lượng tử trên Hub"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 04:03",
-      "summary": "This was probably inevitable.",
-      "title_en": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "title_vi": "SNL chế giễu 'cú đánh lưỡng đảng' của phiên điều trần Thượng viện Jensen Huang"
+      "pub_date": "2026-12-08 06:21",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_vi": "Instinct và DoorDash hợp tác cho giao hàng do tác nhân dẫn dắt"
     },
     {
-      "title": "Learnings from running an LLM honeypot network",
-      "link": "https://vectoral.com/blog/llm-honeypot-network",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-07 03:02",
-      "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 81 # Comments: 12",
-      "title_en": "Learnings from running an LLM honeypot network",
-      "title_vi": "Bài học từ việc vận hành mạng lưới honeypot LLM"
-    },
-    {
-      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "link": "https://opsh.dev/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-07 00:20",
-      "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 28 # Comments: 16",
-      "title_en": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-      "title_vi": "Show HN: Opsh – Trợ lý AI đầu cuối cho máy chủ Linux qua SSH"
-    },
-    {
-      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGJaRndLTTNaS01uNW02aXQ1WWxMOXp1M05heXBkYjMzNm1DTHNfWFpqTDlVanE1ZkFpaGQzdE01b2ZxUjAxekFCelpWYnQzQXZwRFExNVpvUGNPSU91YnE5WTlqaThWSklVWXdDTU5fUDFqcVh2aXVBclpSTHlnSF9TT1lKdTUzSHI0a3FwaG5mRDliNTNsb3NsVGJ4Vnd5MnRmQm9ZUVhLVzcxeU16UkxXY1YxSUtVR0M2U0FoSkZXUE0?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-07 00:00",
-      "summary": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough VentureBeat",
-      "title_en": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
-      "title_vi": "Khi các tác nhân AI tự viết lại quy trình làm việc, đánh giá an toàn một lần không còn đủ"
-    },
-    {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-06 23:32",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "title_en": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "title_vi": "CEO Pangram nói chúng ta không nên 'giả vờ' bộ phát hiện AI của họ 'không thể sai'"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-06 23:21",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from",
-      "title_en": "YouTube is demonetizing AI music",
-      "title_vi": "YouTube đang hủy kiếm tiền đối với nhạc AI"
+      "pub_date": "2026-12-08 03:00",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
+      "title_vi": "Suno muốn định nghĩa lại thế nào là nhạc do AI tạo ra với hãng thu âm mới"
     }
   ]
 }

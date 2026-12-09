@@ -1,233 +1,274 @@
 {
   "headline": [
     {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần",
+      "link": "https://genk.vn/tao-anh-ca-sau-gia-bang-gemini-de-lua-co-quan-chuc-nang-nguoi-dan-ong-phai-ngoi-tu-5-tuan-165261208144628311.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-09 09:48",
+      "summary": "Một người đàn ông 30 tuổi tại Singapore vừa bị phạt 5 tuần tù sau khi dùng AI tạo ảnh cá sấu giả tại hồ chứa nước, khiến hàng loạt cơ quan chức năng phải triển khai tìm kiếm và tạm dừng hoạt động tron",
+      "title_en": "Fake crocodile image made with Gemini to deceive authorities, man jailed for 5 weeks",
+      "title_vi": "Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-08 01:26",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit",
-      "title_en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "title_vi": "Nvidia, Microsoft và OpenAI hợp tác kết nối các tác nhân AI"
+      "pub_date": "2026-12-09 04:31",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in ",
+      "title_en": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "title_vi": "Anthropic chặn Claude khỏi nghiên cứu an ninh mạng có thể bẻ khóa mã hóa"
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 22:47",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "title_en": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "title_vi": "OpenAI tìm cách bác bỏ các vụ kiện vụ xả súng trường học khi thẩm phán bác yêu cầu niêm phong các cuộc trò chuyện ChatGPT"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "MIT Technology Review",
-      "lang": "en",
-      "pub_date": "2026-12-07 18:21",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arm",
-      "title_en": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "title_vi": "Nhà khoa học trưởng của OpenAI: “Chúng ta phải thiết lập điểm dừng”"
+      "pub_date": "2026-12-09 02:45",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "title_en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "title_vi": "Anthropic cấm sử dụng Claude để nghiên cứu lỗ hổng trong mã hóa phổ biến"
     }
   ],
   "product": [
     {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-07 21:00",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "title_en": "Cohere updates its open source transcription model, launches a nano version",
-      "title_vi": "Cohere cập nhật mô hình phiên âm mã nguồn mở, ra mắt phiên bản nano"
+      "title": "Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone",
+      "link": "https://genk.vn/apple-tinh-mo-app-store-danh-rieng-cho-ai-agent-tim-cach-giu-quyen-kiem-soat-he-sinh-thai-iphone-165261208144040444.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-09 08:56",
+      "summary": "Apple được cho là đang thảo luận nội bộ về một cửa hàng ứng dụng dành cho AI agent, trong bối cảnh các công ty AI ngày càng xây dựng hệ sinh thái phần mềm riêng.",
+      "title_en": "Apple plans dedicated App Store for AI agents, seeks control of iPhone ecosystem",
+      "title_vi": "Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone"
     },
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica",
       "lang": "en",
-      "pub_date": "2026-12-07 04:42",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "title_en": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "title_vi": "Startup vibe-coding Anything đóng cửa trình xây dựng ứng dụng AI một năm sau khi đạt định giá 100 triệu USD"
+      "pub_date": "2026-12-09 02:53",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "title_en": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "title_vi": "Amazon triển khai lại robot giao hàng cho khách hàng ở Texas"
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 02:11",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get th",
-      "title_en": "Apple could build an App Store for AI agents",
-      "title_vi": "Apple có thể xây dựng App Store dành cho các tác nhân AI"
+      "pub_date": "2026-12-09 01:04",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "title_en": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "title_vi": "Quiver ra mắt trình đọc tin tức dùng AI để sắp xếp bài viết theo chủ đề"
+    },
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-09 01:00",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "title_en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "title_vi": "Canva ra mắt Cora, trợ lý AI mới, sau đợt sa thải và tăng trưởng chậm lại"
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "pub_date": "2026-12-09 00:14",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "title_en": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "title_vi": "Google công bố mô hình tạo ảnh Nano Banana 3 hỗ trợ độ trong suốt và lớp"
     }
   ],
   "funding": [
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 21:09",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "title_en": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "title_vi": "Tesla và SpaceX hủy bỏ sáp nhập do bất đồng về định giá"
+      "pub_date": "2026-12-09 03:32",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th",
+      "title_en": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "title_vi": "Concept gọi vốn 18 triệu USD để dạy AI agents trở thành đồng nghiệp tốt"
     },
     {
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 20:00",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "title_en": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "title_vi": "QIZ Security huy động 19 triệu USD vòng Series A, hứa hẹn mã hóa tốt hơn trong thời điểm lo ngại an ninh mạng"
-    },
-    {
-      "title": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD",
-      "link": "https://vnexpress.net/startup-viet-ai-hay-goi-von-tong-cong-hon-26-trieu-usd-5152920.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-07 07:25",
-      "summary": "AI Hay, startup có trụ sở tại TP HCM hoàn tất vòng gọi vốn mới, nâng tổng vốn huy động lên hơn 26 triệu USD, đặt mục tiêu phát triển ra quốc tế.",
-      "title_en": "Vietnamese startup AI Hay raises over $26 million in total funding",
-      "title_vi": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD"
+      "pub_date": "2026-12-08 21:00",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi",
+      "title_en": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "title_vi": "Bites, startup đặt đồ ăn AI-native của đồng sáng lập Grubhub, gọi vốn 6 triệu USD"
     }
   ],
-  "research": [],
+  "research": [
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-09 02:57",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 304 # Comments: 116",
+      "title_en": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "title_vi": "Một tiếng kêu từ trái tim được mã hóa: hạn chế sử dụng LLM cho nghiên cứu mật mã là tồi tệ"
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "pub_date": "2026-12-09 00:00",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "title_en": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "title_vi": "Tạo và chỉnh sửa hình ảnh trong Tìm kiếm với Nano Banana 3, mô hình hình ảnh tốt nhất của chúng tôi."
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "pub_date": "2026-12-09 00:00",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, ",
+      "title_en": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "title_vi": "Nhà sáng tạo Pokémon Go đã xây dựng mô hình AI phản chiếu thế giới thực"
+    }
+  ],
   "industry": [
     {
-      "title": "VB Intelligence - Enterprise AI buyer data, every month",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcFFoOU11VUhxM2lvRzJSU1JBWjdkNFdMNkRucUwyYVhfSGdKNUFwMloySHhLSGQwSXdyb2ZncWVDdTlBc2xiZmVkTjJCd29m?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-08 04:53",
-      "summary": "VB Intelligence - Enterprise AI buyer data, every month VentureBeat",
-      "title_en": "VB Intelligence - Enterprise AI buyer data, every month",
-      "title_vi": "VB Intelligence - Dữ liệu người mua AI doanh nghiệp, mỗi tháng"
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-08 04:23",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "title_en": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "title_vi": "Thỏa thuận bí mật của Nvidia với cơ quan quản lý Bắc Kinh giúp các phòng thí nghiệm AI Trung Quốc bắt kịp"
-    },
-    {
-      "title": "Hacker khai thác lỗ hổng driver GPU NVIDIA, tấn công trung tâm dữ liệu AI quốc gia Hàn Quốc",
-      "link": "https://genk.vn/hacker-khai-thac-lo-hong-driver-gpu-nvidia-tan-cong-trung-tam-du-lieu-ai-quoc-gia-han-quoc-165261207211404637.chn",
+      "title": "Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng \"đồng đội số\" cho doanh nghiệp ở TECHFEST",
+      "link": "https://genk.vn/giao-viec-cho-ai-qua-tin-nhan-ai-tra-loi-khach-tren-zalo-cac-nen-tang-dong-doi-so-cho-doanh-nghiep-o-techfest-165261209122143293.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-07 21:14",
-      "summary": "Tuy vậy, nhà cung cấp dịch vụ cloud của Hàn Quốc chưa xác nhận việc thông tin cá nhân hay dữ liệu khách hàng bị đánh cắp trong vụ tấn công này.",
-      "title_en": "Hackers exploit NVIDIA GPU driver vulnerability, attack South Korea's national AI data center",
-      "title_vi": "Hacker khai thác lỗ hổng driver GPU NVIDIA, tấn công trung tâm dữ liệu AI quốc gia Hàn Quốc"
+      "pub_date": "2026-12-09 13:40",
+      "summary": "Giao việc cho AI qua khung chat, gộp nhiều mô hình AI vào một hệ thống, để chatbot trực tin nhắn khách trên Facebook, Zalo: đó là những gì REDON, SotaTek, Bling AI và VOIP24H mang tới TECHFEST Việt Na",
+      "title_en": "Assign tasks to AI via messages, AI replies to customers on Zalo: 'digital teammate' platforms for businesses at TECHFEST",
+      "title_vi": "Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng \"đồng đội số\" cho doanh nghiệp ở TECHFEST"
     },
     {
-      "title": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI",
-      "link": "https://tuoitre.vn/chinh-phu-my-ra-tay-kiem-soat-cac-ong-lon-ai-100261207125707333.htm",
-      "source": "Tuổi Trẻ",
-      "lang": "vi",
-      "pub_date": "2026-12-07 18:10",
-      "summary": "CEO OpenAI Sam Altman tiết lộ Mỹ muốn giám sát nghiên cứu mật mã của các hãng AI.",
-      "title_en": "US government steps in to control AI giants",
-      "title_vi": "Chính phủ Mỹ ra tay kiểm soát các ông lớn AI"
-    },
-    {
-      "title": "How to Build AI Agents That Enterprise Teams Can Trust",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
-      "source": "VentureBeat",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-07 06:00",
-      "summary": "How to Build AI Agents That Enterprise Teams Can Trust VentureBeat",
-      "title_en": "How to Build AI Agents That Enterprise Teams Can Trust",
-      "title_vi": "Cách xây dựng các tác nhân AI mà các nhóm doanh nghiệp có thể tin tưởng"
+      "pub_date": "2026-12-09 03:08",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "title_en": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "title_vi": "Sự thật thú vị: Nvidia thay thế vị trí của Enron trong S&P 500"
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-09 02:40",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York T",
+      "title_en": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "title_vi": "DOJ liên hệ Megaspeed với cáo buộc buôn lậu chip Nvidia"
+    },
+    {
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "pub_date": "2026-12-09 02:22",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "title_en": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "title_vi": "New York Times kiện SpaceX để ngăn Grok đánh cắp tin tức theo thời gian thực"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-09 00:00",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "title_en": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "title_vi": "Mỹ buộc tội 3 người đàn ông chuyển hướng GPU Nvidia để bán cho Megaspeed"
     }
   ],
   "other": [
     {
-      "title": "Lớp học tương lai ở phố đi bộ: con học AI từ mấy tuổi?",
-      "link": "https://genk.vn/lop-hoc-tuong-lai-o-pho-di-bo-con-hoc-ai-tu-may-tuoi-165261207103434002.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-08 11:35",
-      "summary": "Nên cho con tiếp xúc AI từ sớm hay giữ con tránh xa để khỏi ỷ lại là câu hỏi khiến nhiều phụ huynh đau đầu. Từ 11 đến 13/12/2026 tại TECHFEST Việt Nam 2026 quanh hồ Hoàn Kiếm, loạt gian hàng giáo dục ",
-      "title_en": "Future classroom on pedestrian street: At what age should children learn AI?",
-      "title_vi": "Lớp học tương lai ở phố đi bộ: con học AI từ mấy tuổi?"
-    },
-    {
-      "title": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử",
-      "link": "https://thanhnien.vn/hack-truoc-giai-ma-sau-them-noi-lo-ve-ai-va-may-tinh-luong-tu-185261208060628604.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-08 10:00",
-      "summary": "AI và công nghệ lượng tử có thể mở khóa những kho dữ liệu bí mật từng bị đánh cắp nhưng chưa được giải mã, đây mới là điều người dùng internet lo lắng.",
-      "title_en": "Hack first, decrypt later: More worries about AI and quantum computers",
-      "title_vi": "Hack trước giải mã sau: Thêm nỗi lo về AI và máy tính lượng tử"
-    },
-    {
-      "title": "Không cần mổ não cấy chip, chỉ cần đội chiếc mũ len này là AI đã đọc được điều bạn đang nghĩ",
-      "link": "https://genk.vn/khong-can-mo-nao-cay-chip-chi-can-doi-chiec-mu-len-nay-la-ai-da-doc-duoc-dieu-ban-dang-nghi-165261208080445611.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-08 08:40",
-      "summary": "Startup AI Sabi vừa giới thiệu mô hình Brain-LLM chỉ cần mũ đội đầu đo sóng điện não trong 10 giây đã có thể đoán trúng 40 nhóm khái niệm người dùng đang nghĩ tới mà không cần phẫu thuật cấy ghép.",
-      "title_en": "No need for brain chip implants, just wear this beanie and AI can read your thoughts",
-      "title_vi": "Không cần mổ não cấy chip, chỉ cần đội chiếc mũ len này là AI đã đọc được điều bạn đang nghĩ"
-    },
-    {
-      "title": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học",
-      "link": "https://thanhnien.vn/ai-tro-thanh-tro-thu-bat-ngo-cua-phu-huynh-khi-kem-con-hoc-185261207095017359.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-08 07:43",
-      "summary": "Nhiều cha mẹ dùng các công cụ AI hiểu cách giải toán hiện đại, thay vì chỉ yêu cầu công cụ đưa đáp án, theo Tech.yahoo.",
-      "title_en": "AI becomes an unexpected assistant for parents when tutoring their children",
-      "title_vi": "AI trở thành trợ thủ bất ngờ của phụ huynh khi kèm con học"
-    },
-    {
-      "title": "Chuyên gia: Đừng để AI biến con người thành công cụ trung gian",
-      "link": "https://dantri.com.vn/cong-nghe/chuyen-gia-dung-de-ai-bien-con-nguoi-thanh-cong-cu-trung-gian-20261206221207239.htm",
+      "title": "Vấn nạn AI đọc đề cho ngay lời giải, học sinh bỏ ngang tự tư duy giải bài",
+      "link": "https://dantri.com.vn/cong-nghe/van-nan-ai-doc-de-cho-ngay-loi-giai-hoc-sinh-bo-ngang-tu-tu-duy-giai-bai-20261208162820637.htm",
       "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-08 07:29",
-      "summary": "(Dân trí) - Sinh viên có thể nộp những bài tập xuất sắc nhờ AI, nhưng khi phải giải thích kiến thức hoặc làm việc độc lập lại gặp khó khăn. Chuyên gia cảnh báo nguy cơ mai một tư duy.",
-      "title_en": "Expert: Don't let AI turn humans into intermediary tools",
-      "title_vi": "Chuyên gia: Đừng để AI biến con người thành công cụ trung gian"
+      "pub_date": "2026-12-09 13:30",
+      "summary": "(Dân trí) - Theo GS Hồ Tú Bảo, học sinh phổ thông dễ gặp rủi ro khi dùng AI bởi các em đang học cách suy nghĩ độc lập, trong khi công cụ có thể đưa ra cả câu trả lời lẫn lập luận chỉ sau vài giây.",
+      "title_en": "AI reads problem and gives answers immediately, students skip thinking for themselves",
+      "title_vi": "Vấn nạn AI đọc đề cho ngay lời giải, học sinh bỏ ngang tự tư duy giải bài"
     },
     {
-      "title": "Post-quantum SSH on the Hub",
-      "link": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-12-08 07:00",
-      "summary": "",
-      "title_en": "Post-quantum SSH on the Hub",
-      "title_vi": "SSH hậu lượng tử trên Hub"
+      "title": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
+      "link": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-09 12:00",
+      "summary": "Chủ tịch Microsoft Brad Smith cho rằng con người có thể sớm mất kiểm soát AI và kêu gọi ban hành các quy định về an toàn ngay năm sau.",
+      "title_en": "Microsoft chairman: 'AI is gradually beyond our control'",
+      "title_vi": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'"
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-08 06:21",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "title_en": "Instinct and DoorDash team up for agent-led deliveries",
-      "title_vi": "Instinct và DoorDash hợp tác cho giao hàng do tác nhân dẫn dắt"
+      "title": "AI \"made in Vietnam\" ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?",
+      "link": "https://genk.vn/ai-made-in-vietnam-o-cuoc-thi-khoi-nghiep-quoc-gia-cac-startup-tre-dang-day-may-lam-nhung-viec-gi-165261207110912314.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-09 11:10",
+      "summary": "Gần một nửa trong số 30 đội lọt vòng bán kết (chọn từ hàng trăm hồ sơ) của Cuộc thi Tìm kiếm tài năng khởi nghiệp sáng tạo quốc gia 2026 làm về AI và phần mềm, nhưng rất ít đội làm chatbot. Sân chơi k",
+      "title_en": "AI 'made in Vietnam' at national startup competition: What are young startups teaching machines to do?",
+      "title_vi": "AI \"made in Vietnam\" ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?"
     },
     {
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch",
+      "title": "Microsoft cảnh báo AI bắt đầu giao tiếp bằng ngôn ngữ riêng",
+      "link": "https://thanhnien.vn/microsoft-canh-bao-ai-bat-dau-giao-tiep-bang-ngon-ngu-rieng-185261209092908808.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-12-09 11:09",
+      "summary": "Những cuộc trao đổi giữa các hệ thống AI có thể chứa thông tin mà ngay cả những người phát triển chúng cũng khó giải mã.",
+      "title_en": "Microsoft warns AI starts communicating in its own language",
+      "title_vi": "Microsoft cảnh báo AI bắt đầu giao tiếp bằng ngôn ngữ riêng"
+    },
+    {
+      "title": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới",
+      "link": "https://thanhnien.vn/google-tang-suc-ep-len-photoshop-voi-ai-tao-anh-the-he-moi-185261209100932212.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-12-09 10:18",
+      "summary": "Nano Banana 3 không chỉ tạo ảnh từ câu lệnh mà còn hỗ trợ tách lớp và chỉnh sửa từng đối tượng tương tự các phần mềm thiết kế chuyên nghiệp.",
+      "title_en": "Google increases pressure on Photoshop with new-generation AI image generation",
+      "title_vi": "Google tăng sức ép lên Photoshop với AI tạo ảnh thế hệ mới"
+    },
+    {
+      "title": "Bên trong trung tâm dữ liệu AI của Viettel",
+      "link": "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-09 08:30",
+      "summary": "AI Data Center, vừa được Viettel khai trương, chứa hệ thống máy chủ công suất cao, dàn mát tương đương hàng nghìn tấn lạnh, phục vụ xử lý dữ liệu và huấn luyện trí tuệ nhân tạo.",
+      "title_en": "Inside Viettel's AI data center",
+      "title_vi": "Bên trong trung tâm dữ liệu AI của Viettel"
+    },
+    {
+      "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "source": "Hacker News",
       "lang": "en",
-      "pub_date": "2026-12-08 03:00",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "title_en": "Suno wants to redefine what counts as AI-generated music with new label",
-      "title_vi": "Suno muốn định nghĩa lại thế nào là nhạc do AI tạo ra với hãng thu âm mới"
+      "pub_date": "2026-12-09 07:45",
+      "summary": "Article URL: https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/ Comments URL: https://news.ycombinator.com/ite",
+      "title_en": "CIA is sharing secret economic intelligence with top AI companies officials say",
+      "title_vi": "CIA chia sẻ thông tin tình báo kinh tế mật với các công ty AI hàng đầu, các quan chức cho biết"
+    },
+    {
+      "title": "AI made me quit my developer career",
+      "link": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-09 07:33",
+      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 79 # Comments: 97",
+      "title_en": "AI made me quit my developer career",
+      "title_vi": "AI khiến tôi bỏ nghề lập trình viên"
     }
   ]
 }

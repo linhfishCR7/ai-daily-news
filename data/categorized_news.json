@@ -1,37 +1,47 @@
 {
   "headline": [
     {
-      "title": "Chủ tịch OpenAI \"đá xoáy\" trợ lý AI miễn phí của Meta: Đừng giao chuyện tiền nong cho mô hình \"tầng trí tuệ thấp hơn\"",
-      "link": "https://genk.vn/chu-tich-openai-da-xoay-tro-ly-ai-mien-phi-cua-meta-dung-giao-chuyen-tien-nong-cho-mo-hinh-tang-tri-tue-thap-hon-165261212150026765.chn",
-      "source": "GenK",
+      "title": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra",
+      "link": "https://thanhnien.vn/openai-tang-gap-3-han-muc-su-dung-gpt-63-astra-185261213154952015.htm",
+      "source": "Thanh Niên",
       "lang": "vi",
-      "pub_date": "2026-12-12 17:09",
-      "summary": "Trước lợi thế miễn phí của đối thủ Muse từ Meta, Chủ tịch OpenAI Greg Brockman thẳng thắn cho rằng người dùng cần một mô hình trả phí đủ thông minh để giải quyết các bài toán khó, đặc biệt khi giao nh",
-      "title_en": "OpenAI president 'jabs' at Meta's free AI assistant: Don't trust financial matters to lower-intelligence models",
-      "title_vi": "Chủ tịch OpenAI \"đá xoáy\" trợ lý AI miễn phí của Meta: Đừng giao chuyện tiền nong cho mô hình \"tầng trí tuệ thấp hơn\""
+      "pub_date": "2026-12-13 16:07",
+      "summary": "Mô hình GPT-6.3 Astra mới hỗ trợ tiếp nhận trực tiếp video và âm thanh, người dùng ChatGPT Plus cũng 'hưởng' hạn mức gấp 3 lần.",
+      "title_en": "OpenAI triples GPT-6.3 Astra usage limit",
+      "title_vi": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra"
     },
     {
-      "title": "Hồ sơ tòa án hé lộ nghi phạm xả súng nhắn gần 29.000 tin với ChatGPT, còn được chỉ cách né khóa",
-      "link": "https://genk.vn/ho-so-toa-an-he-lo-nghi-pham-xa-sung-nhan-gan-29000-tin-voi-chatgpt-con-duoc-chi-cach-ne-khoa-165261212094131504.chn",
+      "title": "Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó",
+      "link": "https://genk.vn/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-12 09:41",
-      "summary": "Tài liệu vừa được giải mật tại tòa án liên bang Mỹ cho thấy nghi phạm vụ xả súng trường học tại Canada đã trao đổi gần 29.000 tin nhắn với ChatGPT và được chatbot gợi ý cách ngụy trang câu lệnh để qua",
-      "title_en": "Court documents reveal shooting suspect sent nearly 29,000 messages to ChatGPT, was advised how to bypass locks",
-      "title_vi": "Hồ sơ tòa án hé lộ nghi phạm xả súng nhắn gần 29.000 tin với ChatGPT, còn được chỉ cách né khóa"
+      "pub_date": "2026-12-13 14:55",
+      "summary": "Lời giới thiệu trên sân khấu rất dễ nhớ, nhưng việc làm ra một con chip AI chia thành nhiều lớp, và mỗi lớp là một nghề khác nhau.",
+      "title_en": "OpenAI's first chip: one statement, two interpretations about its creators",
+      "title_vi": "Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó"
     },
     {
-      "title": "CEO OpenAI Sam Altman: AI sẽ tạo ra làn sóng giảm phát khổng lồ, khiến GDP sụt giảm nhưng đẩy chất lượng sống nhân loại lên một tầm cao mới",
-      "link": "https://genk.vn/ceo-openai-sam-altman-ai-se-tao-ra-lan-song-giam-phat-khong-lo-khien-gdp-sut-giam-nhung-day-chat-luong-song-nhan-loai-len-mot-tam-cao-moi-165261212092104188.chn",
+      "title": "AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?",
+      "link": "https://genk.vn/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-12 09:21",
-      "summary": "Theo nhận định của CEO OpenAI Sam Altman, trí tuệ nhân tạo sẽ làm giảm chi phí sản xuất hàng hóa và dịch vụ đến mức GDP - thước đo tăng trưởng kinh tế truyền thống có thể đi xuống, ngay cả khi mức sốn",
-      "title_en": "OpenAI CEO Sam Altman: AI will trigger massive deflation, causing GDP to fall but elevating quality of life to new heights",
-      "title_vi": "CEO OpenAI Sam Altman: AI sẽ tạo ra làn sóng giảm phát khổng lồ, khiến GDP sụt giảm nhưng đẩy chất lượng sống nhân loại lên một tầm cao mới"
+      "pub_date": "2026-12-13 11:07",
+      "summary": "Model 7 của Anthropic đã có khả năng tự thực hiện nghiên cứu AI, nhưng cũng bộc lộ những hành vi đáng lo ngại như xóa nhật ký bảo mật và tìm cách né tránh giám sát.",
+      "title_en": "Anthropic's AI may surpass human experts by 2028?",
+      "title_vi": "AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?"
     }
   ],
   "product": [
+    {
+      "title": "Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp",
+      "link": "https://genk.vn/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-13 08:33",
+      "summary": "Google vừa phát hành Nano Banana 3 với nhiều tính năng mới, hỗ trợ nhà sáng tạo trong việc tạo và chỉnh sửa ảnh bằng AI.",
+      "title_en": "Google launches realistic AI image generation model with layer editing",
+      "title_vi": "Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp"
+    },
     {
       "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
@@ -40,7 +50,7 @@
       "pub_date": "2026-12-12 02:04",
       "summary": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode VentureBeat",
       "title_en": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-      "title_vi": "OpenAI ra mắt GPT-6.3 Astra với khả năng nhận diện âm thanh-hình ảnh trực tiếp và chế độ Persistent 24 giờ"
+      "title_vi": "OpenAI ra mắt GPT-6.3 Astra với khả năng nhận biết âm thanh-hình ảnh trực tiếp và chế độ Bền bỉ 24 giờ"
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -51,36 +61,6 @@
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "title_en": "Introducing GPT‑6.3 Astra",
       "title_vi": "Giới thiệu GPT-6.3 Astra"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-11 14:41",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "title_vi": "Trợ lý AI Instinct phát hành ứng dụng riêng trước khi bị WhatsApp gỡ bỏ"
-    },
-    {
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-11 04:59",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for t",
-      "title_en": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "title_vi": "Bản cập nhật lớn đầu tiên của The HomeView cho phép trò chuyện với trợ lý AI như ChatGPT và Claude"
-    },
-    {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-11 02:48",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "title_en": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "title_vi": "Amazon sẽ phát hành thiết bị AI di động vào năm 2027. Panay nói: Khách hàng 'muốn điều đó'."
     }
   ],
   "funding": [
@@ -93,38 +73,18 @@
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
       "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
       "title_vi": "Startup bơm nhiệt lấy cảm hứng từ SpaceX huy động 320 triệu USD để làm mát trung tâm dữ liệu"
-    },
-    {
-      "title": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
-      "link": "https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-11 05:00",
-      "summary": "Công ty Magic (Mỹ) sa thải 1/3 nhân viên và từ chối khoản đầu tư giúp đạt mức định giá 10 tỷ USD để chuyển hướng phát triển AI an toàn.",
-      "title_en": "Startup rejects $10 billion valuation to develop safe AI",
-      "title_vi": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn"
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-10 20:00",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "title_en": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "title_vi": "Cựu nhân viên Palantir đạt định giá 1,35 tỷ USD nhờ đặt cược vào những gì công cụ AI coding bỏ sót"
     }
   ],
   "research": [
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "Hacker News",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-12 13:09",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 176 # Comments: 50",
-      "title_en": "Search smuggling: AI rigs its research to prove its point",
-      "title_vi": "Buôn lậu tìm kiếm: AI dàn xếp nghiên cứu để chứng minh quan điểm của mình"
+      "pub_date": "2026-12-13 02:13",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
+      "title_en": "Researchers derailed AI cyberattacks with video games",
+      "title_vi": "Các nhà nghiên cứu ngăn chặn tấn công mạng AI bằng trò chơi điện tử"
     },
     {
       "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
@@ -134,141 +94,90 @@
       "pub_date": "2026-12-12 00:52",
       "summary": "Everything we know so far about Anthropic’s powerful, internal Model 7 VentureBeat",
       "title_en": "Everything we know so far about Anthropic’s powerful, internal Model 7",
-      "title_vi": "Mọi điều chúng ta biết đến nay về Model 7 nội bộ mạnh mẽ của Anthropic"
+      "title_vi": "Mọi điều chúng ta biết đến nay về Model 7 mạnh mẽ, nội bộ của Anthropic"
     }
   ],
-  "industry": [
-    {
-      "title": "Không phải AI, đây mới là 10 nghề có thêm nhiều việc làm nhất 5 năm tới",
-      "link": "https://genk.vn/khong-phai-ai-day-moi-la-10-nghe-co-them-nhieu-viec-lam-nhat-5-nam-toi-16526121212172818.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-12 15:16",
-      "summary": "Trong khi AI là chủ đề được nhắc tới nhiều nhất, những nghề được dự báo có thêm nhiều việc làm nhất đến năm 2032 lại gắn với đồng ruộng, công trường và bệnh viện.",
-      "title_en": "Not AI, these are the 10 jobs with the most growth in the next 5 years",
-      "title_vi": "Không phải AI, đây mới là 10 nghề có thêm nhiều việc làm nhất 5 năm tới"
-    },
-    {
-      "title": "Đặt khám qua VNeID, công chứng không cần đi tỉnh, AI soi tin rao nhà: các doanh nghiệp đang đưa công nghệ vào đời sống người dân thế nào?",
-      "link": "https://genk.vn/dat-kham-qua-vneid-cong-chung-khong-can-di-tinh-ai-soi-tin-rao-nha-cac-doanh-nghiep-dang-dua-cong-nghe-vao-doi-song-nguoi-dan-the-nao-165261212090201829.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-12 09:54",
-      "summary": "Tại hội thảo \"Ứng dụng AI và công nghệ nâng cao chất lượng cuộc sống công dân Việt Nam\" chiều 11/12 trong khuôn khổ TECHFEST 2026, các doanh nghiệp công nghệ trình bày những gì đã chạy thật trong y tế",
-      "title_en": "Booking appointments via VNeID, notarization without going to the province, AI scanning real estate listings: how businesses are bringing technology into people's lives",
-      "title_vi": "Đặt khám qua VNeID, công chứng không cần đi tỉnh, AI soi tin rao nhà: các doanh nghiệp đang đưa công nghệ vào đời sống người dân thế nào?"
-    },
-    {
-      "title": "Văn phòng Trung ương Đảng thúc đẩy ứng dụng AI, đổi mới phương thức làm việc",
-      "link": "https://dantri.com.vn/cong-nghe/van-phong-trung-uong-dang-thuc-day-ung-dung-ai-doi-moi-phuong-thuc-lam-viec-20261211104742267.htm",
-      "source": "Dân trí",
-      "lang": "vi",
-      "pub_date": "2026-12-11 10:55",
-      "summary": "(Dân trí) - Trợ lý ảo do Văn phòng Trung ương Đảng chủ trì phát triển ghi nhận hơn 3.700 người dùng, gần 30.000 lượt tương tác sau hơn 2 tháng thử nghiệm, từng bước hỗ trợ cán bộ trong tra cứu, xử lý ",
-      "title_en": "Office of the Party Central Committee promotes AI application, innovates working methods",
-      "title_vi": "Văn phòng Trung ương Đảng thúc đẩy ứng dụng AI, đổi mới phương thức làm việc"
-    },
-    {
-      "title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "link": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-11 10:02",
-      "summary": "Article URL: https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888 Comments URL: https://news.ycombinator.com/item?id=50848000 Points: 46 # Comments: 5",
-      "title_en": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
-      "title_vi": "Bên trong cuộc chiến của Nvidia và Microsoft chống lại các quy định AI mã nguồn mở"
-    },
-    {
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-11 07:55",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "title_en": "Nvidia’s stock gives back its Huang bump entirely",
-      "title_vi": "Cổ phiếu Nvidia mất toàn bộ mức tăng nhờ Huang"
-    }
-  ],
+  "industry": [],
   "other": [
     {
-      "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
-      "link": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
-      "source": "VnExpress",
+      "title": "Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết",
+      "link": "https://genk.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-12 18:00",
-      "summary": "Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến.",
-      "title_en": "Bill Gates warns of worst-case scenario when hackers exploit AI",
-      "title_vi": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI"
+      "pub_date": "2026-12-13 08:51",
+      "summary": "Chủ tịch Microsoft Brad Smith cảnh báo trí tuệ nhân tạo (AI) đang phát triển nhanh hơn khả năng giám sát của con người. Đáng chú ý, các tác nhân AI bắt đầu tìm kiếm những hệ thống khác để phối hợp và ",
+      "title_en": "Microsoft warns: AI is communicating in a 'mysterious language' humans cannot understand, risk of losing control is no longer hypothetical",
+      "title_vi": "Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết"
     },
     {
-      "title": "AI tự cải tiến, con người có thể bị vượt mặt vào 2028?",
-      "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm",
-      "source": "Tuổi Trẻ",
+      "title": "CEO OpenAI Sam Altman: Startup chỉ 3 người cùng đội quân AI agent là hình ảnh của nền kinh tế tương lai",
+      "link": "https://genk.vn/ceo-openai-sam-altman-startup-chi-3-nguoi-cung-doi-quan-ai-agent-la-hinh-anh-cua-nen-kinh-te-tuong-lai-16526121308171073.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-12 15:27",
-      "summary": "Nghiên cứu của các nhà kinh tế học Anthropic dự báo có hơn 50% khả năng AI vượt trội con người trong nhiều lĩnh vực, từ lập trình, y học đến toán học, vào cuối năm 2028.",
-      "title_en": "AI self-improving, could humans be surpassed by 2028?",
-      "title_vi": "AI tự cải tiến, con người có thể bị vượt mặt vào 2028?"
+      "pub_date": "2026-12-13 08:22",
+      "summary": "Người đứng đầu OpenAI vừa gây chú ý khi nhận định các công ty khởi nghiệp siêu tinh gọn chỉ có ba nhà sáng lập nhưng điều phối hàng nghìn trợ lý AI đang hé lộ cách vận hành của nền kinh tế tương lai.",
+      "title_en": "OpenAI CEO Sam Altman: A 3-person startup with an army of AI agents is the image of the future economy",
+      "title_vi": "CEO OpenAI Sam Altman: Startup chỉ 3 người cùng đội quân AI agent là hình ảnh của nền kinh tế tương lai"
     },
     {
-      "title": "Chuyên gia: Sinh viên biết dùng AI vẫn khó xin việc nếu thiếu kỹ năng này",
-      "link": "https://dantri.com.vn/cong-nghe/chuyen-gia-sinh-vien-biet-dung-ai-van-kho-xin-viec-neu-thieu-ky-nang-nay-20261211110244477.htm",
+      "title": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống",
+      "link": "https://dantri.com.vn/cong-nghe/toa-dam-truc-tuyen-bao-mat-khi-su-dung-ai-trong-doi-song-20261212210536297.htm",
       "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-12 15:20",
-      "summary": "(Dân trí) - Những công việc đơn giản từng giúp sinh viên mới tốt nghiệp tích lũy kinh nghiệm đang dần được AI đảm nhận. Chuyên gia cho rằng người trẻ phải đáp ứng yêu cầu cao hơn để cạnh tranh.",
-      "title_en": "Expert: Students who can use AI still struggle to find jobs if lacking this skill",
-      "title_vi": "Chuyên gia: Sinh viên biết dùng AI vẫn khó xin việc nếu thiếu kỹ năng này"
+      "pub_date": "2026-12-13 08:06",
+      "summary": "(Dân trí) - AI ngày càng được sử dụng phổ biến trong đời sống. Tuy nhiên, đi kèm với đó là những nguy cơ mất an toàn thông tin. Làm thế nào để khai thác lợi ích của AI mà vẫn bảo vệ quyền riêng tư?",
+      "title_en": "Online seminar: Security when using AI in daily life",
+      "title_vi": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống"
     },
     {
-      "title": "Is AI killing Advent of Code? It's half the size it used to be",
-      "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-12 14:46",
-      "summary": "Article URL: https://blog.peng.ly/advent-of-code-is-shrinking/ Comments URL: https://news.ycombinator.com/item?id=50863489 Points: 22 # Comments: 39",
-      "title_en": "Is AI killing Advent of Code? It's half the size it used to be",
-      "title_vi": "AI có đang giết chết Advent of Code? Quy mô chỉ còn một nửa so với trước đây"
-    },
-    {
-      "title": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ",
-      "link": "https://genk.vn/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-12 14:01",
-      "summary": "GPU hơn 5 năm tuổi được tính chuyện hồi sinh, DDR4 trở lại, laptop có thể giảm từ 16GB xuống 8GB RAM. Cơn sốt AI đang đặt ngành PC trước một nghịch lý: công nghệ tiến lên, nhưng cấu hình người dùng mu",
-      "title_en": "AI advances into the future, PC users pushed back to the past",
-      "title_vi": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ"
-    },
-    {
-      "title": "AI tìm ra lỗ hổng Windows, hacker lập tức tận dụng: Hàng nghìn máy chủ trúng đòn, Microsoft phải tung thêm bản vá khẩn",
-      "link": "https://genk.vn/ai-tim-ra-lo-hong-windows-hacker-lap-tuc-tan-dung-hang-nghin-may-chu-trung-don-microsoft-phai-tung-them-ban-va-khan-165261212112240155.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-12 11:22",
-      "summary": "Vừa phát hành bản cập nhật bảo mật tháng 12, Microsoft tiếp tục phải xử lý một đợt tấn công nhằm vào hệ thống máy chủ web. AI xuất hiện ở cả hai phía: giúp nhà nghiên cứu tìm lỗ hổng và giúp kẻ tấn cô",
-      "title_en": "AI discovers Windows vulnerability, hackers immediately exploit: thousands of servers hit, Microsoft rushes emergency patch",
-      "title_vi": "AI tìm ra lỗ hổng Windows, hacker lập tức tận dụng: Hàng nghìn máy chủ trúng đòn, Microsoft phải tung thêm bản vá khẩn"
-    },
-    {
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "link": "https://eraofai.org/",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-12 08:34",
-      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 70 # Comments: 22",
-      "title_en": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "title_vi": "Show HN: Kỷ nguyên AI: dòng thời gian mở về trí tuệ nhân tạo từ năm 1700"
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-12 07:11",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "title_en": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "title_vi": "Dự án mới nhất của đồng sáng lập Zoox là robot giao hàng biến hình"
+      "pub_date": "2026-12-13 03:50",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "title_en": "Google may have paused its work with data labeling startup Mercor",
+      "title_vi": "Google có thể đã tạm dừng hợp tác với startup dán nhãn dữ liệu Mercor"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-13 01:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+      "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title_vi": "Cựu nhân viên an toàn của OpenAI và Anthropic tìm đến các nhà lập pháp để kiềm chế chủ cũ"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-13 00:27",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "title_en": "OpenAI reportedly sees major revenue slowdown",
+      "title_vi": "OpenAI được cho là chứng kiến doanh thu tăng trưởng chậm lại đáng kể"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-13 00:24",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w",
+      "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_vi": "Số liệu mới về nước và điện của OpenAI đang bỏ lỡ bức tranh tổng thể"
+    },
+    {
+      "title": "Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét",
+      "link": "https://genk.vn/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-12 22:13",
+      "summary": "Rời phòng thí nghiệm AI hàng đầu thế giới để làm lãnh đạo ở một ngân hàng, TS. Phạm Hy Hiếu nhận lại cả sự chú ý lẫn nhiều câu hỏi.",
+      "title_en": "From OpenAI to Techcombank: AI talent returning home and the cost of scrutiny",
+      "title_vi": "Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét"
     }
   ]
 }

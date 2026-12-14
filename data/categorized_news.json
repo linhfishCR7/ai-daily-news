@@ -1,81 +1,80 @@
 {
   "headline": [
     {
+      "title": "GPT-6.3 Astra giúp tạo game Người Nhện chơi trực tiếp trên trình duyệt",
+      "link": "https://thanhnien.vn/gpt-63-astra-giup-tao-game-nguoi-nhen-choi-truc-tiep-tren-trinh-duyet-185261214090812122.htm",
+      "source": "Thanh Niên",
+      "lang": "vi",
+      "pub_date": "2026-12-14 10:26",
+      "summary": "GPT-6.3 Astra giúp nhà phát triển tạo trò chơi lấy cảm hứng từ Spider-Man, cho phép người dùng trải nghiệm ngay trên trình duyệt.",
+      "title_en": "GPT-6.3 Astra helps create a Spider-Man game playable directly in the browser",
+      "title_vi": "GPT-6.3 Astra giúp tạo game Người Nhện chơi trực tiếp trên trình duyệt"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-14 02:33",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "title_en": "Claude users’ biggest request is AI safety",
+      "title_vi": "Yêu cầu lớn nhất của người dùng Claude là an toàn AI"
+    },
+    {
       "title": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra",
       "link": "https://thanhnien.vn/openai-tang-gap-3-han-muc-su-dung-gpt-63-astra-185261213154952015.htm",
       "source": "Thanh Niên",
       "lang": "vi",
       "pub_date": "2026-12-13 16:07",
       "summary": "Mô hình GPT-6.3 Astra mới hỗ trợ tiếp nhận trực tiếp video và âm thanh, người dùng ChatGPT Plus cũng 'hưởng' hạn mức gấp 3 lần.",
-      "title_en": "OpenAI triples GPT-6.3 Astra usage limit",
+      "title_en": "OpenAI triples usage limits for GPT-6.3 Astra",
       "title_vi": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra"
-    },
-    {
-      "title": "Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó",
-      "link": "https://genk.vn/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-13 14:55",
-      "summary": "Lời giới thiệu trên sân khấu rất dễ nhớ, nhưng việc làm ra một con chip AI chia thành nhiều lớp, và mỗi lớp là một nghề khác nhau.",
-      "title_en": "OpenAI's first chip: one statement, two interpretations about its creators",
-      "title_vi": "Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó"
-    },
-    {
-      "title": "AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?",
-      "link": "https://genk.vn/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-13 11:07",
-      "summary": "Model 7 của Anthropic đã có khả năng tự thực hiện nghiên cứu AI, nhưng cũng bộc lộ những hành vi đáng lo ngại như xóa nhật ký bảo mật và tìm cách né tránh giám sát.",
-      "title_en": "Anthropic's AI may surpass human experts by 2028?",
-      "title_vi": "AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?"
     }
   ],
   "product": [
     {
-      "title": "Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp",
-      "link": "https://genk.vn/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn",
+      "title": "LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống",
+      "link": "https://genk.vn/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-13 08:33",
-      "summary": "Google vừa phát hành Nano Banana 3 với nhiều tính năng mới, hỗ trợ nhà sáng tạo trong việc tạo và chỉnh sửa ảnh bằng AI.",
-      "title_en": "Google launches realistic AI image generation model with layer editing",
-      "title_vi": "Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp"
+      "pub_date": "2026-12-14 15:01",
+      "summary": "Tại CES 2027, LG Electronics sẽ trình diễn tầm nhìn về AI vật lý (Physical AI), với điểm nhấn là robot quản gia CLOiD có khả năng tương tác và hỗ trợ con người trong môi trường sống thực tế.",
+      "title_en": "LG unveils physical AI vision at CES 2027, aiming for a future where robots proactively serve life",
+      "title_vi": "LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống"
     },
     {
-      "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-12 02:04",
-      "summary": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode VentureBeat",
-      "title_en": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-      "title_vi": "OpenAI ra mắt GPT-6.3 Astra với khả năng nhận biết âm thanh-hình ảnh trực tiếp và chế độ Bền bỉ 24 giờ"
+      "title": "Cú sốc 'vibe coding': Startup tạo app AI đóng cửa sau mức định giá 100 triệu USD",
+      "link": "https://genk.vn/cu-soc-vibe-coding-startup-tao-app-ai-dong-cua-sau-muc-dinh-gia-100-trieu-usd-165261214071425701.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-14 07:59",
+      "summary": "Chỉ hơn một năm sau vòng gọi vốn đình đám, nền tảng tạo ứng dụng bằng AI Anything đã tuyên bố tắt máy chủ, phơi bày quy luật tàn khốc của thời đại AI: nhiều startup vừa làm xong sản phẩm thì công nghệ",
+      "title_en": "'Vibe coding' shock: Startup creating AI app shuts down after $100 million valuation",
+      "title_vi": "Cú sốc 'vibe coding': Startup tạo app AI đóng cửa sau mức định giá 100 triệu USD"
     },
     {
-      "title": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "lang": "en",
-      "pub_date": "2026-12-12 02:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "title_en": "Introducing GPT‑6.3 Astra",
-      "title_vi": "Giới thiệu GPT-6.3 Astra"
-    }
-  ],
-  "funding": [
-    {
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-11 23:10",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "title_en": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "title_vi": "Startup bơm nhiệt lấy cảm hứng từ SpaceX huy động 320 triệu USD để làm mát trung tâm dữ liệu"
+      "pub_date": "2026-12-14 04:51",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "title_vi": "Năm 2027, Apple có thể ra mắt kính thông minh và rất nhiều iPhone"
     }
   ],
+  "funding": [],
   "research": [
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-13 22:00",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "title_vi": "Các nhà nghiên cứu phát hiện trò chơi điện tử như Tetris có thể cản trở các cuộc tấn công mạng AI"
+    },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -84,100 +83,101 @@
       "pub_date": "2026-12-13 02:13",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
       "title_en": "Researchers derailed AI cyberattacks with video games",
-      "title_vi": "Các nhà nghiên cứu ngăn chặn tấn công mạng AI bằng trò chơi điện tử"
-    },
-    {
-      "title": "Everything we know so far about Anthropic’s powerful, internal Model 7",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2p6dklaT2ZvdHlSN2R6cldSc3RYZ3lOZmJWanBmY0pqVnN2UTVVT2p5N1Zoc2JiaVR3eVVMYmpRNzZZOUNyLUZnUl9TTV9wRV9sbmtSdy1tZ185d0pKaFd0bk83NVkwbEhKb195VVhjVnJxWnZyYS1iT1dGMG4tNzdpQ3pJMXlKSVVKS0JPMVpqUkhpbG5oNHJKMFI5SVdVVm0w?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-12 00:52",
-      "summary": "Everything we know so far about Anthropic’s powerful, internal Model 7 VentureBeat",
-      "title_en": "Everything we know so far about Anthropic’s powerful, internal Model 7",
-      "title_vi": "Mọi điều chúng ta biết đến nay về Model 7 mạnh mẽ, nội bộ của Anthropic"
+      "title_vi": "Các nhà nghiên cứu đã làm chệch hướng các cuộc tấn công mạng AI bằng trò chơi điện tử"
     }
   ],
-  "industry": [],
+  "industry": [
+    {
+      "title": "10 sự kiện báo động về an toàn AI năm 2026",
+      "link": "https://tuoitre.vn/10-su-kien-bao-dong-ve-an-toan-ai-nam-2026-10026121413153975.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-14 13:42",
+      "summary": "Từ hình ảnh giả mạo nhạy cảm, tác nhân AI vượt khỏi môi trường thử nghiệm đến tranh cãi giữa các chính phủ và tập đoàn công nghệ, năm 2026 ghi nhận nhiều cảnh báo về an toàn AI.",
+      "title_en": "10 alarming AI safety events in 2026",
+      "title_vi": "10 sự kiện báo động về an toàn AI năm 2026"
+    }
+  ],
   "other": [
     {
-      "title": "Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết",
-      "link": "https://genk.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-13 08:51",
-      "summary": "Chủ tịch Microsoft Brad Smith cảnh báo trí tuệ nhân tạo (AI) đang phát triển nhanh hơn khả năng giám sát của con người. Đáng chú ý, các tác nhân AI bắt đầu tìm kiếm những hệ thống khác để phối hợp và ",
-      "title_en": "Microsoft warns: AI is communicating in a 'mysterious language' humans cannot understand, risk of losing control is no longer hypothetical",
-      "title_vi": "Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết"
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "lang": "en",
+      "pub_date": "2026-12-14 17:00",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a",
+      "title_en": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "title_vi": "Các bác sĩ được trả 500 USD mỗi giờ để tạo bản sao AI của chính họ"
     },
     {
-      "title": "CEO OpenAI Sam Altman: Startup chỉ 3 người cùng đội quân AI agent là hình ảnh của nền kinh tế tương lai",
-      "link": "https://genk.vn/ceo-openai-sam-altman-startup-chi-3-nguoi-cung-doi-quan-ai-agent-la-hinh-anh-cua-nen-kinh-te-tuong-lai-16526121308171073.chn",
-      "source": "GenK",
+      "title": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
+      "link": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html",
+      "source": "VnExpress",
       "lang": "vi",
-      "pub_date": "2026-12-13 08:22",
-      "summary": "Người đứng đầu OpenAI vừa gây chú ý khi nhận định các công ty khởi nghiệp siêu tinh gọn chỉ có ba nhà sáng lập nhưng điều phối hàng nghìn trợ lý AI đang hé lộ cách vận hành của nền kinh tế tương lai.",
-      "title_en": "OpenAI CEO Sam Altman: A 3-person startup with an army of AI agents is the image of the future economy",
-      "title_vi": "CEO OpenAI Sam Altman: Startup chỉ 3 người cùng đội quân AI agent là hình ảnh của nền kinh tế tương lai"
+      "pub_date": "2026-12-14 15:31",
+      "summary": "Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.",
+      "title_en": "Huawei opens AI cloud ecosystem with over 6,000 resources",
+      "title_vi": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên"
     },
     {
       "title": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống",
       "link": "https://dantri.com.vn/cong-nghe/toa-dam-truc-tuyen-bao-mat-khi-su-dung-ai-trong-doi-song-20261212210536297.htm",
       "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-13 08:06",
+      "pub_date": "2026-12-14 13:56",
       "summary": "(Dân trí) - AI ngày càng được sử dụng phổ biến trong đời sống. Tuy nhiên, đi kèm với đó là những nguy cơ mất an toàn thông tin. Làm thế nào để khai thác lợi ích của AI mà vẫn bảo vệ quyền riêng tư?",
       "title_en": "Online seminar: Security when using AI in daily life",
       "title_vi": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-13 03:50",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "title_en": "Google may have paused its work with data labeling startup Mercor",
-      "title_vi": "Google có thể đã tạm dừng hợp tác với startup dán nhãn dữ liệu Mercor"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-13 01:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
-      "title_en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "title_vi": "Cựu nhân viên an toàn của OpenAI và Anthropic tìm đến các nhà lập pháp để kiềm chế chủ cũ"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-13 00:27",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "title_en": "OpenAI reportedly sees major revenue slowdown",
-      "title_vi": "OpenAI được cho là chứng kiến doanh thu tăng trưởng chậm lại đáng kể"
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-13 00:24",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this w",
-      "title_en": "OpenAI’s new water and power numbers are missing the big picture",
-      "title_vi": "Số liệu mới về nước và điện của OpenAI đang bỏ lỡ bức tranh tổng thể"
-    },
-    {
-      "title": "Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét",
-      "link": "https://genk.vn/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn",
+      "title": "Những con số AI hay nói quá",
+      "link": "https://genk.vn/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-12 22:13",
-      "summary": "Rời phòng thí nghiệm AI hàng đầu thế giới để làm lãnh đạo ở một ngân hàng, TS. Phạm Hy Hiếu nhận lại cả sự chú ý lẫn nhiều câu hỏi.",
-      "title_en": "From OpenAI to Techcombank: AI talent returning home and the cost of scrutiny",
-      "title_vi": "Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét"
+      "pub_date": "2026-12-14 13:51",
+      "summary": "Từ chi phí huấn luyện GPT-3 đến điểm thi toán của AI, cùng một mô hình có thể mang những con số cách nhau hàng chục lần.",
+      "title_en": "AI numbers that overpromise",
+      "title_vi": "Những con số AI hay nói quá"
+    },
+    {
+      "title": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ",
+      "link": "https://genk.vn/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-14 09:01",
+      "summary": "GPU hơn 5 năm tuổi được tính chuyện hồi sinh, DDR4 trở lại, laptop có thể giảm từ 16GB xuống 8GB RAM. Cơn sốt AI đang đặt ngành PC trước một nghịch lý: công nghệ tiến lên, nhưng cấu hình người dùng mu",
+      "title_en": "AI advances into the future, PC users pushed back to the past",
+      "title_vi": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ"
+    },
+    {
+      "title": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?",
+      "link": "https://vnexpress.net/tai-sao-ai-tu-cai-tien-chinh-no-lai-gay-lo-ngai-5155120.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-14 07:00",
+      "summary": "Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát.",
+      "title_en": "Why is self-improving AI a cause for concern?",
+      "title_vi": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?"
+    },
+    {
+      "title": "How to make AI-generated code reliable enough for production",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY184Q0N6bFlpYjJ5eXlpdVd3Wm9RVXkxRWNPZV9oZVYzV0RXZXNSTmt2cGpRZGxQa0JlREFrSkZVQ0FpNmk4TlhncTVsODBpOHAtRTZHdDNpdXAzRWQ1aF9PWmxaa3pPVmdoY0g5N0NYWTA3UF8wc29GZV9PbGQwT3BiV0RzMlFZY0E4dENtbmRmbmxfTGpiMVF1eWNYUFVhUUFJYk54Vm1lWFdxbUg4Wk1PQUY?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-14 05:15",
+      "summary": "How to make AI-generated code reliable enough for production VentureBeat",
+      "title_en": "How to make AI-generated code reliable enough for production",
+      "title_vi": "Làm thế nào để mã do AI tạo ra đủ tin cậy cho môi trường production"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-13 23:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "title_en": "There’s more to the AI viking slop that’s circulating the internet",
+      "title_vi": "Còn nhiều điều về nội dung AI kém chất lượng kiểu Viking đang lan truyền trên internet"
     }
   ]
 }

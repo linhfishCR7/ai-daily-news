@@ -1,183 +1,263 @@
 {
   "headline": [
     {
-      "title": "GPT-6.3 Astra giúp tạo game Người Nhện chơi trực tiếp trên trình duyệt",
-      "link": "https://thanhnien.vn/gpt-63-astra-giup-tao-game-nguoi-nhen-choi-truc-tiep-tren-trinh-duyet-185261214090812122.htm",
-      "source": "Thanh Niên",
+      "title": "Hai câu lệnh, 45 phút: GPT-6.3 tạo game kinh dị kiểu Dead Space, có cả màn đấu trùm mà chỉ nặng 28MB",
+      "link": "https://genk.vn/hai-cau-lenh-45-phut-gpt-63-tao-game-kinh-di-kieu-dead-space-co-ca-man-dau-trum-ma-chi-nang-28mb-165261215203830173.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-14 10:26",
-      "summary": "GPT-6.3 Astra giúp nhà phát triển tạo trò chơi lấy cảm hứng từ Spider-Man, cho phép người dùng trải nghiệm ngay trên trình duyệt.",
-      "title_en": "GPT-6.3 Astra helps create a Spider-Man game playable directly in the browser",
-      "title_vi": "GPT-6.3 Astra giúp tạo game Người Nhện chơi trực tiếp trên trình duyệt"
+      "pub_date": "2026-12-15 20:38",
+      "summary": "Game chạy ngay trên trình duyệt, đưa người chơi khám phá con tàu đầy quái vật và kết thúc bằng một cuộc chạm trán với trùm.",
+      "title_en": "Two commands, 45 minutes: GPT-6.3 creates Dead Space-style horror game with boss fight, only 28MB",
+      "title_vi": "Hai câu lệnh, 45 phút: GPT-6.3 tạo game kinh dị kiểu Dead Space, có cả màn đấu trùm mà chỉ nặng 28MB"
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-14 02:33",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "title_en": "Claude users’ biggest request is AI safety",
-      "title_vi": "Yêu cầu lớn nhất của người dùng Claude là an toàn AI"
+      "pub_date": "2026-12-15 19:24",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "title_en": "Claude now lets you create widgets on iOS and Android",
+      "title_vi": "Claude hiện cho phép bạn tạo widget trên iOS và Android"
     },
     {
-      "title": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra",
-      "link": "https://thanhnien.vn/openai-tang-gap-3-han-muc-su-dung-gpt-63-astra-185261213154952015.htm",
+      "title": "Google Gemini miễn phí thêm công cụ trợ giúp hữu ích",
+      "link": "https://thanhnien.vn/google-gemini-mien-phi-them-cong-cu-tro-giup-huu-ich-185261215160645525.htm",
       "source": "Thanh Niên",
       "lang": "vi",
-      "pub_date": "2026-12-13 16:07",
-      "summary": "Mô hình GPT-6.3 Astra mới hỗ trợ tiếp nhận trực tiếp video và âm thanh, người dùng ChatGPT Plus cũng 'hưởng' hạn mức gấp 3 lần.",
-      "title_en": "OpenAI triples usage limits for GPT-6.3 Astra",
-      "title_vi": "OpenAI tăng gấp 3 hạn mức sử dụng GPT-6.3 Astra"
+      "pub_date": "2026-12-15 18:48",
+      "summary": "Google đưa AI Agent vào Gemini miễn phí tại một số thị trường, cho phép trợ lý tự xử lý email, lịch trình và nhiều công việc.",
+      "title_en": "Google Gemini free adds useful helper tool",
+      "title_vi": "Google Gemini miễn phí thêm công cụ trợ giúp hữu ích"
     }
   ],
   "product": [
     {
-      "title": "LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống",
-      "link": "https://genk.vn/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-14 15:01",
-      "summary": "Tại CES 2027, LG Electronics sẽ trình diễn tầm nhìn về AI vật lý (Physical AI), với điểm nhấn là robot quản gia CLOiD có khả năng tương tác và hỗ trợ con người trong môi trường sống thực tế.",
-      "title_en": "LG unveils physical AI vision at CES 2027, aiming for a future where robots proactively serve life",
-      "title_vi": "LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống"
+      "title": "Aegir Insights Launches AI Energy Bench",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DQXZUSDJTMTV4SnVKamZPakx6aENhN0JvMFNQRGs4UktyN3NTaEpNdlBWRDN3d2NQMFFlZFVOT2hrazZIVk5Wcld3MnhWMGNDN1NCNDVNTVBNbGZkWFRSdnBBZWxQcHgwNkp4Zm8xUVc3STZzVnAzS29hWnA?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-15 15:30",
+      "summary": "Aegir Insights Launches AI Energy Bench VentureBeat",
+      "title_en": "Aegir Insights Launches AI Energy Bench",
+      "title_vi": "Aegir Insights ra mắt AI Energy Bench"
     },
     {
-      "title": "Cú sốc 'vibe coding': Startup tạo app AI đóng cửa sau mức định giá 100 triệu USD",
-      "link": "https://genk.vn/cu-soc-vibe-coding-startup-tao-app-ai-dong-cua-sau-muc-dinh-gia-100-trieu-usd-165261214071425701.chn",
-      "source": "GenK",
+      "title": "iOS 27.3 ra mắt, Siri AI được bổ sung tiếng Việt",
+      "link": "https://dantri.com.vn/cong-nghe/ios-273-ra-mat-siri-ai-duoc-bo-sung-tieng-viet-20261213234727704.htm",
+      "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-14 07:59",
-      "summary": "Chỉ hơn một năm sau vòng gọi vốn đình đám, nền tảng tạo ứng dụng bằng AI Anything đã tuyên bố tắt máy chủ, phơi bày quy luật tàn khốc của thời đại AI: nhiều startup vừa làm xong sản phẩm thì công nghệ",
-      "title_en": "'Vibe coding' shock: Startup creating AI app shuts down after $100 million valuation",
-      "title_vi": "Cú sốc 'vibe coding': Startup tạo app AI đóng cửa sau mức định giá 100 triệu USD"
+      "pub_date": "2026-12-15 08:34",
+      "summary": "(Dân trí) - Apple chính thức phát hành iOS 27.3, bổ sung hỗ trợ tiếng Việt cho Siri AI thế hệ mới, cho phép thực hiện nhiều tác vụ phức tạp trên các ứng dụng như Mail, Ảnh, Lịch và Sức khỏe.",
+      "title_en": "iOS 27.3 released, Siri AI adds Vietnamese support",
+      "title_vi": "iOS 27.3 ra mắt, Siri AI được bổ sung tiếng Việt"
     },
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVJRZVJlWWp2SXVVV3p0djJwcnh1UXJ2dXg1b1hZSXpaR2ZuUjdNSTFkczRrOG1aNWIzSzlUTi1hN3VaLWF6X2REZnNtRUNsZFgzRHNhODdIbVpyc3NkZXdJSGdyVnMzcDUzOFhJbjBuTmYyMHJHa25UZ1JNcV81bzd3RkEzc0dKMlY2bXNPamctWGg4RFNKaElKTnZEUG9CVFFEcEtla1N2WlI5TnBQZjVid2h6MGZZZG5yQzhRb1BGUGlXYVFhcXNpeUxDUUhxb1F2OUZRQW1BeVRUOFBoMmFXa1pDcGlw?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-15 02:43",
+      "summary": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime VentureBeat",
+      "title_en": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "title_vi": "OpenAI ra mắt Skydive, tác nhân nghe nhìn liên tục điều khiển toàn bộ máy tính của bạn bằng giọng nói gần như thời gian thực"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-14 04:51",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "title_en": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "title_vi": "Năm 2027, Apple có thể ra mắt kính thông minh và rất nhiều iPhone"
-    }
-  ],
-  "funding": [],
-  "research": [
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-13 22:00",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "title_en": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "title_vi": "Các nhà nghiên cứu phát hiện trò chơi điện tử như Tetris có thể cản trở các cuộc tấn công mạng AI"
+      "pub_date": "2026-12-15 02:32",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "title_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "title_vi": "Apple cho biết Siri Recap và Live Rewind sẽ không có trong bản cập nhật phần mềm mới nhất"
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-13 02:13",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perfor",
-      "title_en": "Researchers derailed AI cyberattacks with video games",
-      "title_vi": "Các nhà nghiên cứu đã làm chệch hướng các cuộc tấn công mạng AI bằng trò chơi điện tử"
+      "pub_date": "2026-12-15 01:32",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since",
+      "title_en": "Apple’s iOS 27.3 update expands Siri AI",
+      "title_vi": "Bản cập nhật iOS 27.3 của Apple mở rộng Siri AI"
     }
   ],
+  "funding": [
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-15 21:00",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "title_en": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "title_vi": "Freebuff huy động 15 triệu USD với kỳ vọng quảng cáo có thể chi trả cho các công cụ AI miễn phí"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-15 03:41",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "title_en": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "title_vi": "Perplexity huy động vốn ở mức định giá 35 tỷ USD với sự tham gia của Nvidia"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-15 00:00",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "title_en": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "title_vi": "Kara huy động 8,2 triệu USD để làm mát chip AI bằng kim cương nhân tạo"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source": "NVIDIA",
+      "lang": "en",
+      "pub_date": "2026-12-15 00:00",
+      "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applicat",
+      "title_en": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "title_vi": "Doanh nghiệp nên đầu tư vào điều gì khi các mô hình AI ngày càng tốt hơn?"
+    }
+  ],
+  "research": [],
   "industry": [
     {
-      "title": "10 sự kiện báo động về an toàn AI năm 2026",
-      "link": "https://tuoitre.vn/10-su-kien-bao-dong-ve-an-toan-ai-nam-2026-10026121413153975.htm",
-      "source": "Tuổi Trẻ",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-15 22:11",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "title_en": "Nvidia reportedly pauses AI chip shipments to China",
+      "title_vi": "Nvidia được cho là tạm dừng vận chuyển chip AI sang Trung Quốc"
+    },
+    {
+      "title": "The workforce intelligence gap holding back your AI strategy",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5",
+      "source": "VentureBeat",
+      "lang": "en",
+      "pub_date": "2026-12-15 22:00",
+      "summary": "The workforce intelligence gap holding back your AI strategy VentureBeat",
+      "title_en": "The workforce intelligence gap holding back your AI strategy",
+      "title_vi": "Khoảng cách trí tuệ lực lượng lao động đang kìm hãm chiến lược AI của bạn"
+    },
+    {
+      "title": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI",
+      "link": "https://genk.vn/nu-luat-su-trung-quoc-qua-doi-vi-xuat-huyet-nao-sau-4-thang-bi-than-chu-khung-bo-tinh-than-bang-loi-khuyen-cua-ai-165261215101738732.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-14 13:42",
-      "summary": "Từ hình ảnh giả mạo nhạy cảm, tác nhân AI vượt khỏi môi trường thử nghiệm đến tranh cãi giữa các chính phủ và tập đoàn công nghệ, năm 2026 ghi nhận nhiều cảnh báo về an toàn AI.",
-      "title_en": "10 alarming AI safety events in 2026",
-      "title_vi": "10 sự kiện báo động về an toàn AI năm 2026"
+      "pub_date": "2026-12-15 14:25",
+      "summary": "Bị thân chủ gọi điện, nhắn tin chất vấn chuyên môn suốt nhiều tháng dựa trên các thông tin từ chatbot AI nhưng không thể từ chối vì quy định trợ giúp pháp lý, nữ luật sư 48 tuổi tại Hồ Bắc đã gục ngã ",
+      "title_en": "Chinese female lawyer dies of brain hemorrhage after 4 months of psychological terror from client using AI advice",
+      "title_vi": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI"
+    },
+    {
+      "title": "Bị kiện sau vụ xả súng ở Canada, OpenAI lập tức cho ChatGPT quyền tự ngắt chat và khóa tài khoản",
+      "link": "https://genk.vn/bi-kien-sau-vu-xa-sung-o-canada-openai-lap-tuc-cho-chatgpt-quyen-tu-ngat-chat-va-khoa-tai-khoan-165261215135025955.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-15 13:50",
+      "summary": "Chỉ một ngày sau khi hồ sơ tòa án phơi bày hàng chục nghìn tin nhắn bạo lực của nghi phạm xả súng tại Canada, OpenAI vừa triển khai cơ chế can thiệp khẩn giúp ChatGPT tự cảnh báo, dừng hội thoại và hạ",
+      "title_en": "Sued after Canadian shooting, OpenAI immediately gives ChatGPT power to self-disconnect chats and lock accounts",
+      "title_vi": "Bị kiện sau vụ xả súng ở Canada, OpenAI lập tức cho ChatGPT quyền tự ngắt chat và khóa tài khoản"
+    },
+    {
+      "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
+      "link": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-15 07:59",
+      "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
+      "title_en": "Nearly 80 US government agencies attacked by AI-powered hackers",
+      "title_vi": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công"
     }
   ],
   "other": [
     {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
+      "title": "Public’s new trading platform is built around AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-14 17:00",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper a",
-      "title_en": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "title_vi": "Các bác sĩ được trả 500 USD mỗi giờ để tạo bản sao AI của chính họ"
+      "pub_date": "2026-12-15 23:03",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up ",
+      "title_en": "Public’s new trading platform is built around AI",
+      "title_vi": "Nền tảng giao dịch mới của Public được xây dựng quanh AI"
     },
     {
-      "title": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên",
-      "link": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-14 15:31",
-      "summary": "Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.",
-      "title_en": "Huawei opens AI cloud ecosystem with over 6,000 resources",
-      "title_vi": "Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên"
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-15 22:47",
+      "summary": "",
+      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_vi": "Ash điều khiển cánh tay robot thật từ Jetson 8 GB, với các kỹ năng học trong mô phỏng"
     },
     {
-      "title": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống",
-      "link": "https://dantri.com.vn/cong-nghe/toa-dam-truc-tuyen-bao-mat-khi-su-dung-ai-trong-doi-song-20261212210536297.htm",
-      "source": "Dân trí",
-      "lang": "vi",
-      "pub_date": "2026-12-14 13:56",
-      "summary": "(Dân trí) - AI ngày càng được sử dụng phổ biến trong đời sống. Tuy nhiên, đi kèm với đó là những nguy cơ mất an toàn thông tin. Làm thế nào để khai thác lợi ích của AI mà vẫn bảo vệ quyền riêng tư?",
-      "title_en": "Online seminar: Security when using AI in daily life",
-      "title_vi": "Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống"
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-15 22:13",
+      "summary": "",
+      "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title_vi": "Xây dựng mô hình nền tảng dạng bảng mạnh mẽ và thích ứng theo miền"
     },
     {
-      "title": "Những con số AI hay nói quá",
-      "link": "https://genk.vn/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn",
+      "title": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "pub_date": "2026-12-15 22:00",
+      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "title_en": "How scientists really use AI, according to new data",
+      "title_vi": "Cách các nhà khoa học thực sự sử dụng AI theo dữ liệu mới"
+    },
+    {
+      "title": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "lang": "en",
+      "pub_date": "2026-12-15 21:00",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "title_en": "3 things we learned from 60 million AI interactions",
+      "title_vi": "3 điều chúng tôi học được từ 60 triệu tương tác AI"
+    },
+    {
+      "title": "Hàn Quốc chính thức cung cấp dịch vụ AI miễn phí cho toàn dân từ 15/12",
+      "link": "https://genk.vn/han-quoc-chinh-thuc-cung-cap-dich-vu-ai-mien-phi-cho-toan-dan-tu-15-12-165261215203443978.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-14 13:51",
-      "summary": "Từ chi phí huấn luyện GPT-3 đến điểm thi toán của AI, cùng một mô hình có thể mang những con số cách nhau hàng chục lần.",
-      "title_en": "AI numbers that overpromise",
-      "title_vi": "Những con số AI hay nói quá"
+      "pub_date": "2026-12-15 20:34",
+      "summary": "Bắt đầu từ ngày 15/12, Chính phủ Hàn Quốc chính thức kích hoạt chương trình phổ cập trí tuệ nhân tạo toàn quốc mang tên \"AI cho mọi người\" (AI for All).",
+      "title_en": "South Korea officially provides free AI services to all citizens from December 15",
+      "title_vi": "Hàn Quốc chính thức cung cấp dịch vụ AI miễn phí cho toàn dân từ 15/12"
     },
     {
-      "title": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ",
-      "link": "https://genk.vn/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-14 09:01",
-      "summary": "GPU hơn 5 năm tuổi được tính chuyện hồi sinh, DDR4 trở lại, laptop có thể giảm từ 16GB xuống 8GB RAM. Cơn sốt AI đang đặt ngành PC trước một nghịch lý: công nghệ tiến lên, nhưng cấu hình người dùng mu",
-      "title_en": "AI advances into the future, PC users pushed back to the past",
-      "title_vi": "AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ"
-    },
-    {
-      "title": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?",
-      "link": "https://vnexpress.net/tai-sao-ai-tu-cai-tien-chinh-no-lai-gay-lo-ngai-5155120.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-14 07:00",
-      "summary": "Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát.",
-      "title_en": "Why is self-improving AI a cause for concern?",
-      "title_vi": "Tại sao AI tự cải tiến chính nó lại gây lo ngại?"
-    },
-    {
-      "title": "How to make AI-generated code reliable enough for production",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY184Q0N6bFlpYjJ5eXlpdVd3Wm9RVXkxRWNPZV9oZVYzV0RXZXNSTmt2cGpRZGxQa0JlREFrSkZVQ0FpNmk4TlhncTVsODBpOHAtRTZHdDNpdXAzRWQ1aF9PWmxaa3pPVmdoY0g5N0NYWTA3UF8wc29GZV9PbGQwT3BiV0RzMlFZY0E4dENtbmRmbmxfTGpiMVF1eWNYUFVhUUFJYk54Vm1lWFdxbUg4Wk1PQUY?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-14 05:15",
-      "summary": "How to make AI-generated code reliable enough for production VentureBeat",
-      "title_en": "How to make AI-generated code reliable enough for production",
-      "title_vi": "Làm thế nào để mã do AI tạo ra đủ tin cậy cho môi trường production"
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-13 23:00",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "title_en": "There’s more to the AI viking slop that’s circulating the internet",
-      "title_vi": "Còn nhiều điều về nội dung AI kém chất lượng kiểu Viking đang lan truyền trên internet"
+      "pub_date": "2026-12-15 19:41",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "title_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_vi": "CMA của Anh yêu cầu WhatsApp cho phép các tác nhân AI khác sau khi chặn Instinct"
+    },
+    {
+      "title": "Sau 15 năm, lãnh đạo Apple nói về Siri AI: “Đây là Siri mà chúng tôi luôn mong muốn”",
+      "link": "https://genk.vn/sau-15-nam-lanh-dao-apple-noi-ve-siri-ai-day-la-siri-ma-chung-toi-luon-mong-muon-165261215152205735.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-15 19:17",
+      "summary": "Trong cuộc trò chuyện tại Singapore nhân dịp Siri AI hỗ trợ tiếng Việt, Phó chủ tịch cấp cao Apple Greg Joswiak cho biết công ty không chỉ cải thiện năng lực của trợ lý ảo mà còn xây dựng được nền tản",
+      "title_en": "After 15 years, Apple leader says about Siri AI: \"This is the Siri we've always wanted\"",
+      "title_vi": "Sau 15 năm, lãnh đạo Apple nói về Siri AI: “Đây là Siri mà chúng tôi luôn mong muốn”"
     }
   ]
 }

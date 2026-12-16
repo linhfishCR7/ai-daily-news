@@ -1,46 +1,66 @@
 {
   "headline": [
     {
-      "title": "Hai câu lệnh, 45 phút: GPT-6.3 tạo game kinh dị kiểu Dead Space, có cả màn đấu trùm mà chỉ nặng 28MB",
-      "link": "https://genk.vn/hai-cau-lenh-45-phut-gpt-63-tao-game-kinh-di-kieu-dead-space-co-ca-man-dau-trum-ma-chi-nang-28mb-165261215203830173.chn",
+      "title": "Bộ não đứng sau siêu phẩm Skydive mới của OpenAI: Quái kiệt từng 2 lần bán startup cho Apple và chính OpenAI",
+      "link": "https://genk.vn/bo-nao-dung-sau-sieu-pham-skydive-moi-cua-openai-quai-kiet-tung-2-lan-ban-startup-cho-apple-va-chinh-openai-165261216142210538.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-15 20:38",
-      "summary": "Game chạy ngay trên trình duyệt, đưa người chơi khám phá con tàu đầy quái vật và kết thúc bằng một cuộc chạm trán với trùm.",
-      "title_en": "Two commands, 45 minutes: GPT-6.3 creates Dead Space-style horror game with boss fight, only 28MB",
-      "title_vi": "Hai câu lệnh, 45 phút: GPT-6.3 tạo game kinh dị kiểu Dead Space, có cả màn đấu trùm mà chỉ nặng 28MB"
+      "pub_date": "2026-12-16 15:23",
+      "summary": "Tính năng Skydive mới của OpenAI đã làm giới công nghệ trầm trồ khi điều khiển máy tính bằng giọng nói theo thời gian thực nhanh gấp 26 lần công nghệ cũ.",
+      "title_en": "The brain behind OpenAI's new Skydive masterpiece: A prodigy who sold startups to Apple and OpenAI twice",
+      "title_vi": "Bộ não đứng sau siêu phẩm Skydive mới của OpenAI: Quái kiệt từng 2 lần bán startup cho Apple và chính OpenAI"
     },
     {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-15 19:24",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "title_en": "Claude now lets you create widgets on iOS and Android",
-      "title_vi": "Claude hiện cho phép bạn tạo widget trên iOS và Android"
-    },
-    {
-      "title": "Google Gemini miễn phí thêm công cụ trợ giúp hữu ích",
-      "link": "https://thanhnien.vn/google-gemini-mien-phi-them-cong-cu-tro-giup-huu-ich-185261215160645525.htm",
-      "source": "Thanh Niên",
+      "title": "Google Maps có “đối thủ” chỉ đường lạc: Tin ChatGPT, người leo núi rơi khỏi vách đá",
+      "link": "https://genk.vn/google-maps-co-doi-thu-chi-duong-lac-tin-chatgpt-nguoi-leo-nui-roi-khoi-vach-da-16526121614224879.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-15 18:48",
-      "summary": "Google đưa AI Agent vào Gemini miễn phí tại một số thị trường, cho phép trợ lý tự xử lý email, lịch trình và nhiều công việc.",
-      "title_en": "Google Gemini free adds useful helper tool",
-      "title_vi": "Google Gemini miễn phí thêm công cụ trợ giúp hữu ích"
+      "pub_date": "2026-12-16 14:45",
+      "summary": "Google Maps giờ có thêm “đối thủ” trong những pha chỉ đường khiến người dùng dở khóc dở cười. Nhưng với chatbot AI, cái giá có thể là một cú ngã khỏi vách đá hoặc chuyến trực thăng cứu hộ.",
+      "title_en": "Google Maps has a 'rival' that gives wrong directions: Trusting ChatGPT, a climber fell off a cliff",
+      "title_vi": "Google Maps có “đối thủ” chỉ đường lạc: Tin ChatGPT, người leo núi rơi khỏi vách đá"
+    },
+    {
+      "title": "Viber nói không đọc tin nhắn người dùng, nhưng tab ChatGPT lại đi theo luật khác",
+      "link": "https://genk.vn/viber-noi-khong-doc-tin-nhan-nguoi-dung-nhung-tab-chatgpt-lai-di-theo-luat-khac-165261216143402995.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 14:35",
+      "summary": "Viber cho biết mã hóa đầu cuối khiến ngay cả nhân viên nội bộ cũng không đọc được tin nhắn, còn doanh thu từ người dùng cá nhân tại Việt Nam tăng hơn 90% so với cùng kỳ.",
+      "title_en": "Viber says it doesn't read user messages, but the ChatGPT tab follows different rules",
+      "title_vi": "Viber nói không đọc tin nhắn người dùng, nhưng tab ChatGPT lại đi theo luật khác"
     }
   ],
   "product": [
     {
-      "title": "Aegir Insights Launches AI Energy Bench",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DQXZUSDJTMTV4SnVKamZPakx6aENhN0JvMFNQRGs4UktyN3NTaEpNdlBWRDN3d2NQMFFlZFVOT2hrazZIVk5Wcld3MnhWMGNDN1NCNDVNTVBNbGZkWFRSdnBBZWxQcHgwNkp4Zm8xUVc3STZzVnAzS29hWnA?oc=5",
-      "source": "VentureBeat",
+      "title": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên Apple Watch",
+      "link": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-16 08:25",
+      "summary": "Apple quyết định hoãn phát hành hai tính năng AI có khả năng ghi nhận, tóm tắt hội thoại xung quanh người dùng trên Apple Watch do lo ngại về quyền riêng tư.",
+      "title_en": "Apple indefinitely postpones AI feature that listens to conversations on Apple Watch",
+      "title_vi": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên Apple Watch"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-15 15:30",
-      "summary": "Aegir Insights Launches AI Energy Bench VentureBeat",
-      "title_en": "Aegir Insights Launches AI Energy Bench",
-      "title_vi": "Aegir Insights ra mắt AI Energy Bench"
+      "pub_date": "2026-12-16 01:46",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the w",
+      "title_en": "Muse AI now has a Windows app",
+      "title_vi": "Muse AI hiện đã có ứng dụng Windows"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-15 23:30",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Bel",
+      "title_en": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "title_vi": "Cựu giám đốc Microsoft Joe Belfiore trở lại với ứng dụng AI mới"
     },
     {
       "title": "iOS 27.3 ra mắt, Siri AI được bổ sung tiếng Việt",
@@ -49,41 +69,31 @@
       "lang": "vi",
       "pub_date": "2026-12-15 08:34",
       "summary": "(Dân trí) - Apple chính thức phát hành iOS 27.3, bổ sung hỗ trợ tiếng Việt cho Siri AI thế hệ mới, cho phép thực hiện nhiều tác vụ phức tạp trên các ứng dụng như Mail, Ảnh, Lịch và Sức khỏe.",
-      "title_en": "iOS 27.3 released, Siri AI adds Vietnamese support",
+      "title_en": "iOS 27.3 released, Siri AI adds Vietnamese language support",
       "title_vi": "iOS 27.3 ra mắt, Siri AI được bổ sung tiếng Việt"
     },
     {
-      "title": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaVJRZVJlWWp2SXVVV3p0djJwcnh1UXJ2dXg1b1hZSXpaR2ZuUjdNSTFkczRrOG1aNWIzSzlUTi1hN3VaLWF6X2REZnNtRUNsZFgzRHNhODdIbVpyc3NkZXdJSGdyVnMzcDUzOFhJbjBuTmYyMHJHa25UZ1JNcV81bzd3RkEzc0dKMlY2bXNPamctWGg4RFNKaElKTnZEUG9CVFFEcEtla1N2WlI5TnBQZjVid2h6MGZZZG5yQzhRb1BGUGlXYVFhcXNpeUxDUUhxb1F2OUZRQW1BeVRUOFBoMmFXa1pDcGlw?oc=5",
-      "source": "VentureBeat",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "link": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
       "lang": "en",
-      "pub_date": "2026-12-15 02:43",
-      "summary": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime VentureBeat",
-      "title_en": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
-      "title_vi": "OpenAI ra mắt Skydive, tác nhân nghe nhìn liên tục điều khiển toàn bộ máy tính của bạn bằng giọng nói gần như thời gian thực"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-15 02:32",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "title_en": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "title_vi": "Apple cho biết Siri Recap và Live Rewind sẽ không có trong bản cập nhật phần mềm mới nhất"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-15 01:32",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since",
-      "title_en": "Apple’s iOS 27.3 update expands Siri AI",
-      "title_vi": "Bản cập nhật iOS 27.3 của Apple mở rộng Siri AI"
+      "pub_date": "2026-12-15 07:00",
+      "summary": "",
+      "title_en": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "title_vi": "Giới thiệu Diffusers.js: tạo hình ảnh, video và nhạc cục bộ ngay trong trình duyệt"
     }
   ],
   "funding": [
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-16 06:35",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "title_en": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "title_vi": "Goodfire, một trong những đơn vị kiểm toán an toàn của OpenAI, huy động 200 triệu USD với định giá 2,1 tỷ USD"
+    },
     {
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
@@ -92,7 +102,7 @@
       "pub_date": "2026-12-15 21:00",
       "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
       "title_en": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "title_vi": "Freebuff huy động 15 triệu USD với kỳ vọng quảng cáo có thể chi trả cho các công cụ AI miễn phí"
+      "title_vi": "Freebuff huy động 15 triệu USD khi đặt cược quảng cáo có thể trả cho các công cụ AI miễn phí"
     },
     {
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
@@ -102,7 +112,7 @@
       "pub_date": "2026-12-15 03:41",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "title_en": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "title_vi": "Perplexity huy động vốn ở mức định giá 35 tỷ USD với sự tham gia của Nvidia"
+      "title_vi": "Perplexity huy động vốn với định giá 35 tỷ USD có sự tham gia của Nvidia"
     },
     {
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
@@ -122,142 +132,183 @@
       "pub_date": "2026-12-15 00:00",
       "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applicat",
       "title_en": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "title_vi": "Doanh nghiệp nên đầu tư vào điều gì khi các mô hình AI ngày càng tốt hơn?"
+      "title_vi": "Các công ty nên đầu tư vào gì khi các mô hình AI ngày càng tốt hơn?"
     }
   ],
-  "research": [],
+  "research": [
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-16 04:34",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "title_en": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "title_vi": "Nvidia là cái tên mới nhất thách thức Jev với mô hình quyết định trọng số mở đầu tiên"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "lang": "en",
+      "pub_date": "2026-12-16 01:00",
+      "summary": "",
+      "title_en": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title_vi": "Mô hình dự đoán ngôn ngữ dạng bảng Kumo-Labs của NVIDIA đưa học trong ngữ cảnh dạng bảng vào LLM"
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "pub_date": "2026-12-16 00:53",
+      "summary": "",
+      "title_en": "How Gemini 4 is helping scientists accelerate their research",
+      "title_vi": "Gemini 4 đang giúp các nhà khoa học tăng tốc nghiên cứu như thế nào"
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "lang": "en",
+      "pub_date": "2026-12-15 16:55",
+      "summary": "",
+      "title_en": "Gemini Decision 2: A frontier decision model",
+      "title_vi": "Gemini Decision 2: Mô hình quyết định tiên phong"
+    }
+  ],
   "industry": [
+    {
+      "title": "Viettel phát triển mô hình AI chủ quyền trên NVIDIA Nemotron",
+      "link": "https://dantri.com.vn/cong-nghe/viettel-phat-trien-mo-hinh-ai-chu-quyen-tren-nvidia-nemotron-20261216154819061.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-16 15:55",
+      "summary": "(Dân trí) - Trung tâm Dịch vụ dữ liệu và Trí tuệ nhân tạo Viettel (Viettel AI), thuộc Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel), công bố mô hình ngôn ngữ lớn VAI-1.3, được phát triển trên m",
+      "title_en": "Viettel develops sovereign AI model on NVIDIA Nemotron",
+      "title_vi": "Viettel phát triển mô hình AI chủ quyền trên NVIDIA Nemotron"
+    },
+    {
+      "title": "Tổng đài AI nâng cao chăm sóc khách hàng doanh nghiệp",
+      "link": "https://genk.vn/tong-dai-ai-nang-cao-cham-soc-khach-hang-doanh-nghiep-165261216143139201.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 15:30",
+      "summary": "Tổng đài AI Bizfly Cloud tự động hóa chăm sóc khách hàng bằng tiếng Việt, từ tiếp nhận cuộc gọi, đặt lịch đến tra cứu và xử lý khiếu nại 24/7.",
+      "title_en": "AI call center enhances enterprise customer care",
+      "title_vi": "Tổng đài AI nâng cao chăm sóc khách hàng doanh nghiệp"
+    },
+    {
+      "title": "Doanh nghiệp Việt phát triển giải pháp Tổng đài AI",
+      "link": "https://genk.vn/doanh-nghiep-viet-phat-trien-giai-phap-tong-dai-ai-165261216142932234.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 15:30",
+      "summary": "Tổng đài AI Bizfly Cloud do VCCorp phát triển, ứng dụng LLM local tối ưu tiếng Việt, hiểu giọng ba miền và xử lý dữ liệu tại Việt Nam.",
+      "title_en": "Vietnamese enterprises develop AI call center solutions",
+      "title_vi": "Doanh nghiệp Việt phát triển giải pháp Tổng đài AI"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-16 04:09",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well",
+      "title_en": "The New York Times reaches AI licensing deal with Google",
+      "title_vi": "The New York Times đạt thỏa thuận cấp phép AI với Google"
+    },
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "source": "TechCrunch",
       "lang": "en",
       "pub_date": "2026-12-15 22:11",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "title_en": "Nvidia reportedly pauses AI chip shipments to China",
-      "title_vi": "Nvidia được cho là tạm dừng vận chuyển chip AI sang Trung Quốc"
-    },
-    {
-      "title": "The workforce intelligence gap holding back your AI strategy",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NfTGpjaEx6RlprWFYybHdRU28wQkRramYtT3VFYkhpWWpPNVA5VFNpOVgyS3dfeHliTndfWWFadjJNSV9tOG16bzRuTzRzWldsQ1Z1SUliVk9KMWRjNVJHSzBTQ3pScDl5N0ZqekhIT2lvRGxJQ0k2MDI2TnlxbFVjaE00aHBOaHhrN0FtNzhZd0k3Nkt2YWthQQ?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-15 22:00",
-      "summary": "The workforce intelligence gap holding back your AI strategy VentureBeat",
-      "title_en": "The workforce intelligence gap holding back your AI strategy",
-      "title_vi": "Khoảng cách trí tuệ lực lượng lao động đang kìm hãm chiến lược AI của bạn"
-    },
-    {
-      "title": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI",
-      "link": "https://genk.vn/nu-luat-su-trung-quoc-qua-doi-vi-xuat-huyet-nao-sau-4-thang-bi-than-chu-khung-bo-tinh-than-bang-loi-khuyen-cua-ai-165261215101738732.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-15 14:25",
-      "summary": "Bị thân chủ gọi điện, nhắn tin chất vấn chuyên môn suốt nhiều tháng dựa trên các thông tin từ chatbot AI nhưng không thể từ chối vì quy định trợ giúp pháp lý, nữ luật sư 48 tuổi tại Hồ Bắc đã gục ngã ",
-      "title_en": "Chinese female lawyer dies of brain hemorrhage after 4 months of psychological terror from client using AI advice",
-      "title_vi": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI"
-    },
-    {
-      "title": "Bị kiện sau vụ xả súng ở Canada, OpenAI lập tức cho ChatGPT quyền tự ngắt chat và khóa tài khoản",
-      "link": "https://genk.vn/bi-kien-sau-vu-xa-sung-o-canada-openai-lap-tuc-cho-chatgpt-quyen-tu-ngat-chat-va-khoa-tai-khoan-165261215135025955.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-15 13:50",
-      "summary": "Chỉ một ngày sau khi hồ sơ tòa án phơi bày hàng chục nghìn tin nhắn bạo lực của nghi phạm xả súng tại Canada, OpenAI vừa triển khai cơ chế can thiệp khẩn giúp ChatGPT tự cảnh báo, dừng hội thoại và hạ",
-      "title_en": "Sued after Canadian shooting, OpenAI immediately gives ChatGPT power to self-disconnect chats and lock accounts",
-      "title_vi": "Bị kiện sau vụ xả súng ở Canada, OpenAI lập tức cho ChatGPT quyền tự ngắt chat và khóa tài khoản"
-    },
-    {
-      "title": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công",
-      "link": "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-15 07:59",
-      "summary": "NASA, Bộ Năng lượng cùng gần 80 cơ quan của Mỹ trở thành nạn nhân của làn sóng tấn công mạng bằng AI quy mô lớn, khai thác lỗ hổng phần mềm Microsoft.",
-      "title_en": "Nearly 80 US government agencies attacked by AI-powered hackers",
-      "title_vi": "Gần 80 cơ quan chính phủ Mỹ bị hacker dùng AI tấn công"
+      "title_vi": "Nvidia được cho là tạm dừng xuất khẩu chip AI sang Trung Quốc"
     }
   ],
   "other": [
     {
-      "title": "Public’s new trading platform is built around AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-15 23:03",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up ",
-      "title_en": "Public’s new trading platform is built around AI",
-      "title_vi": "Nền tảng giao dịch mới của Public được xây dựng quanh AI"
-    },
-    {
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-12-15 22:47",
-      "summary": "",
-      "title_en": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "title_vi": "Ash điều khiển cánh tay robot thật từ Jetson 8 GB, với các kỹ năng học trong mô phỏng"
-    },
-    {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "lang": "en",
-      "pub_date": "2026-12-15 22:13",
-      "summary": "",
-      "title_en": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "title_vi": "Xây dựng mô hình nền tảng dạng bảng mạnh mẽ và thích ứng theo miền"
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI Blog",
-      "lang": "en",
-      "pub_date": "2026-12-15 22:00",
-      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "title_en": "How scientists really use AI, according to new data",
-      "title_vi": "Cách các nhà khoa học thực sự sử dụng AI theo dữ liệu mới"
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI Blog",
-      "lang": "en",
-      "pub_date": "2026-12-15 21:00",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "title_en": "3 things we learned from 60 million AI interactions",
-      "title_vi": "3 điều chúng tôi học được từ 60 triệu tương tác AI"
-    },
-    {
-      "title": "Hàn Quốc chính thức cung cấp dịch vụ AI miễn phí cho toàn dân từ 15/12",
-      "link": "https://genk.vn/han-quoc-chinh-thuc-cung-cap-dich-vu-ai-mien-phi-cho-toan-dan-tu-15-12-165261215203443978.chn",
+      "title": "Không tạo ra AI mới, một lập trình viên người Việt vẫn kiếm được hàng triệu USD nhờ đứng trên vai những người khổng lồ AI",
+      "link": "https://genk.vn/khong-tao-ra-ai-moi-mot-lap-trinh-vien-nguoi-viet-van-kiem-duoc-hang-trieu-usd-nho-dung-tren-vai-nhung-nguoi-khong-lo-ai-165261216144524087.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-15 20:34",
-      "summary": "Bắt đầu từ ngày 15/12, Chính phủ Hàn Quốc chính thức kích hoạt chương trình phổ cập trí tuệ nhân tạo toàn quốc mang tên \"AI cho mọi người\" (AI for All).",
-      "title_en": "South Korea officially provides free AI services to all citizens from December 15",
-      "title_vi": "Hàn Quốc chính thức cung cấp dịch vụ AI miễn phí cho toàn dân từ 15/12"
+      "pub_date": "2026-12-16 16:19",
+      "summary": "Không tạo ra AI mới, một lập trình viên người Việt vẫn kiếm được hàng triệu USD nhờ đứng trên vai những người khổng lồ AI",
+      "title_en": "Without creating new AI, a Vietnamese programmer still earns millions of USD by standing on the shoulders of AI giants",
+      "title_vi": "Không tạo ra AI mới, một lập trình viên người Việt vẫn kiếm được hàng triệu USD nhờ đứng trên vai những người khổng lồ AI"
     },
     {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-15 19:41",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "title_en": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "title_vi": "CMA của Anh yêu cầu WhatsApp cho phép các tác nhân AI khác sau khi chặn Instinct"
-    },
-    {
-      "title": "Sau 15 năm, lãnh đạo Apple nói về Siri AI: “Đây là Siri mà chúng tôi luôn mong muốn”",
-      "link": "https://genk.vn/sau-15-nam-lanh-dao-apple-noi-ve-siri-ai-day-la-siri-ma-chung-toi-luon-mong-muon-165261215152205735.chn",
+      "title": "Nền tảng AI của FPT giành giải công nghệ tại Hàn Quốc",
+      "link": "https://genk.vn/nen-tang-ai-cua-fpt-gianh-giai-cong-nghe-tai-han-quoc-165261216144656631.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-15 19:17",
-      "summary": "Trong cuộc trò chuyện tại Singapore nhân dịp Siri AI hỗ trợ tiếng Việt, Phó chủ tịch cấp cao Apple Greg Joswiak cho biết công ty không chỉ cải thiện năng lực của trợ lý ảo mà còn xây dựng được nền tản",
-      "title_en": "After 15 years, Apple leader says about Siri AI: \"This is the Siri we've always wanted\"",
-      "title_vi": "Sau 15 năm, lãnh đạo Apple nói về Siri AI: “Đây là Siri mà chúng tôi luôn mong muốn”"
+      "pub_date": "2026-12-16 14:45",
+      "summary": "Ra mắt hơn một năm, FleziPT được xướng tên ở Korea Management Grand Awards 2026, trong lúc FPT đẩy mạnh đưa AI vào các dự án cho khách hàng Hàn Quốc.",
+      "title_en": "FPT's AI platform wins technology award in South Korea",
+      "title_vi": "Nền tảng AI của FPT giành giải công nghệ tại Hàn Quốc"
+    },
+    {
+      "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
+      "link": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-16 14:09",
+      "summary": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.",
+      "title_en": "Viettel builds AI model with deep understanding of Vietnamese",
+      "title_vi": "Viettel làm mô hình AI hiểu sâu tiếng Việt"
+    },
+    {
+      "title": "Từ sạc dự phòng đến tai nghe AI, Anker để lại dấu ấn công nghệ tại Tomorrowland Thailand 2026",
+      "link": "https://genk.vn/tu-sac-du-phong-den-tai-nghe-ai-anker-de-lai-dau-an-cong-nghe-tai-tomorrowland-thailand-2026-165261216123151505.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 13:30",
+      "summary": "Không chỉ là đơn vị đứng sau một sân khấu hoành tráng, Anker còn mang các giải pháp lưu trữ năng lượng, sạc di động và âm thanh cá nhân vào hệ sinh thái trải nghiệm của một trong những lễ hội nhạc điệ",
+      "title_en": "From power banks to AI headphones, Anker leaves a tech mark at Tomorrowland Thailand 2026",
+      "title_vi": "Từ sạc dự phòng đến tai nghe AI, Anker để lại dấu ấn công nghệ tại Tomorrowland Thailand 2026"
+    },
+    {
+      "title": "Bizfly Cloud phát triển tổng đài AI hỗ trợ ngân hàng tự động hóa chăm sóc khách hàng",
+      "link": "https://genk.vn/bizfly-cloud-phat-trien-tong-dai-ai-ho-tro-ngan-hang-tu-dong-hoa-cham-soc-khach-hang-165261216114807811.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 13:30",
+      "summary": "Tổng đài AI Bizfly Cloud giúp ngân hàng và công ty tài chính tự động tiếp nhận cuộc gọi đến, tra cứu khoản vay, nhắc kỳ thanh toán và kiểm soát dữ liệu khách hàng qua Core Banking.",
+      "title_en": "Bizfly Cloud develops AI call center to help banks automate customer care",
+      "title_vi": "Bizfly Cloud phát triển tổng đài AI hỗ trợ ngân hàng tự động hóa chăm sóc khách hàng"
+    },
+    {
+      "title": "AI tái dựng 4 tài liệu bị máy hủy giấy cắt vụn trong 20 phút",
+      "link": "https://dantri.com.vn/cong-nghe/ai-tai-dung-4-tai-lieu-bi-may-huy-giay-cat-vun-trong-20-phut-20261216122031668.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-16 13:12",
+      "summary": "(Dân trí) - Chỉ từ hình ảnh chụp những mảnh giấy đã qua máy hủy tài liệu, GPT 6.3 Astra được cho là đã ghép lại hoàn chỉnh 4 văn bản trong khoảng 20 phút.",
+      "title_en": "AI reconstructs 4 documents shredded by a paper shredder in 20 minutes",
+      "title_vi": "AI tái dựng 4 tài liệu bị máy hủy giấy cắt vụn trong 20 phút"
+    },
+    {
+      "title": "Bizfly Cloud đưa Tổng đài AI vào quy trình sàng lọc khách hàng bất động sản",
+      "link": "https://genk.vn/bizfly-cloud-dua-tong-dai-ai-vao-quy-trinh-sang-loc-khach-hang-bat-dong-san-165261216105931709.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 12:30",
+      "summary": "Trong mỗi đợt mở bán, lượng khách hàng quan tâm đến dự án bất động sản có thể tăng nhanh, khiến đội ngũ kinh doanh khó xử lý kịp thời.",
+      "title_en": "Bizfly Cloud integrates AI call center into real estate customer screening process",
+      "title_vi": "Bizfly Cloud đưa Tổng đài AI vào quy trình sàng lọc khách hàng bất động sản"
+    },
+    {
+      "title": "Mùa tuyển sinh không bỏ lỡ cuộc gọi hotline với Tổng đài AI Bizfly Cloud",
+      "link": "https://genk.vn/mua-tuyen-sinh-khong-bo-lo-cuoc-goi-hotline-voi-tong-dai-ai-bizfly-cloud-16526121611011374.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-16 12:00",
+      "summary": "Mỗi mùa tuyển sinh, lượng cuộc gọi đến trường học và trung tâm đào tạo thường tăng mạnh khi phụ huynh, học sinh tìm hiểu về học phí, chương trình đào tạo và lịch học.",
+      "title_en": "Admissions season never misses hotline calls with Bizfly Cloud AI call center",
+      "title_vi": "Mùa tuyển sinh không bỏ lỡ cuộc gọi hotline với Tổng đài AI Bizfly Cloud"
     }
   ]
 }

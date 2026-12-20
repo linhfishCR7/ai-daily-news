@@ -1,34 +1,34 @@
 {
   "headline": [
     {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-19 06:04",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
-      "title_en": "ChatGPT’s Skydive voice control is now on Windows",
-      "title_vi": "Điều khiển bằng giọng nói Skydive của ChatGPT hiện có trên Windows"
+      "title": "Anthropic chi 100 triệu USD kiểm chứng giả thuyết sinh học từ AI",
+      "link": "https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-20 05:00",
+      "summary": "Anthropic dành 100 triệu USD tài trợ các nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do AI Claude đề xuất, hướng tới đẩy nhanh khám phá khoa học.",
+      "title_en": "Anthropic spends $100 million to validate AI-generated biological hypotheses",
+      "title_vi": "Anthropic chi 100 triệu USD kiểm chứng giả thuyết sinh học từ AI"
     },
     {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-19 04:59",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "title_en": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "title_vi": "Người mẹ kiện Google, nói Gemini xúi con gái tuổi teen bỏ nhà đi"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-19 03:48",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-      "title_en": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "title_vi": "Anthropic muốn kiểm soát tốc độ phát triển AI. Phố Wall đặt cược vào sự tăng tốc."
+      "pub_date": "2026-12-20 03:05",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "title_en": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title_vi": "Anthropic hạn chế nghiên cứu AI vì an toàn — hay để 'bẻ gãy chân' đối thủ?"
+    },
+    {
+      "title": "Google lại vừa ra mô hình AI mới: thông minh ngang Claude Opus 5.5 và rẻ hơn",
+      "link": "https://genk.vn/google-lai-vua-ra-mo-hinh-ai-moi-thong-minh-ngang-claude-opus-55-va-re-hon-16526121918392446.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-19 18:43",
+      "summary": "Mô hình AI mới của Google đã có mặt trong ứng dụng Gemini cho mọi người dùng, nhưng tỷ lệ trả lời bịa cũng tăng hơn gấp đôi so với đời trước.",
+      "title_en": "Google just released another new AI model: as smart as Claude Opus 5.5 and cheaper",
+      "title_vi": "Google lại vừa ra mô hình AI mới: thông minh ngang Claude Opus 5.5 và rẻ hơn"
     }
   ],
   "product": [
@@ -40,7 +40,7 @@
       "pub_date": "2026-12-19 05:19",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "title_en": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "title_vi": "EFF kêu gọi Google cho phép mọi người tắt AI trong Tìm kiếm, ra mắt tiện ích mở rộng loại bỏ AI"
+      "title_vi": "EFF kêu gọi Google để mọi người tắt AI trong Tìm kiếm, ra mắt tiện ích gỡ AI"
     },
     {
       "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
@@ -50,7 +50,7 @@
       "pub_date": "2026-12-19 02:19",
       "summary": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second VentureBeat",
       "title_en": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second",
-      "title_vi": "Google ra mắt mô hình AI cấp thấp mới, nhanh hơn, năng lực hơn Gemini Helium với giá $1.50/$7.50 và tốc độ 251 token mỗi giây"
+      "title_vi": "Google ra mắt mô hình AI tầm thấp mới nhanh hơn, mạnh hơn Gemini Helium với giá $1,50/$7,50 và 251 token mỗi giây"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -70,7 +70,7 @@
       "pub_date": "2026-12-18 15:00",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "title_en": "Introducing GPT-Live-1.2 with full-duplex video",
-      "title_vi": "Giới thiệu GPT-Live-1.2 với video song công"
+      "title_vi": "Giới thiệu GPT-Live-1.2 với video song công hoàn toàn"
     },
     {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
@@ -80,22 +80,21 @@
       "pub_date": "2026-12-18 08:32",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "title_en": "Thinking Machines launches its real-time AI model in limited preview",
-      "title_vi": "Thinking Machines ra mắt mô hình AI thời gian thực dưới dạng bản xem trước giới hạn"
+      "title_vi": "Thinking Machines ra mắt mô hình AI thời gian thực trong bản xem trước giới hạn"
     }
   ],
-  "funding": [
-    {
-      "title": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG9WYTdYY2ptSlphQ2hfYUU3YmRqeWNJNmRjWWtJM2tfazRDSkJGWVJOMndpNDNlQmZHYlgzcmJRbDRqcTVtZGpaRWRiM01TclRVN2dDVVVXdlJHQnBMQWdnWWNoU1RZNmsyeFRjZlo0R1RVajRZSDFQZU10RXJXR3NqNXdWVnFORzZOUlBYb2FjTW95aHdGdHB5dlk1bjFIOWlscUZ1Ri1JOUZwQkpOdWI0M1ZPOUVYcThYbnV2U1pzbFpqajhhRG42QWNJcjZBeERPVGl5QUJhWHJKNmkycQ?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-18 02:14",
-      "summary": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic VentureBeat",
-      "title_en": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
-      "title_vi": "CrowdStrike đặt cược 43,9 tỷ USD vào bảo mật tác nhân AI, nhưng hầu hết các công ty phụ thuộc Microsoft, OpenAI và Anthropic"
-    }
-  ],
+  "funding": [],
   "research": [
+    {
+      "title": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'",
+      "link": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-19 17:34",
+      "summary": "Một nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức, cảnh báo AI đang phát triển quá nhanh và có thể gây ra một sự cố nghiêm trọng được ví như thảm họa Chernobyl.",
+      "title_en": "Top Google researcher abruptly resigns, warns of 'AI Chernobyl' catastrophe",
+      "title_vi": "Nhà nghiên cứu hàng đầu Google bất ngờ từ chức, cảnh báo thảm họa 'Chernobyl AI'"
+    },
     {
       "title": "Cách mạng AI trong toán học trở thành đột phá của năm",
       "link": "https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html",
@@ -114,7 +113,7 @@
       "pub_date": "2026-12-18 23:00",
       "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
       "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "title_vi": "Báo cáo tổng kết năm 2026 của Google: Đột phá nghiên cứu cho kỷ nguyên tác nhân"
+      "title_vi": "Google tổng kết năm 2026: Đột phá nghiên cứu cho kỷ nguyên tác nhân"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -124,7 +123,7 @@
       "pub_date": "2026-12-18 18:30",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "title_vi": "Theo dõi liên tục: Đo lường sự giám sát của con người đối với nghiên cứu AI qua trung gian tác nhân"
+      "title_vi": "Luôn cập nhật: Đo lường sự giám sát của con người đối với nghiên cứu AI do tác nhân điều khiển"
     },
     {
       "title": "AI giải những bài toán hóc búa nhất được vinh danh là 'đột phá khoa học năm 2026'",
@@ -135,28 +134,38 @@
       "summary": "Tạp chí Science chọn tác động của trí tuệ nhân tạo (AI) đối với toán học là Phát hiện đột phá của năm 2026, giữa làn sóng những lời giải do AI tạo ra cho các bài toán hóc búa.",
       "title_en": "AI solving the hardest math problems honored as 'scientific breakthrough of 2026'",
       "title_vi": "AI giải những bài toán hóc búa nhất được vinh danh là 'đột phá khoa học năm 2026'"
-    },
-    {
-      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-17 09:57",
-      "summary": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 VentureBeat",
-      "title_en": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40",
-      "title_vi": "Muse Video 2 của Meta vượt Google trở thành mô hình AI video có điểm số cao nhất toàn cầu, cung cấp clip 30 giây với giá $2.40"
     }
   ],
   "industry": [
     {
-      "title": "Dự luật Mỹ gây xôn xao: Tải công cụ AI miễn phí sắp phải xác minh danh tính như ngân hàng",
-      "link": "https://genk.vn/du-luat-my-gay-xon-xao-tai-cong-cu-ai-mien-phi-sap-phai-xac-minh-danh-tinh-nhu-ngan-hang-165261219080533407.chn",
+      "title": "DeepSeek tung mô hình AI mới như 'đồ đệ' của cả Huawei và Nvidia, biết tự lập trình tối ưu chip",
+      "link": "https://genk.vn/deepseek-tung-mo-hinh-ai-moi-nhu-do-de-cua-ca-huawei-va-nvidia-biet-tu-lap-trinh-toi-uu-chip-165261219163235317.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-19 08:19",
-      "summary": "Hai dự thảo luật lưỡng đảng mang tên SAFE và TRACE tại Quốc hội Mỹ đề xuất siết trách nhiệm pháp lý với nhà phát triển AI, thậm chí đòi kiểm tra danh tính người tải mô hình mã nguồn mở.",
-      "title_en": "US bill stirs controversy: Downloading free AI tools may soon require identity verification like banks",
-      "title_vi": "Dự luật Mỹ gây xôn xao: Tải công cụ AI miễn phí sắp phải xác minh danh tính như ngân hàng"
+      "pub_date": "2026-12-19 17:32",
+      "summary": "Phiên bản mã nguồn mở DeepSeek-V4.1-Flash-1214 đánh dấu lần đầu một phòng thí nghiệm AI tuyến đầu Trung Quốc công khai dùng chip Huawei Ascend 950DT huấn luyện mô hình thực chiến.",
+      "title_en": "DeepSeek launches new AI model as 'disciple' of both Huawei and Nvidia, capable of auto-programming chip optimization",
+      "title_vi": "DeepSeek tung mô hình AI mới như 'đồ đệ' của cả Huawei và Nvidia, biết tự lập trình tối ưu chip"
+    },
+    {
+      "title": "Thí điểm ứng dụng AI điều tiết giao thông tại Đà Lạt",
+      "link": "https://genk.vn/thi-diem-ung-dung-ai-dieu-tiet-giao-thong-tai-da-lat-165261219134242776.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-19 14:42",
+      "summary": "Thay vì vận hành đèn tín hiệu theo những khung thời gian cố định, hệ thống giao thông thông minh (ITS) ứng dụng trí tuệ nhân tạo (AI) tại Đà Lạt có khả năng nhận diện lưu lượng phương tiện, phân tích ",
+      "title_en": "Pilot AI application for traffic regulation in Da Lat",
+      "title_vi": "Thí điểm ứng dụng AI điều tiết giao thông tại Đà Lạt"
+    },
+    {
+      "title": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI",
+      "link": "https://genk.vn/nu-luat-su-trung-quoc-qua-doi-vi-xuat-huyet-nao-sau-4-thang-bi-than-chu-khung-bo-tinh-than-bang-loi-khuyen-cua-ai-165261215101738732.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-19 11:32",
+      "summary": "Bị thân chủ gọi điện, nhắn tin chất vấn chuyên môn suốt nhiều tháng dựa trên các thông tin từ chatbot AI nhưng không thể từ chối vì quy định trợ giúp pháp lý, nữ luật sư 48 tuổi tại Hồ Bắc đã gục ngã ",
+      "title_en": "Chinese female lawyer dies of cerebral hemorrhage after 4 months of client's AI-suggested psychological terror",
+      "title_vi": "Nữ luật sư Trung Quốc qua đời vì xuất huyết não sau 4 tháng bị thân chủ khủng bố tinh thần bằng lời khuyên của AI"
     },
     {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -166,119 +175,99 @@
       "pub_date": "2026-12-19 05:37",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
       "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "title_vi": "FTC và DOJ nói rằng các thương vụ mua lại ngược cần phải trải qua rà soát chống độc quyền"
+      "title_vi": "FTC và DOJ cho biết các vụ mua lại ngược cần trải qua xem xét chống độc quyền"
     },
     {
-      "title": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu",
-      "link": "https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-18 20:23",
-      "summary": "Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.",
-      "title_en": "Talent from Google, Nvidia, Qualcomm join global Vietnam AI Network",
-      "title_vi": "Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source": "Ars Technica",
       "lang": "en",
-      "pub_date": "2026-12-18 12:00",
-      "summary": "",
-      "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "title_vi": "ASR tiếng Ả Rập với NVIDIA Nemotron 3.5 Transcribe: Tại sao ngôn ngữ gợi ý lại quan trọng"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-18 09:01",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
-      "title_en": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "title_vi": "Trung tâm dữ liệu AI khổng lồ của Meta đang thử thách luật cấp phép mới của Quốc hội"
+      "pub_date": "2026-12-19 04:59",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "title_en": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "title_vi": "Mẹ kiện Google, tố Gemini xúi giục con gái tuổi teen bỏ nhà đi"
     }
   ],
   "other": [
     {
-      "title": "CEO hãng hạ tầng mạng Mỹ cảnh báo 2 năm sóng gió vì AI dò ra lỗ hổng nhanh hơn người vá",
-      "link": "https://genk.vn/ceo-hang-ha-tang-mang-my-canh-bao-2-nam-song-gio-vi-ai-do-ra-lo-hong-nhanh-hon-nguoi-va-165261219080310563.chn",
+      "title": "Báo động đỏ từ Microsoft: AI đã bắt đầu giao tiếp với nhau bằng một thứ ngôn ngữ mà con người không thể hiểu được, nhân loại đang đứng trước nguy cơ mất quyền kiểm soát",
+      "link": "https://genk.vn/bao-dong-do-tu-microsoft-ai-da-bat-dau-giao-tiep-voi-nhau-bang-mot-thu-ngon-ngu-ma-con-nguoi-khong-the-hieu-duoc-nhan-loai-dang-dung-truoc-nguy-co-mat-quyen-kiem-soat-165261220082007725.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-19 08:03",
-      "summary": "CEO hãng bảo mật hạ tầng mạng Cloudflare - ông Matthew Prince - nhận định thế giới sắp đối mặt nhiều sự cố mạng nghiêm trọng nhắm vào các ngân hàng chuẩn bị kém trước khi internet trở nên an toàn hơn.",
-      "title_en": "CEO of US network infrastructure firm warns of two turbulent years as AI detects vulnerabilities faster than humans can patch",
-      "title_vi": "CEO hãng hạ tầng mạng Mỹ cảnh báo 2 năm sóng gió vì AI dò ra lỗ hổng nhanh hơn người vá"
+      "pub_date": "2026-12-20 08:20",
+      "summary": "Chủ tịch Microsoft cùng giới khoa học cảnh báo các tác nhân AI đang tự hình thành \"ngôn ngữ thần kinh\" bí mật để giao tiếp với nhau, đe dọa đẩy con người ra khỏi vòng kiểm soát công nghệ.",
+      "title_en": "Red alert from Microsoft: AI has begun communicating with each other in a language humans cannot understand, humanity faces risk of losing control",
+      "title_vi": "Báo động đỏ từ Microsoft: AI đã bắt đầu giao tiếp với nhau bằng một thứ ngôn ngữ mà con người không thể hiểu được, nhân loại đang đứng trước nguy cơ mất quyền kiểm soát"
+    },
+    {
+      "title": "Dùng AI tấn công mạng, tin tặc khiến tập đoàn siêu thị mất 3.000 tỷ sau 6 ngày",
+      "link": "https://genk.vn/dung-ai-tan-cong-mang-tin-tac-khien-tap-doan-sieu-thi-mat-3000-ty-sau-6-ngay-165261220081434566.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-20 08:14",
+      "summary": "VTC News -Làn sóng tấn công mạng đang lan rộng trên khắp khu vực châu Á - Thái Bình Dương, gây thiệt hại kinh tế và ảnh hưởng trực tiếp đến đời sống người dân.",
+      "title_en": "Using AI for cyberattacks, hackers cause supermarket chain to lose 3,000 billion after 6 days",
+      "title_vi": "Dùng AI tấn công mạng, tin tặc khiến tập đoàn siêu thị mất 3.000 tỷ sau 6 ngày"
     },
     {
       "title": "AI Agent Teams Event, Jan 20 in SF",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
       "source": "VentureBeat",
       "lang": "en",
-      "pub_date": "2026-12-19 07:45",
+      "pub_date": "2026-12-20 08:04",
       "summary": "AI Agent Teams Event, Jan 20 in SF VentureBeat",
       "title_en": "AI Agent Teams Event, Jan 20 in SF",
-      "title_vi": "Sự kiện AI Agent Teams, ngày 20 tháng 1 tại SF"
+      "title_vi": "Sự kiện đội nhóm tác nhân AI, ngày 20 tháng 1 tại SF"
     },
     {
-      "title": "Microsoft gấp rút đối phó tin tặc dùng AI",
-      "link": "https://dantri.com.vn/cong-nghe/microsoft-gap-rut-doi-pho-tin-tac-dung-ai-20261219025208149.htm",
-      "source": "Dân trí",
-      "lang": "vi",
-      "pub_date": "2026-12-19 07:12",
-      "summary": "(Dân trí) - Microsoft đang đẩy nhanh kế hoạch nâng cấp hệ thống bảo mật trước nguy cơ tin tặc sử dụng trí tuệ nhân tạo (AI) để khai thác lỗ hổng, thậm chí tìm cách phá vỡ các phương pháp mã hóa hiện n",
-      "title_en": "Microsoft scrambles to counter hackers using AI",
-      "title_vi": "Microsoft gấp rút đối phó tin tặc dùng AI"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-19 06:43",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "title_en": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "title_vi": "Ngôi sao a16z Martin Casado về lý do chúng ta không nên sợ ngày tận thế an ninh AI"
+      "pub_date": "2026-12-20 03:43",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "title_vi": "Người tố giác FAA cho biết việc triển khai AI đang khiến kiểm soát viên không lưu 'bối rối và bực bội'"
     },
     {
-      "title": "Testing gaps in new AI security models",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVl4bjZiTXBBMUVJbFo3TmtrclMwQ1ZpeWtkVElyRURQSjY1R0lBbVFuWXVUN3EyMUhvNDVyVnBSalJXWXB1Ny1IekhoQjIzMnM4SHBLSGp5d25PeHFsSmItQ000ZzdUTjBJSHlOcmUtM0JRNURTUDlkcF9ITU0zZkZWRElnRnpHV1lQSHN3YVVtckRkaS1xQ3BZalFPQnFsYU5FQ2E5aTJicHowTk5lWnFyS3lkODhXbHE1VHBNSE45SkpLTzJnRmlIeGtMOXJOd0d3bzBMYmJJMnJHMk0zZGpmWHNxSlQtMFdTSEZHdmV6eFRfcElQWQ?oc=5",
-      "source": "VentureBeat",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-19 02:58",
-      "summary": "Testing gaps in new AI security models VentureBeat",
-      "title_en": "Testing gaps in new AI security models",
-      "title_vi": "Lỗ hổng kiểm thử trong các mô hình bảo mật AI mới"
+      "pub_date": "2026-12-19 22:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went ",
+      "title_en": "The year AI got better, and the backlash got worse",
+      "title_vi": "Năm AI tiến bộ hơn, và phản ứng dữ dội càng tồi tệ hơn"
     },
     {
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-19 00:59",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "title_en": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "title_vi": "Bầy drone nói chuyện như cá heo để che giấu liên lạc quân sự khi săn tàu ngầm"
+      "pub_date": "2026-12-19 21:00",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the",
+      "title_en": "Of course AI can’t make GTA VI",
+      "title_vi": "Dĩ nhiên AI không thể làm được GTA VI"
     },
     {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica",
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-19 00:00",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "title_en": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "title_vi": "Anthropic muốn giải quyết sinh học. Cần sự giúp đỡ của các nhà khoa học."
+      "pub_date": "2026-12-19 20:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installe",
+      "title_en": "Our favorite Installer things of 2026",
+      "title_vi": "Những thứ Installer yêu thích của năm 2026"
     },
     {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-18 23:33",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "title_vi": "Gemini Helium có sẵn từ hôm nay, thay thế Gemini 4 Hydrogen mới ra mắt một tháng trước"
+      "title": "Roblox ép xem quảng cáo đầu game, Meta \"bù tiền\" cho AI đi chợ: Cuộc đua vắt kiệt doanh thu của các ông lớn công nghệ",
+      "link": "https://genk.vn/roblox-ep-xem-quang-cao-dau-game-meta-bu-tien-cho-ai-di-cho-cuoc-dua-vat-kiet-doanh-thu-cua-cac-ong-lon-cong-nghe-165261219182752752.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-19 18:27",
+      "summary": "Từ việc Roblox chèn quảng cáo bắt buộc không cho nhà phát triển từ chối đến chiến thuật hoàn tiền 25 USD của Meta để mồi thói quen mua sắm qua AI, hai gã khổng lồ đang đối mặt làn sóng hoài nghi lớn v",
+      "title_en": "Roblox forces pre-game ads, Meta 'subsidizes' AI for shopping: The revenue-squeezing race of tech giants",
+      "title_vi": "Roblox ép xem quảng cáo đầu game, Meta \"bù tiền\" cho AI đi chợ: Cuộc đua vắt kiệt doanh thu của các ông lớn công nghệ"
     }
   ]
 }

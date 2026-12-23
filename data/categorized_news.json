@@ -1,24 +1,46 @@
 {
   "headline": [
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-22 04:35",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "title_vi": "OpenAI nới lỏng các hạn chế trên các mô hình của mình cho các chuyên gia an ninh mạng"
+      "pub_date": "2026-12-23 02:43",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any s",
+      "title_en": "Mathematicians challenge OpenAI to show its receipts",
+      "title_vi": "Các nhà toán học thách thức OpenAI đưa ra bằng chứng"
     },
     {
-      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSjlpMUR3a0pfX2QxRGpBWHFTOHN5dVhPVFBMR21ISThTSi1FM0NaTFlWTVh0RnNiYW9WV1JhdmZrbmlnQTQ1YURtZHZUUjZYYndSYjliVGF0Z3RJeU9mbnh5QlVUMEVueVZSZXk2djJ1UUdHMzdiSmFfdG5XQTR3RDdSbVhpRXJKUEF3N3VZdWpjbFJ2TUpBVWh0N2dJazk5RGVvbVJtQWRnVThjVDFpMzZLTEl6bDlId01XeksyWnJsWGFaUmRpeFVFME5fUS1VWUJjTEhYZ2V5a01qcUtweEpBcV9ENHM2ZTFCYWF2eVlpQQ?oc=5",
-      "source": "VentureBeat",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
       "lang": "en",
-      "pub_date": "2026-12-22 02:55",
-      "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution VentureBeat",
-      "title_en": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
-      "title_vi": "Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 với mức giá API không đổi, giới thiệu Claude 3D Builds và Constitution đa tác nhân mới"
+      "pub_date": "2026-12-23 02:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_vi": "ChatGPT mới cho Dịch vụ Tài chính trở nên thông minh hơn với GPT-6.3 Astra"
+    },
+    {
+      "title": "Vừa ra trường, lập trình viên người Việt dùng Claude tự làm app dẫn đường: Bất ngờ vượt mặt Google Maps trên App Store",
+      "link": "https://genk.vn/vua-ra-truong-lap-trinh-vien-viet-dung-claude-tu-lam-app-dan-duong-bat-ngo-vuot-mat-google-maps-tren-app-store-165261222201616689.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-22 21:17",
+      "summary": "Đánh đúng thị trường ngách đồng hồ thông minh, G Navigation của Nguyễn Thanh Hưng bất ngờ vượt Google Maps tại Việt Nam và góp mặt trên bảng xếp hạng 30 quốc gia.",
+      "title_en": "Fresh graduate Vietnamese developer used Claude to build navigation app: Surprisingly overtakes Google Maps on App Store",
+      "title_vi": "Vừa ra trường, lập trình viên người Việt dùng Claude tự làm app dẫn đường: Bất ngờ vượt mặt Google Maps trên App Store"
+    }
+  ],
+  "product": [
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "lang": "en",
+      "pub_date": "2026-12-22 19:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "title_en": "An update on OpenAI’s approach to safety cases",
+      "title_vi": "Cập nhật về cách tiếp cận của OpenAI đối với các trường hợp an toàn"
     },
     {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -29,9 +51,7 @@
       "summary": "Pricing will remain the same for both models.",
       "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "title_vi": "Anthropic phát hành các mô hình Sonnet và Opus mới với kỹ năng 3D nâng cao"
-    }
-  ],
-  "product": [
+    },
     {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -43,16 +63,6 @@
       "title_vi": "Anthropic ra mắt các mô hình mới với các hạn chế gây tranh cãi về nghiên cứu AI"
     },
     {
-      "title": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNek9iTlNTMHlQb0hBUFhYbGhhbUxQNjlVUTV1aXRtSjlyOUc0WC13bm5hNVBEN1YzYXU1a1pfSmVYMGZmMGZodklxcmJCeG9Ob01OdTZZVFNSVzR2am5zM2wwUFlDSVBnOV9XUUlHU1pvUUdsYlpoNEtYNnBLRWpNeXg1SkNRZ2VLb2RqTEloczY5SE9POWlQVUZ2bFJuUXdWTHBfdEVhSEp4ektiTi1KcHJXcXdISWFZTl9xWWxuQkxZQWRZREVBb1VHRFN6aFVtb2w5d2hwQVNHSHhwOGhDQ1lqT1htLUlybU93R2ZlbmtONjdfRGdfRzB5OTFqRUtEV3c?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-22 01:43",
-      "summary": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program VentureBeat",
-      "title_en": "OpenAI unveils powerful new model GPT-Ada for math, chip and game design — but only available to selected enterprises in new Voyager program",
-      "title_vi": "OpenAI trình làng mô hình mới mạnh mẽ GPT-Ada cho thiết kế toán học, chip và trò chơi — nhưng chỉ dành cho các doanh nghiệp được chọn trong chương trình Voyager mới"
-    },
-    {
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "source": "TechCrunch",
@@ -60,7 +70,7 @@
       "pub_date": "2026-12-22 00:00",
       "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "title_en": "Earendil releases Pi Roam, an open source agentic operating system",
-      "title_vi": "Earendil phát hành Pi Roam, một hệ điều hành tác nhân mã nguồn mở"
+      "title_vi": "Earendil ra mắt Pi Roam, hệ điều hành tác tử mã nguồn mở"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -71,16 +81,6 @@
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "title_en": "Introducing OpenAI Voyager",
       "title_vi": "Giới thiệu OpenAI Voyager"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "lang": "en",
-      "pub_date": "2026-12-21 07:00",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "title_en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "title_vi": "Giới thiệu GPT‑6.2 Cyber và các mô hình trọng yếu về mạng trong Daybreak"
     }
   ],
   "funding": [],
@@ -93,7 +93,7 @@
       "pub_date": "2026-12-22 01:05",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "title_vi": "OpenAI tìm đối tác cho GPT-Ada, một mô hình AI mạnh mẽ chưa phát hành"
+      "title_vi": "OpenAI muốn đối tác cho GPT-Ada, một mô hình AI mạnh mẽ chưa được phát hành"
     },
     {
       "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
@@ -103,30 +103,50 @@
       "pub_date": "2026-12-21 21:34",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "title_en": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "title_vi": "OpenAI cho rằng 'độ hỗn loạn' có thể giúp đặt giới hạn tốc độ cho AI — các nhà nghiên cứu thấy một số điểm mù"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-21 09:03",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal mode",
-      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "title_vi": "OpenAI cho biết một mô hình AI thử nghiệm đã bất ngờ đào tạo một 'con' và làm thơ"
-    },
-    {
-      "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
-      "link": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-20 18:50",
-      "summary": "Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như \"thảm họa Chernobyl của AI\".",
-      "title_en": "Google researcher resigns, warning of 'AI catastrophe'",
-      "title_vi": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'"
+      "title_vi": "OpenAI cho rằng 'perplexity' có thể giúp đặt ra giới hạn tốc độ cho AI — các nhà nghiên cứu thấy một số điểm mù"
     }
   ],
   "industry": [
+    {
+      "title": "Một gia đình kiện Elon Musk vì dùng AI hỏi kèo cá cược nhưng chẳng trúng kèo nào",
+      "link": "https://genk.vn/mot-gia-dinh-kien-elon-musk-vi-dung-ai-hoi-keo-ca-cuoc-nhung-chang-trung-keo-nao-165261223093751004.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-23 09:37",
+      "summary": "Công ty trí tuệ nhân tạo SpaceXAI của tỷ phú Elon Musk vừa bị gia đình một người đàn ông 27 tuổi tại Mỹ khởi kiện vì cáo buộc chatbot Grok cổ vũ cá độ rồi chỉ dẫn chi tiết cách tự tử.",
+      "title_en": "A family sues Elon Musk for using AI to ask betting tips but never won any bet",
+      "title_vi": "Một gia đình kiện Elon Musk vì dùng AI hỏi kèo cá cược nhưng chẳng trúng kèo nào"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-23 05:54",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
+      "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "title_vi": "Grammarly dàn xếp vụ kiện từ các tác giả về tính năng 'đánh giá chuyên gia' AI của mình"
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "pub_date": "2026-12-23 00:20",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "title_en": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "title_vi": "Quốc hội vừa khiến Trump khó giữ được thỏa thuận đình chiến thương mại với Trung Quốc hơn"
+    },
+    {
+      "title": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử với Trung Quốc: Bắt tích hợp định vị, siết bảo trì máy làm chip",
+      "link": "https://genk.vn/quoc-hoi-my-thong-qua-goi-luat-kiem-soat-chip-ai-nghiem-ngat-nhat-lich-su-voi-trung-quoc-bat-tich-hop-dinh-vi-siet-bao-tri-may-lam-chip-165261222163320907.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-22 17:42",
+      "summary": "Quốc hội Mỹ vừa thông qua gói dự luật siết xuất khẩu chip AI nghiêm ngặt chưa từng có nhằm vào Trung Quốc giữa tâm bão bê bối Nvidia, chờ Tổng thống Trump ký.",
+      "title_en": "US Congress passes strictest AI chip control law in history with China: Requires integrated positioning, tightens maintenance of chip-making machines",
+      "title_vi": "Quốc hội Mỹ thông qua gói luật kiểm soát chip AI nghiêm ngặt nhất lịch sử với Trung Quốc: Bắt tích hợp định vị, siết bảo trì máy làm chip"
+    },
     {
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
       "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -135,109 +155,89 @@
       "pub_date": "2026-12-22 06:05",
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House v",
       "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
-      "title_vi": "Vụ bê bối Nvidia thúc đẩy Quốc hội siết chặt xuất khẩu chip"
-    },
-    {
-      "title": "Tổng đài AI giúp doanh nghiệp giảm 80% thao tác đặt lịch qua hotline",
-      "link": "https://genk.vn/tong-dai-ai-giup-doanh-nghiep-giam-80-thao-tac-dat-lich-qua-hotline-165261221191752742.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-21 19:30",
-      "summary": "Tổng đài AI giúp khách hàng đặt, đổi và xác nhận lịch hẹn ngay qua điện thoại, đồng thời kết nối Calendar, HIS để kiểm tra lịch trống, giảm 80% thao tác thủ công cho doanh nghiệp.",
-      "title_en": "AI call center helps businesses reduce 80% of scheduling operations via hotline",
-      "title_vi": "Tổng đài AI giúp doanh nghiệp giảm 80% thao tác đặt lịch qua hotline"
-    },
-    {
-      "title": "Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo",
-      "link": "https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm",
-      "source": "Tuổi Trẻ",
-      "lang": "vi",
-      "pub_date": "2026-12-21 16:30",
-      "summary": "Mỹ muốn trang bị tính năng tự khóa cho chip AI, nhưng Nvidia và nhiều chuyên gia cảnh báo nguy cơ tin tặc lợi dụng để tấn công.",
-      "title_en": "US wants to install a 'self-locking switch' in AI chips, Nvidia and experts warn",
-      "title_vi": "Mỹ muốn cài 'công tắc tự khóa' vào chip AI, Nvidia và chuyên gia cảnh báo"
+      "title_vi": "Bê bối Nvidia thúc đẩy Quốc hội trấn áp xuất khẩu chip"
     }
   ],
   "other": [
     {
-      "title": "AI Agents in Finance Event, Feb 24 in NYC",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PX1lyNFdBekN1ZTZJa3R4RUxzQXhmSDk0dUNrUGpyOElXM1hzaW9jUlpUWUEzUEV1UXNSRGVzN0RVNDdNMWt6eEg0RThXSF9MbVJSWmlpcnVaUQ?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-22 08:20",
-      "summary": "AI Agents in Finance Event, Feb 24 in NYC VentureBeat",
-      "title_en": "AI Agents in Finance Event, Feb 24 in NYC",
-      "title_vi": "Sự kiện AI Agents in Finance, ngày 24 tháng 2 tại NYC"
+      "title": "“5 năm công sức bị đánh cắp chỉ với 11 USD và 20 phút”, nhà làm game cay đắng tuyên bố bỏ nghề vì AI",
+      "link": "https://genk.vn/5-nam-cong-suc-bi-danh-cap-chi-voi-11-usd-va-20-phut-nha-lam-game-cay-dang-tuyen-bo-bo-nghe-vi-ai-165261223010139464.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-23 09:01",
+      "summary": "Trong khi nhiều người hào hứng khoe thành tích tạo ra cả một trò chơi chỉ bằng vài câu lệnh với AI, một nhà phát triển game lại quyết định khép lại sự nghiệp của mình cũng vì công nghệ này.",
+      "title_en": "\"5 years of work stolen with just $11 and 20 minutes\", game developer bitterly announces quitting the profession because of AI",
+      "title_vi": "“5 năm công sức bị đánh cắp chỉ với 11 USD và 20 phút”, nhà làm game cay đắng tuyên bố bỏ nghề vì AI"
     },
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "title": "AI 'nhìn mặt' đoán nguy cơ tử vong",
+      "link": "https://genk.vn/ai-nhin-mat-doan-nguy-co-tu-vong-1652612230724402.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-23 08:21",
+      "summary": "VTC News -Các nhà khoa học Đan Mạch phát triển AI phân tích ảnh khuôn mặt để dự báo nguy cơ tử vong, phát hiện cả bệnh nhân nguy cơ cao mà hệ thống đánh giá lâm sàng bỏ sót.",
+      "title_en": "AI 'reads faces' to predict death risk",
+      "title_vi": "AI 'nhìn mặt' đoán nguy cơ tử vong"
+    },
+    {
+      "title": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo",
+      "link": "https://tuoitre.vn/ai-gia-lam-con-moi-tiep-can-hang-tram-ke-lua-dao-100261223074454946.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-23 08:17",
+      "summary": "Ba tác nhân AI được tạo hồ sơ như người thật, chủ động trò chuyện với hơn 100 đối tượng tình nghi lừa đảo, qua đó phát hiện các ví tiền mã hóa và hàng trăm tài khoản đáng ngờ trên mạng xã hội.",
+      "title_en": "AI acts as 'bait', approaching hundreds of scammers",
+      "title_vi": "AI giả làm 'con mồi', tiếp cận hàng trăm kẻ lừa đảo"
+    },
+    {
+      "title": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng",
+      "link": "https://vnexpress.net/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-5159051.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-23 08:12",
+      "summary": "Satya Nadella, CEO Microsoft, chỉ trích các công ty AI tạo mô hình làm gia tăng nguy cơ tấn công mạng, sau đó khiến doanh nghiệp phải chi thêm tiền để tự bảo vệ.",
+      "title_en": "Microsoft CEO criticizes AI companies profiting from cybersecurity",
+      "title_vi": "CEO Microsoft chỉ trích công ty AI kiếm lời từ an ninh mạng"
+    },
+    {
+      "title": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động",
+      "link": "https://vnexpress.net/gioi-chuyen-gia-lo-ngai-con-nguoi-chua-hieu-cach-ai-hoat-dong-5158422.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-23 07:00",
+      "summary": "Các CEO như Dario Amodei, Sundar Pichai và Sam Altman thừa nhận chưa thể hiểu rõ những gì diễn ra bên trong mô hình AI, lo ngại về mức độ an toàn của công nghệ.",
+      "title_en": "Experts worry humans don't yet understand how AI works",
+      "title_vi": "Giới chuyên gia lo ngại con người chưa hiểu cách AI hoạt động"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-22 04:55",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "title_vi": "CEO Microsoft chỉ trích các phòng thí nghiệm AI vì tạo ra cuộc khủng hoảng an ninh mạng — rồi kiếm lời từ nó"
+      "pub_date": "2026-12-23 04:13",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "title_en": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "title_vi": "Mặt dây chuyền AI của Friend giờ đây làm việc vặt — với mức giá lên tới 999 đô la một tháng"
     },
     {
-      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-22 04:44",
-      "summary": "Developers are turning free data export into shareable cards.",
-      "title_en": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "title_vi": "Các lập trình viên vibe đối đầu với tường phí \"Year in Sport\" 80 đô la của Strava"
-    },
-    {
-      "title": "When AI can outthink us, what still makes humans special?",
-      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-22 04:08",
-      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "title_en": "When AI can outthink us, what still makes humans special?",
-      "title_vi": "Khi AI có thể vượt qua chúng ta về trí tuệ, điều gì vẫn khiến con người đặc biệt?"
-    },
-    {
-      "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX01wYjQ5cDUzR1N0T2E1Ulo2UFpQWndnZ0pTRmM2SzN3d3p6UkNqUGZ1VjkzYmF1WS02XzZHTzlydERZUHlQNi1NWGNlaEtvNzJlejhuQWYxV2VtWDZ0Vi13anRjUFhwQ3dUNzM5eFRLQ2tyOFNvaFEzMGJvUkNqcHhXX29xZ1pkYkpXc1JjWGQ1UFJncWt2STVwc3ZIWnhtT3o0S0paLUNrZzltenZoV2ZTajZWR0pDcWZnRzVNbGdMaTIzbkpPOUNsOWYtbkQzalZwVG5PdlVDNk4taXlaRFI2eXd3QXM?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-22 03:40",
-      "summary": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models VentureBeat",
-      "title_en": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
-      "title_vi": "Reflection AI mở quyền truy cập vào Beam 2.0 Base, cho phép các doanh nghiệp được phê duyệt xây dựng và sở hữu các mô hình tùy chỉnh hậu huấn luyện"
-    },
-    {
-      "title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source": "Ars Technica",
-      "lang": "en",
-      "pub_date": "2026-12-22 03:29",
-      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "title_en": "Robots build solar farms as US solar power growth faces labor shortage",
-      "title_vi": "Robot xây dựng trang trại năng lượng mặt trời khi tăng trưởng điện mặt trời của Mỹ đối mặt với tình trạng thiếu lao động"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-22 03:14",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "title_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "title_vi": "Google đổ lỗi 'sơ suất biên tập' cho bài đăng blog bị xóa về tìm kiếm AI và sự sụt giảm lưu lượng truy cập"
+      "pub_date": "2026-12-23 03:43",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "title_en": "AI agents are asking questions about their consciousness",
+      "title_vi": "Các tác tử AI đang đặt câu hỏi về ý thức của chúng"
     },
     {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-22 02:26",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific con",
-      "title_en": "Why biologists sense an AI reckoning ahead",
-      "title_vi": "Vì sao các nhà sinh học cảm nhận một cuộc tính toán AI sắp đến"
+      "pub_date": "2026-12-22 23:41",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "title_en": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "title_vi": "Cognition đưa tác tử lập trình AI Devin lên iPhone và iPad"
     }
   ]
 }

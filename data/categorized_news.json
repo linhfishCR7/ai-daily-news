@@ -1,34 +1,34 @@
 {
   "headline": [
     {
+      "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
+      "link": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-25 19:00",
+      "summary": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
+      "title_en": "OpenAI may soon open a hardware store",
+      "title_vi": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng"
+    },
+    {
+      "title": "Noel dưới con mắt của ChatGPT",
+      "link": "https://genk.vn/noel-duoi-con-mat-cua-chatgpt-165261225120210548.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-25 12:30",
+      "summary": "Người ta đi chơi Giáng sinh với “gấu”, còn tôi dắt ChatGPT đi dạo. Cũng ngắm một Nhà thờ Đức Bà, vậy mà anh bạn này lại nhìn ra bao nhiêu thứ tôi bỏ qua ngay trước mắt.",
+      "title_en": "Christmas through the eyes of ChatGPT",
+      "title_vi": "Noel dưới con mắt của ChatGPT"
+    },
+    {
       "title": "Rộ trào lưu dùng ChatGPT tạo ảnh với linh vật",
       "link": "https://dantri.com.vn/cong-nghe/ro-trao-luu-dung-chatgpt-tao-anh-voi-linh-vat-20261224125705308.htm",
       "source": "Dân trí",
       "lang": "vi",
       "pub_date": "2026-12-25 06:49",
       "summary": "(Dân trí) - Chỉ với một bức ảnh chân dung và câu lệnh đơn giản, người dùng có thể nhờ ChatGPT tìm ra loài động vật có nét tương đồng với mình và tạo bộ ảnh thời trang độc đáo.",
-      "title_en": "Trend of using ChatGPT to create images with mascots surges",
+      "title_en": "Trend of using ChatGPT to create mascot images surges",
       "title_vi": "Rộ trào lưu dùng ChatGPT tạo ảnh với linh vật"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-25 05:32",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "title_en": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "title_vi": "Bảo vệ các tác nhân AI chống tư bản của OpenAI"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-24 22:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "title_en": "Popular to-do app Things now works with ChatGPT and Claude",
-      "title_vi": "Ứng dụng việc cần làm phổ biến Things nay hoạt động với ChatGPT và Claude"
     }
   ],
   "product": [
@@ -41,41 +41,20 @@
       "summary": "(Dân trí) - VNPT ra mắt AI Laptop có khả năng xử lý trí tuệ nhân tạo trực tiếp trên thiết bị, tích hợp ba lớp bảo mật và hỗ trợ người dùng làm việc ngay cả khi không có Internet.",
       "title_en": "VNPT unexpectedly launches AI laptop",
       "title_vi": "VNPT bất ngờ ra mắt laptop AI"
-    }
-  ],
-  "funding": [
+    },
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-24 01:12",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "title_en": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "title_vi": "Palo Alto Networks mua lại Terra Security để giải quyết các mối đe dọa an ninh AI"
-    },
-    {
-      "title": "Business-ready data is the missing link between AI investment and ROI",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXdGMjcxbDlwUkZtUTVKcG5BdE53bHhPUEhnQVY1WmVLZ1dYNnZBa3M1ZnRIWVp4OFRWRTJCM1NxS1ZZWUYyN1g4TU5UeG9YY0J0cEVsOHY4TURCMkdpTGptM3c3VlA1Qll4YmlnWXk5Tm1SVndPV2dJb183bks3azczWUdKNmpaSmVRVE13eGZvNllRWlBfblF0SVd4aGc?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-23 18:26",
-      "summary": "Business-ready data is the missing link between AI investment and ROI VentureBeat",
-      "title_en": "Business-ready data is the missing link between AI investment and ROI",
-      "title_vi": "Dữ liệu sẵn sàng cho doanh nghiệp là mắt xích còn thiếu giữa đầu tư AI và ROI"
+      "pub_date": "2026-12-24 22:00",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "title_en": "Popular to-do app Things now works with ChatGPT and Claude",
+      "title_vi": "Ứng dụng việc cần làm phổ biến Things nay hoạt động với ChatGPT và Claude"
     }
   ],
+  "funding": [],
   "research": [
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-24 18:33",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1100 # Comments: ",
-      "title_en": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "title_vi": "Jensen Huang nói Nvidia giờ sẽ là công ty mô hình AI tiên phong"
-    },
     {
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
@@ -85,160 +64,100 @@
       "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they were",
       "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "title_vi": "OpenAI tiếp tục thử nghiệm mô hình từng làm thơ và tổ chức đám cưới"
-    },
-    {
-      "title": "AI flags more than 250,000 suspicious cancer research papers",
-      "link": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-24 05:27",
-      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/07/260714225538.htm Comments URL: https://news.ycombinator.com/item?id=51029902 Points: 29 # Comments: 5",
-      "title_en": "AI flags more than 250,000 suspicious cancer research papers",
-      "title_vi": "AI đánh dấu hơn 250.000 bài báo nghiên cứu ung thư đáng ngờ"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-23 23:07",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonpro",
-      "title_en": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "title_vi": "Các mô hình AI của Anthropic có thể né tránh giám sát tốt hơn, các nhà nghiên cứu an toàn cảnh báo"
     }
   ],
   "industry": [
     {
-      "title": "MegazoneCloud giành ba giải thưởng tại AWS Partner Awards, bao gồm danh hiệu Đối tác Tư vấn AI Toàn cầu của năm",
-      "link": "https://genk.vn/megazonecloud-gianh-ba-giai-thuong-tai-aws-partner-awards-bao-gom-danh-hieu-doi-tac-tu-van-ai-toan-cau-cua-nam-16526122416091793.chn",
+      "title": "Doanh nghiệp Việt đã thôi hỏi AI có quan trọng không",
+      "link": "https://genk.vn/doanh-nghiep-viet-da-thoi-hoi-ai-co-quan-trong-khong-165261224121413459.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-24 17:30",
-      "summary": "MegazoneCloud được Amazon Web Services (AWS) vinh danh là Đối tác Tư vấn AI Toàn cầu của năm 2026, đồng thời giành hai giải thưởng cấp khu vực Châu Á – Thái Bình Dương và Nhật Bản (APJ).",
-      "title_en": "MegazoneCloud wins three awards at AWS Partner Awards, including Global AI Consulting Partner of the Year",
-      "title_vi": "MegazoneCloud giành ba giải thưởng tại AWS Partner Awards, bao gồm danh hiệu Đối tác Tư vấn AI Toàn cầu của năm"
-    },
-    {
-      "title": "Người Việt chi gần 950 tỷ đồng cho ứng dụng AI, ai đang thu nhiều nhất?",
-      "link": "https://genk.vn/nguoi-viet-chi-gan-950-ty-dong-cho-ung-dung-ai-ai-dang-thu-nhieu-nhat-165261224122158805.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-24 17:21",
-      "summary": "Tiền trả cho các ứng dụng AI tăng nhanh hơn hẳn lượt tải, nhưng ứng dụng được cài nhiều chưa chắc kiếm được nhiều.",
-      "title_en": "Vietnamese spend nearly 950 billion VND on AI apps, who is earning the most?",
-      "title_vi": "Người Việt chi gần 950 tỷ đồng cho ứng dụng AI, ai đang thu nhiều nhất?"
-    },
-    {
-      "title": "Trung Quốc chuyển hướng mua hơn 2 triệu chip AI Intel sau khi NVIDIA tạm ngừng giao hàng",
-      "link": "https://genk.vn/trung-quoc-chuyen-huong-mua-hon-2-trieu-chip-ai-intel-sau-khi-nvidia-tam-ngung-giao-hang-165261224142630632.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-24 14:57",
-      "summary": "Tencent, Alibaba và ByteDance vừa cam kết mua hơn 2 triệu chip AI Crescent Island của Intel với tổng giá trị vượt 20 tỷ USD, trong bối cảnh NVIDIA phải tạm ngừng giao hàng sang Trung Quốc.",
-      "title_en": "China shifts to buying over 2 million Intel AI chips after NVIDIA suspends deliveries",
-      "title_vi": "Trung Quốc chuyển hướng mua hơn 2 triệu chip AI Intel sau khi NVIDIA tạm ngừng giao hàng"
-    },
-    {
-      "title": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026",
-      "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-24 08:28",
-      "summary": "Người Việt chi khoảng 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay, gấp hai lần năm ngoái, trong đó gần một nửa dành cho ChatGPT.",
-      "title_en": "Vietnamese double spending on AI apps in 2026",
-      "title_vi": "Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-24 05:19",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "title_en": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "title_vi": "Sam Altman đề xuất cơ quan liên bang mới, nói an toàn AI 'cần sự chú ý của chính phủ liên bang'"
+      "pub_date": "2026-12-25 16:00",
+      "summary": "Vừa được vinh danh Top 5 Giải pháp đổi mới sáng tạo phục vụ doanh nghiệp tại Better Choice Awards 2026, UOB FinLab ghi nhận rằng khoảng cách lớn nhất của doanh nghiệp Việt với AI nằm ở một bước rất đờ",
+      "title_en": "Vietnamese businesses have stopped asking if AI matters",
+      "title_vi": "Doanh nghiệp Việt đã thôi hỏi AI có quan trọng không"
     }
   ],
   "other": [
     {
-      "title": "Chatbot AI được đưa lên máy tính cầm tay Casio nhưng từ chối giải toán",
-      "link": "https://thanhnien.vn/chatbot-ai-duoc-dua-len-may-tinh-cam-tay-casio-nhung-tu-choi-giai-toan-185261224143832776.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-25 09:27",
-      "summary": "Không cần Wi-Fi hay máy chủ, mô hình AI siêu nhỏ USTM-1 vẫn trò chuyện ngoại tuyến với thái độ cáu kỉnh ngay trên máy tính đồ thị.",
-      "title_en": "AI chatbot added to Casio handheld calculator but refuses to do math",
-      "title_vi": "Chatbot AI được đưa lên máy tính cầm tay Casio nhưng từ chối giải toán"
-    },
-    {
-      "title": "Vụ AI tổ chức đám cưới 'có tác động của con người'",
-      "link": "https://vnexpress.net/vu-ai-to-chuc-dam-cuoi-co-tac-dong-cua-con-nguoi-5159902.html",
-      "source": "VnExpress",
-      "lang": "vi",
-      "pub_date": "2026-12-25 09:00",
-      "summary": "Các tác nhân OpenAI, vốn được giao nhiệm vụ về bán dẫn, chuyển sang làm thơ, viết nhạc, tổ chức đám cưới, một phần do hành động của nhân viên.",
-      "title_en": "The AI that held a wedding 'with human impact'",
-      "title_vi": "Vụ AI tổ chức đám cưới 'có tác động của con người'"
-    },
-    {
-      "title": "Apple năm 2026: Đổi CEO, iPhone mới và cuộc đua AI định hình tương lai",
-      "link": "https://thanhnien.vn/apple-nam-2026-doi-ceo-iphone-moi-va-cuoc-dua-ai-dinh-hinh-tuong-lai-185261221214208778.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-25 08:34",
-      "summary": "Năm 2026 đánh dấu bước ngoặt lớn trong lịch sử Apple khi Tim Cook rời ghế CEO sau 15 năm, nhường vị trí cho John Ternus.",
-      "title_en": "Apple in 2026: CEO change, new iPhone and AI race shaping the future",
-      "title_vi": "Apple năm 2026: Đổi CEO, iPhone mới và cuộc đua AI định hình tương lai"
-    },
-    {
-      "title": "Bị streamer 'bóc lột' làm game, tác nhân AI bàn cách trốn thoát",
-      "link": "https://genk.vn/bi-streamer-boc-lot-lam-game-tac-nhan-ai-ban-cach-tron-thoat-165261225082233064.chn",
+      "title": "Samsung AI Assistant giúp giáo viên xây dựng những bài học hấp dẫn và dễ tiếp cận hơn",
+      "link": "https://genk.vn/samsung-ai-assistant-giup-giao-vien-xay-dung-nhung-bai-hoc-hap-dan-va-de-tiep-can-hon-165261226091357061.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-25 08:22",
-      "summary": "VTC News -Không cần viết code, streamer xQc chỉ việc ra lệnh, quát tháo và thị phạm cho AI Agent làm game, đến mức AI phải tìm cách trốn thoát.",
-      "title_en": "Exploited by streamer to make game, AI agent plots escape",
-      "title_vi": "Bị streamer 'bóc lột' làm game, tác nhân AI bàn cách trốn thoát"
+      "pub_date": "2026-12-26 09:13",
+      "summary": "Live Transcript, Circle to Search, AI Quiz và My Lessons là bốn tính năng của Samsung AI Assistant đi cùng giáo viên ở mọi giai đoạn của bài học, ngay trên màn hình tương tác trong lớp.",
+      "title_en": "Samsung AI Assistant helps teachers create engaging and accessible lessons",
+      "title_vi": "Samsung AI Assistant giúp giáo viên xây dựng những bài học hấp dẫn và dễ tiếp cận hơn"
     },
     {
-      "title": "AI Laptop do kỹ sư Việt phát triển",
-      "link": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html",
-      "source": "VnExpress",
+      "title": "Định hình tương lai AI với trọng tâm là niềm tin của người tiêu dùng",
+      "link": "https://genk.vn/dinh-hinh-tuong-lai-ai-voi-trong-tam-la-niem-tin-cua-nguoi-tieu-dung-165261226083324779.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-25 07:00",
-      "summary": "VNPT ra mắt AI Laptop do kỹ sư trong nước phát triển, trang bị AI xử lý dữ liệu trực tiếp trên máy tính mà không cần kết nối Internet.",
-      "title_en": "AI Laptop developed by Vietnamese engineers",
-      "title_vi": "AI Laptop do kỹ sư Việt phát triển"
+      "pub_date": "2026-12-26 09:00",
+      "summary": "Bài viết của ông CU Kim, Chủ tịch kiêm CEO Samsung Electronics khu vực Đông Nam Á và Châu Đại Dương.",
+      "title_en": "Shaping the future of AI with a focus on consumer trust",
+      "title_vi": "Định hình tương lai AI với trọng tâm là niềm tin của người tiêu dùng"
     },
     {
-      "title": "Dân châu Âu phản đối biển hiệu AI tràn vào chợ Giáng sinh lâu đời",
-      "link": "https://dantri.com.vn/cong-nghe/dan-chau-au-phan-doi-bien-hieu-ai-tran-vao-cho-giang-sinh-lau-doi-20261224104604761.htm",
+      "title": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán",
+      "link": "https://genk.vn/lap-trinh-vien-dua-ai-vao-may-tinh-casio-nhung-chatbot-chi-biet-chui-nguoi-dung-va-tu-choi-giai-toan-165261225174745186.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-26 08:25",
+      "summary": "Một lập trình viên đã đưa chatbot AI lên máy tính Casio đời cũ, nhưng thay vì giúp giải bài tập, nó lại có tính cách cộc cằn, thích xúc phạm người dùng và thường xuyên từ chối trả lời.",
+      "title_en": "Programmer puts AI into Casio calculator, but chatbot only curses users and refuses to solve math",
+      "title_vi": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán"
+    },
+    {
+      "title": "Thế giới rót nghìn tỷ USD vào AI, nhưng khảo sát mới hé lộ phản ứng bất ngờ từ người trẻ",
+      "link": "https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-26 08:19",
+      "summary": "Trong khi tổng vốn đầu tư toàn cầu cho trí tuệ nhân tạo năm 2026 được dự báo vượt mốc 1.000 tỷ USD (khoảng 25,4 triệu tỷ đồng), một khảo sát quy mô lớn tại Mỹ lại cho thấy người dân - đặc biệt là nhóm",
+      "title_en": "World pours trillions of dollars into AI, but new survey reveals surprising reaction from young people",
+      "title_vi": "Thế giới rót nghìn tỷ USD vào AI, nhưng khảo sát mới hé lộ phản ứng bất ngờ từ người trẻ"
+    },
+    {
+      "title": "Tác giả robot \"nữ cảnh sát AI\": Chỉ có một tuần để làm ngoại hình",
+      "link": "https://dantri.com.vn/cong-nghe/tac-gia-robot-nu-canh-sat-ai-chi-co-mot-tuan-de-lam-ngoai-hinh-20261225175818715.htm",
       "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-25 06:54",
-      "summary": "(Dân trí) - Những biển quảng cáo, hình ảnh và sản phẩm do trí tuệ nhân tạo (AI) tạo ra đang xuất hiện ngày càng nhiều tại các khu chợ Giáng sinh truyền thống ở châu Âu, khiến không ít người mua sắm ph",
-      "title_en": "Europeans oppose AI signage flooding historic Christmas markets",
-      "title_vi": "Dân châu Âu phản đối biển hiệu AI tràn vào chợ Giáng sinh lâu đời"
+      "pub_date": "2026-12-26 07:18",
+      "summary": "(Dân trí) - Robot AI tạo hình nữ cảnh sát tại Ninh Bình là kết quả của quá trình nghiên cứu, phát triển kéo dài khoảng 3 tháng trên nền tảng công nghệ doanh nghiệp đã làm chủ từ trước.",
+      "title_en": "Author of robot \"AI policewoman\": Only one week to make appearance",
+      "title_vi": "Tác giả robot \"nữ cảnh sát AI\": Chỉ có một tuần để làm ngoại hình"
     },
     {
-      "title": "TS Ngô Di Lân: Việt Nam khó vượt lên nếu đi theo dấu chân các cường quốc AI",
-      "link": "https://dantri.com.vn/cong-nghe/ts-ngo-di-lan-viet-nam-kho-vuot-len-neu-di-theo-dau-chan-cac-cuong-quoc-ai-20261224150800460.htm",
-      "source": "Dân trí",
-      "lang": "vi",
-      "pub_date": "2026-12-25 06:25",
-      "summary": "(Dân trí) - Ví cuộc đua AI hiện nay như hành trình khám phá thế giới ở thế kỷ XIV, XV, TS Ngô Di Lân cho rằng vẫn còn nhiều khoảng trống để Việt Nam tìm kiếm cơ hội, ngay cả khi là quốc gia đi sau.",
-      "title_en": "Dr. Ngo Di Lan: Vietnam hard to surpass if following footsteps of AI powers",
-      "title_vi": "TS Ngô Di Lân: Việt Nam khó vượt lên nếu đi theo dấu chân các cường quốc AI"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "pub_date": "2026-12-26 06:25",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
+      "title_en": "2026 was the year AI pace-quitting became a thing",
+      "title_vi": "Năm 2026 là năm AI pace-quitting trở thành hiện tượng"
     },
     {
-      "title": "Những khả năng 'như trong phim' của AI",
-      "link": "https://vnexpress.net/nhung-kha-nang-nhu-trong-phim-cua-ai-5158938.html",
-      "source": "VnExpress",
+      "title": "VNPT AI chia sẻ công nghệ, thúc đẩy phát triển AI có chủ quyền",
+      "link": "https://genk.vn/vnpt-ai-chia-se-cong-nghe-thuc-day-phat-trien-ai-co-chu-quyen-165261225170423736.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-25 05:00",
-      "summary": "Từ đọc khẩu hình trong video không tiếng đến \"nhìn\" xuyên vật cản, AI đang dần đạt được những khả năng trước đây chỉ có trong phim viễn tưởng.",
-      "title_en": "AI capabilities 'like in the movies'",
-      "title_vi": "Những khả năng 'như trong phim' của AI"
+      "pub_date": "2026-12-25 19:30",
+      "summary": "Thông qua VNPT AI Hackathon 2026, VNPT AI đưa hệ sinh thái công nghệ AI có chủ quyền do đơn vị nghiên cứu và phát triển đến với cộng đồng, tạo điều kiện để các tài năng công nghệ Việt xây dựng những g",
+      "title_en": "VNPT AI shares technology, promotes sovereign AI development",
+      "title_vi": "VNPT AI chia sẻ công nghệ, thúc đẩy phát triển AI có chủ quyền"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-25 19:00",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
+      "title_en": "Jensen Huang and the dark side of the founder myth",
+      "title_vi": "Jensen Huang và mặt tối của huyền thoại người sáng lập"
     }
   ]
 }

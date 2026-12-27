@@ -1272,5 +1272,18 @@
     "output_tokens": 475,
     "reasoning_tokens": 0,
     "cost_usd": 0.00143484
+  },
+  {
+    "date": "2026-12-27",
+    "time_utc": "2026-12-27T01:53:01Z",
+    "run": "daily",
+    "model": "deepseek-v4-pro",
+    "peak": false,
+    "requests": 1,
+    "cache_hit_tokens": 0,
+    "cache_miss_tokens": 716,
+    "output_tokens": 554,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.00156948
   }
 ]

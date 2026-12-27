@@ -1,6 +1,16 @@
 {
   "headline": [
     {
+      "title": "AI “sinh con”, tổ chức đám cưới ảo trong thử nghiệm nội bộ của OpenAI",
+      "link": "https://dantri.com.vn/cong-nghe/ai-sinh-con-to-chuc-dam-cuoi-ao-trong-thu-nghiem-noi-bo-cua-openai-20261223150834227.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-26 09:43",
+      "summary": "(Dân trí) - Các tác nhân AI trong thử nghiệm nội bộ của OpenAI đã tự sáng tác thơ, nhạc, tổ chức đám cưới ảo và huấn luyện một mô hình ngôn ngữ nhỏ từ những tác phẩm của mình, đặt tên mô hình này là “",
+      "title_en": "AI \"gives birth\", organizes virtual weddings in OpenAI's internal tests",
+      "title_vi": "AI “sinh con”, tổ chức đám cưới ảo trong thử nghiệm nội bộ của OpenAI"
+    },
+    {
       "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
       "link": "https://vnexpress.net/openai-co-the-sap-mo-cua-hang-ban-thiet-bi-phan-cung-5160086.html",
       "source": "VnExpress",
@@ -9,155 +19,135 @@
       "summary": "OpenAI đăng hai tin tuyển dụng, tìm người phụ trách chiến lược bán lẻ và trưng bày sản phẩm, trong bối cảnh sắp tung ra phần cứng mới.",
       "title_en": "OpenAI may soon open a hardware store",
       "title_vi": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng"
-    },
-    {
-      "title": "Noel dưới con mắt của ChatGPT",
-      "link": "https://genk.vn/noel-duoi-con-mat-cua-chatgpt-165261225120210548.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-25 12:30",
-      "summary": "Người ta đi chơi Giáng sinh với “gấu”, còn tôi dắt ChatGPT đi dạo. Cũng ngắm một Nhà thờ Đức Bà, vậy mà anh bạn này lại nhìn ra bao nhiêu thứ tôi bỏ qua ngay trước mắt.",
-      "title_en": "Christmas through the eyes of ChatGPT",
-      "title_vi": "Noel dưới con mắt của ChatGPT"
-    },
-    {
-      "title": "Rộ trào lưu dùng ChatGPT tạo ảnh với linh vật",
-      "link": "https://dantri.com.vn/cong-nghe/ro-trao-luu-dung-chatgpt-tao-anh-voi-linh-vat-20261224125705308.htm",
-      "source": "Dân trí",
-      "lang": "vi",
-      "pub_date": "2026-12-25 06:49",
-      "summary": "(Dân trí) - Chỉ với một bức ảnh chân dung và câu lệnh đơn giản, người dùng có thể nhờ ChatGPT tìm ra loài động vật có nét tương đồng với mình và tạo bộ ảnh thời trang độc đáo.",
-      "title_en": "Trend of using ChatGPT to create mascot images surges",
-      "title_vi": "Rộ trào lưu dùng ChatGPT tạo ảnh với linh vật"
     }
   ],
   "product": [
     {
-      "title": "VNPT bất ngờ ra mắt laptop AI",
-      "link": "https://dantri.com.vn/cong-nghe/vnpt-bat-ngo-ra-mat-laptop-ai-20261225011220129.htm",
-      "source": "Dân trí",
+      "title": "VNPT ra mắt AI Laptop do kỹ sư Việt phát triển: Xử lý dữ liệu ngay trên máy, đi máy bay hay mất mạng vẫn dùng được AI",
+      "link": "https://genk.vn/vnpt-ra-mat-ai-laptop-do-ky-su-viet-phat-trien-xu-ly-du-lieu-ngay-tren-may-di-may-bay-hay-mat-mang-van-dung-duoc-ai-16526122614574044.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-25 06:46",
-      "summary": "(Dân trí) - VNPT ra mắt AI Laptop có khả năng xử lý trí tuệ nhân tạo trực tiếp trên thiết bị, tích hợp ba lớp bảo mật và hỗ trợ người dùng làm việc ngay cả khi không có Internet.",
-      "title_en": "VNPT unexpectedly launches AI laptop",
-      "title_vi": "VNPT bất ngờ ra mắt laptop AI"
+      "pub_date": "2026-12-26 14:57",
+      "summary": "Không còn phụ thuộc Internet hay đám mây, VNPT vừa ra mắt mẫu AI Laptop do kỹ sư Việt tự chủ từ phần cứng đến ứng dụng. Nhờ xử lý dữ liệu trực tiếp trên máy, người dùng vẫn vận hành mượt mà các tính n",
+      "title_en": "VNPT launches AI Laptop developed by Vietnamese engineers: processes data on-device, works offline on flights or without internet",
+      "title_vi": "VNPT ra mắt AI Laptop do kỹ sư Việt phát triển: Xử lý dữ liệu ngay trên máy, đi máy bay hay mất mạng vẫn dùng được AI"
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "source": "Hacker News",
       "lang": "en",
-      "pub_date": "2026-12-24 22:00",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "title_en": "Popular to-do app Things now works with ChatGPT and Claude",
-      "title_vi": "Ứng dụng việc cần làm phổ biến Things nay hoạt động với ChatGPT và Claude"
+      "pub_date": "2026-12-26 11:47",
+      "summary": "Article URL: https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers Comments URL: https://news.ycombinator.com/item?id=51057520 Points: 21 # Comments: 13",
+      "title_en": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "title_vi": "Bầu trời đêm sẽ thay đổi đáng kể nếu SpaceX phóng 1 triệu trung tâm dữ liệu AI"
     }
   ],
   "funding": [],
   "research": [
     {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-24 17:50",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they were",
-      "title_en": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "title_vi": "OpenAI tiếp tục thử nghiệm mô hình từng làm thơ và tổ chức đám cưới"
+      "pub_date": "2026-12-27 01:25",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title_vi": "Nghiên cứu phát hiện chatbot AI từ bỏ tư vấn y tế an toàn khi người dùng phản đối"
     }
   ],
   "industry": [
     {
-      "title": "Doanh nghiệp Việt đã thôi hỏi AI có quan trọng không",
-      "link": "https://genk.vn/doanh-nghiep-viet-da-thoi-hoi-ai-co-quan-trong-khong-165261224121413459.chn",
-      "source": "GenK",
+      "title": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?",
+      "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm",
+      "source": "Tuổi Trẻ",
       "lang": "vi",
-      "pub_date": "2026-12-25 16:00",
-      "summary": "Vừa được vinh danh Top 5 Giải pháp đổi mới sáng tạo phục vụ doanh nghiệp tại Better Choice Awards 2026, UOB FinLab ghi nhận rằng khoảng cách lớn nhất của doanh nghiệp Việt với AI nằm ở một bước rất đờ",
-      "title_en": "Vietnamese businesses have stopped asking if AI matters",
-      "title_vi": "Doanh nghiệp Việt đã thôi hỏi AI có quan trọng không"
+      "pub_date": "2026-12-26 19:37",
+      "summary": "Năm 2027 được dự báo sẽ chứng kiến sự phát triển mạnh mẽ của mô hình doanh nghiệp một người (One-Person Company - OPC) nhờ sự hỗ trợ của AI.",
+      "title_en": "By 2027, can one person run an entire business with AI?",
+      "title_vi": "Năm 2027, một người có thể vận hành cả doanh nghiệp nhờ AI?"
     }
   ],
   "other": [
     {
-      "title": "Samsung AI Assistant giúp giáo viên xây dựng những bài học hấp dẫn và dễ tiếp cận hơn",
-      "link": "https://genk.vn/samsung-ai-assistant-giup-giao-vien-xay-dung-nhung-bai-hoc-hap-dan-va-de-tiep-can-hon-165261226091357061.chn",
+      "title": "Bill Gates cảnh báo AI sẽ khiến nhân viên văn phòng mất việc trong 4 năm tới",
+      "link": "https://genk.vn/bill-gates-canh-bao-ai-se-khien-nhan-vien-van-phong-mat-viec-trong-4-nam-toi-16526122708322634.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-26 09:13",
-      "summary": "Live Transcript, Circle to Search, AI Quiz và My Lessons là bốn tính năng của Samsung AI Assistant đi cùng giáo viên ở mọi giai đoạn của bài học, ngay trên màn hình tương tác trong lớp.",
-      "title_en": "Samsung AI Assistant helps teachers create engaging and accessible lessons",
-      "title_vi": "Samsung AI Assistant giúp giáo viên xây dựng những bài học hấp dẫn và dễ tiếp cận hơn"
+      "pub_date": "2026-12-27 08:32",
+      "summary": "Tỷ phú Bill Gates dự báo trí tuệ nhân tạo (AI) sẽ làm gián đoạn mạnh mẽ thị trường lao động văn phòng trong vòng 4 năm tới, đặc biệt là nhóm nhân sự trẻ ở các vị trí sơ cấp và trung cấp.",
+      "title_en": "Bill Gates warns AI will make office workers jobless within 4 years",
+      "title_vi": "Bill Gates cảnh báo AI sẽ khiến nhân viên văn phòng mất việc trong 4 năm tới"
     },
     {
-      "title": "Định hình tương lai AI với trọng tâm là niềm tin của người tiêu dùng",
-      "link": "https://genk.vn/dinh-hinh-tuong-lai-ai-voi-trong-tam-la-niem-tin-cua-nguoi-tieu-dung-165261226083324779.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-26 09:00",
-      "summary": "Bài viết của ông CU Kim, Chủ tịch kiêm CEO Samsung Electronics khu vực Đông Nam Á và Châu Đại Dương.",
-      "title_en": "Shaping the future of AI with a focus on consumer trust",
-      "title_vi": "Định hình tương lai AI với trọng tâm là niềm tin của người tiêu dùng"
-    },
-    {
-      "title": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán",
-      "link": "https://genk.vn/lap-trinh-vien-dua-ai-vao-may-tinh-casio-nhung-chatbot-chi-biet-chui-nguoi-dung-va-tu-choi-giai-toan-165261225174745186.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-26 08:25",
-      "summary": "Một lập trình viên đã đưa chatbot AI lên máy tính Casio đời cũ, nhưng thay vì giúp giải bài tập, nó lại có tính cách cộc cằn, thích xúc phạm người dùng và thường xuyên từ chối trả lời.",
-      "title_en": "Programmer puts AI into Casio calculator, but chatbot only curses users and refuses to solve math",
-      "title_vi": "Lập trình viên đưa AI vào máy tính Casio, nhưng chatbot chỉ biết chửi người dùng và từ chối giải toán"
-    },
-    {
-      "title": "Thế giới rót nghìn tỷ USD vào AI, nhưng khảo sát mới hé lộ phản ứng bất ngờ từ người trẻ",
-      "link": "https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-26 08:19",
-      "summary": "Trong khi tổng vốn đầu tư toàn cầu cho trí tuệ nhân tạo năm 2026 được dự báo vượt mốc 1.000 tỷ USD (khoảng 25,4 triệu tỷ đồng), một khảo sát quy mô lớn tại Mỹ lại cho thấy người dân - đặc biệt là nhóm",
-      "title_en": "World pours trillions of dollars into AI, but new survey reveals surprising reaction from young people",
-      "title_vi": "Thế giới rót nghìn tỷ USD vào AI, nhưng khảo sát mới hé lộ phản ứng bất ngờ từ người trẻ"
-    },
-    {
-      "title": "Tác giả robot \"nữ cảnh sát AI\": Chỉ có một tuần để làm ngoại hình",
-      "link": "https://dantri.com.vn/cong-nghe/tac-gia-robot-nu-canh-sat-ai-chi-co-mot-tuan-de-lam-ngoai-hinh-20261225175818715.htm",
+      "title": "Sinh viên ngành bán dẫn đối mặt nguy cơ khó tìm việc vì AI",
+      "link": "https://dantri.com.vn/cong-nghe/sinh-vien-nganh-ban-dan-doi-mat-nguy-co-kho-tim-viec-vi-ai-20261226141552219.htm",
       "source": "Dân trí",
       "lang": "vi",
-      "pub_date": "2026-12-26 07:18",
-      "summary": "(Dân trí) - Robot AI tạo hình nữ cảnh sát tại Ninh Bình là kết quả của quá trình nghiên cứu, phát triển kéo dài khoảng 3 tháng trên nền tảng công nghệ doanh nghiệp đã làm chủ từ trước.",
-      "title_en": "Author of robot \"AI policewoman\": Only one week to make appearance",
-      "title_vi": "Tác giả robot \"nữ cảnh sát AI\": Chỉ có một tuần để làm ngoại hình"
+      "pub_date": "2026-12-27 07:05",
+      "summary": "(Dân trí) - Trong khi Việt Nam thiếu hụt chuyên gia bán dẫn giàu kinh nghiệm, sinh viên mới tốt nghiệp lại đối mặt với nguy cơ khó tìm việc khi AI đang dần đảm nhiệm những công việc kỹ thuật cơ bản.",
+      "title_en": "Semiconductor students face risk of unemployment due to AI",
+      "title_vi": "Sinh viên ngành bán dẫn đối mặt nguy cơ khó tìm việc vì AI"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "title": "US bill would require identity checks to download certain AI models",
+      "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-27 06:38",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 73 # Comment",
+      "title_en": "US bill would require identity checks to download certain AI models",
+      "title_vi": "Dự luật Mỹ yêu cầu kiểm tra danh tính để tải một số mô hình AI nhất định"
+    },
+    {
+      "title": "Can AI do your taxes? Not quite yet",
+      "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-27 05:49",
+      "summary": "Article URL: https://blog.colelabs.dev/posts/irs-solving-part1/ Comments URL: https://news.ycombinator.com/item?id=51067754 Points: 24 # Comments: 53",
+      "title_en": "Can AI do your taxes? Not quite yet",
+      "title_vi": "AI có thể khai thuế cho bạn không? Chưa hẳn đâu"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-26 06:25",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i",
-      "title_en": "2026 was the year AI pace-quitting became a thing",
-      "title_vi": "Năm 2026 là năm AI pace-quitting trở thành hiện tượng"
+      "pub_date": "2026-12-27 04:30",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_vi": "Các vụ tấn công tiền mã hóa của Triều Tiên được cho là sử dụng AI và kỹ thuật xã hội"
     },
     {
-      "title": "VNPT AI chia sẻ công nghệ, thúc đẩy phát triển AI có chủ quyền",
-      "link": "https://genk.vn/vnpt-ai-chia-se-cong-nghe-thuc-day-phat-trien-ai-co-chu-quyen-165261225170423736.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-25 19:30",
-      "summary": "Thông qua VNPT AI Hackathon 2026, VNPT AI đưa hệ sinh thái công nghệ AI có chủ quyền do đơn vị nghiên cứu và phát triển đến với cộng đồng, tạo điều kiện để các tài năng công nghệ Việt xây dựng những g",
-      "title_en": "VNPT AI shares technology, promotes sovereign AI development",
-      "title_vi": "VNPT AI chia sẻ công nghệ, thúc đẩy phát triển AI có chủ quyền"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
+      "title": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "link": "https://news.ycombinator.com/item?id=51066065",
+      "source": "Hacker News",
       "lang": "en",
-      "pub_date": "2026-12-25 19:00",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted",
-      "title_en": "Jensen Huang and the dark side of the founder myth",
-      "title_vi": "Jensen Huang và mặt tối của huyền thoại người sáng lập"
+      "pub_date": "2026-12-27 03:14",
+      "summary": "Why do capitalist societies appear to be doing so little to prepare for the possibility of mass unemployment due to AI? Maybe this is actually a rational strategy? By waiting to see what happens, gove",
+      "title_en": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+      "title_vi": "Hỏi HN: Phớt lờ thảm họa việc làm do AI sắp tới có phải là chiến lược hợp lý?"
+    },
+    {
+      "title": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật",
+      "link": "https://vnexpress.net/ai-dao-lon-cuoc-choi-cua-gioi-san-loi-bao-mat-5159029.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-27 00:00",
+      "summary": "Cơn \"đại hồng thủy\" lỗ hổng do AI tạo ra đang đẩy cả thợ săn tiền thưởng lẫn đội ngũ bảo trì phần mềm vào vòng xoáy áp lực mới.",
+      "title_en": "AI upends the game for security bug hunters",
+      "title_vi": "AI đảo lộn cuộc chơi của giới săn lỗi bảo mật"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "lang": "en",
+      "pub_date": "2026-12-26 23:19",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 783 # Comments: 330",
+      "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title_vi": "AI tiên tiến xuất hiện trong các mô hình mở cỡ laptop sau khoảng 11 tháng"
     }
   ]
 }

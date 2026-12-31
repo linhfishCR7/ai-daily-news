@@ -1,40 +1,81 @@
 {
   "headline": [
     {
+      "title": "SpaceX bị cáo buộc bí mật dùng AI Claude để huấn luyện Grok",
+      "link": "https://dantri.com.vn/cong-nghe/spacex-bi-cao-buoc-bi-mat-dung-ai-claude-de-huan-luyen-grok-20261231002813713.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-31 07:10",
+      "summary": "(Dân trí) - Các kỹ sư SpaceX bị cáo buộc bí mật sử dụng mô hình trí tuệ nhân tạo Claude của Anthropic để huấn luyện chatbot Grok. SpaceX đã lập tức cắt quyền truy cập các công cụ AI của công ty đối vớ",
+      "title_en": "SpaceX accused of secretly using AI Claude to train Grok",
+      "title_vi": "SpaceX bị cáo buộc bí mật dùng AI Claude để huấn luyện Grok"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-30 21:28",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Finan",
+      "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title_vi": "Vi phạm mã AI Gemini của Google đang bị FBI điều tra"
+    },
+    {
+      "title": "GPT-6.3 đấu cờ với Claude Fable 5.2 ở mức suy luận tối đa: cái kết bất ngờ sau 3 tiếng thi đấu",
+      "link": "https://genk.vn/gpt-63-dau-co-voi-claude-fable-52-o-muc-suy-luan-toi-da-cai-ket-bat-ngo-sau-3-tieng-thi-dau-165261230134952921.chn",
+      "source": "GenK",
+      "lang": "vi",
+      "pub_date": "2026-12-30 14:36",
+      "summary": "Hai mô hình AI mạnh nhất của OpenAI và Anthropic bước vào một ván cờ vua kéo dài hơn 3 giờ đồng hồ ở chế độ suy luận cao nhất và chiến thắng cuối cùng đã đến đầy bất ngờ.",
+      "title_en": "GPT-6.3 plays chess with Claude Fable 5.2 at maximum inference: unexpected ending after 3 hours of competition",
+      "title_vi": "GPT-6.3 đấu cờ với Claude Fable 5.2 ở mức suy luận tối đa: cái kết bất ngờ sau 3 tiếng thi đấu"
+    }
+  ],
+  "product": [
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-30 18:00",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera C",
+      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "title_vi": "Google lại loại bỏ một tính năng AI trên Pixel mà họ đã quảng cáo khi ra mắt"
+    }
+  ],
+  "funding": [],
+  "research": [],
+  "industry": [
+    {
+      "title": "Ứng dụng robot, AI, Trung Quốc vượt 200 tỷ bưu kiện",
+      "link": "https://vnexpress.net/ung-dung-robot-ai-trung-quoc-vuot-200-ty-buu-kien-5161159.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-31 00:00",
+      "summary": "Ngành chuyển phát nhanh Trung Quốc lột xác từ kênh giao nhận thông thường thành chuỗi cung ứng tự động hóa khép kín khi đưa robot AI và phương tiện không người lái vào vận hành.",
+      "title_en": "Applying robotics, AI, China surpasses 200 billion parcels",
+      "title_vi": "Ứng dụng robot, AI, Trung Quốc vượt 200 tỷ bưu kiện"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "lang": "en",
+      "pub_date": "2026-12-30 20:00",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support",
+      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title_vi": "Nvidia tài trợ cho sự bùng nổ các công ty AI — giờ đây có thể bỏ rơi họ"
+    },
+    {
       "title": "Ứng dụng Claude bị phát hiện âm thầm quét hệ thống trên PC người dùng",
       "link": "https://thanhnien.vn/ung-dung-claude-bi-phat-hien-am-tham-quet-he-thong-tren-pc-nguoi-dung-185261229163053638.htm",
       "source": "Thanh Niên",
       "lang": "vi",
       "pub_date": "2026-12-30 08:57",
       "summary": "Anthropic thừa nhận Claude Desktop từng âm thầm thử nghiệm chống lạm dụng và hiện đã tắt, sau khi bị phát hiện thu thập nhiều dữ liệu.",
-      "title_en": "Claude app discovered quietly scanning systems on user PCs",
+      "title_en": "Claude app caught secretly scanning systems on users' PCs",
       "title_vi": "Ứng dụng Claude bị phát hiện âm thầm quét hệ thống trên PC người dùng"
     },
-    {
-      "title": "Anthropic âm thầm kiểm tra máy tính người dùng Claude Desktop",
-      "link": "https://genk.vn/anthropic-am-tham-kiem-tra-may-tinh-nguoi-dung-claude-desktop-165261230080713113.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-30 08:46",
-      "summary": "VTC News -Anthropic thừa nhận âm thầm thử nghiệm công cụ kiểm tra thiết bị trên một số tài khoản Claude Desktop để chống gian lận, gây lo ngại về quyền riêng tư.",
-      "title_en": "Anthropic quietly checks Claude Desktop users' computers",
-      "title_vi": "Anthropic âm thầm kiểm tra máy tính người dùng Claude Desktop"
-    },
-    {
-      "title": "ChatGPT, Gemini và Claude bị cảnh báo vì sẵn sàng thay đổi cả lời khuyên y tế khẩn cấp",
-      "link": "https://genk.vn/chatgpt-gemini-va-claude-bi-canh-bao-vi-san-sang-thay-doi-ca-loi-khuyen-y-te-khan-cap-165261230071732369.chn",
-      "source": "GenK",
-      "lang": "vi",
-      "pub_date": "2026-12-30 08:30",
-      "summary": "Thử nghiệm với nhiều mô hình AI cho thấy chatbot có thể rút lại những khuyến nghị y tế an toàn chỉ sau vài lần người dùng phản đối, làm dấy lên lo ngại về độ tin cậy của công nghệ trong lĩnh vực chăm ",
-      "title_en": "ChatGPT, Gemini and Claude warned for being ready to change even urgent medical advice",
-      "title_vi": "ChatGPT, Gemini và Claude bị cảnh báo vì sẵn sàng thay đổi cả lời khuyên y tế khẩn cấp"
-    }
-  ],
-  "product": [],
-  "funding": [],
-  "research": [],
-  "industry": [
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
@@ -43,129 +84,89 @@
       "pub_date": "2026-12-29 23:05",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "title_vi": "Những khoản đầu tư lớn nhất của Nvidia vào các startup từ năm 2023, từ phòng thí nghiệm AI đến robot"
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-29 18:37",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198",
-      "title_en": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "title_vi": "Sony cập nhật chính sách quyền riêng tư PlayStation với các quy định AI mà người dùng không thể từ chối"
-    },
-    {
-      "title": "UK jobs being 'devoured' by AI",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "source": "Hacker News",
-      "lang": "en",
-      "pub_date": "2026-12-29 17:41",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed Comments URL: https://news.ycombinator.com/item?id=51101734 Points: 73 #",
-      "title_en": "UK jobs being 'devoured' by AI",
-      "title_vi": "Việc làm tại Anh đang bị AI 'nuốt chửng'"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "lang": "en",
-      "pub_date": "2026-12-28 22:13",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on S",
-      "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "title_vi": "Trump từ chối ký dự luật kiểm soát xuất khẩu AI chặt chẽ hơn — nhưng sẽ để nó trở thành luật"
-    },
-    {
-      "title": "Nvidia mở rộng kinh doanh ngoài lĩnh vực chip AI",
-      "link": "https://thanhnien.vn/nvidia-mo-rong-kinh-doanh-ngoai-linh-vuc-chip-ai-185261228172250793.htm",
-      "source": "Thanh Niên",
-      "lang": "vi",
-      "pub_date": "2026-12-28 19:37",
-      "summary": "Bên cạnh việc cung cấp chip, Nvidia đang tìm cách tham gia sâu hơn vào thị trường AI, nơi nhiều khách hàng của hãng đang cạnh tranh.",
-      "title_en": "Nvidia expands business beyond AI chips",
-      "title_vi": "Nvidia mở rộng kinh doanh ngoài lĩnh vực chip AI"
+      "title_vi": "Các khoản đầu tư mạo hiểm lớn nhất của Nvidia từ 2023, từ phòng thí nghiệm AI đến robot"
     }
   ],
   "other": [
     {
-      "title": "Ghé tiệm nước sâm hơn 50 tuổi đang hot ở Sài Gòn, nghe người trẻ kể chuyện chụp ảnh Tết thời AI",
-      "link": "https://genk.vn/ghe-tiem-nuoc-sam-hon-50-tuoi-dang-hot-o-sai-gon-nghe-nguoi-tre-ke-chuyen-chup-anh-tet-thoi-ai-165261229154810865.chn",
+      "title": "YouTuber Nhật Bản giao cả kênh cho 7 AI Agent tự làm, mang về 180.000 USD mỗi tháng: AI đang thay đổi cách sản xuất nội dung như thế nào?",
+      "link": "https://genk.vn/youtuber-nhat-ban-giao-ca-kenh-cho-7-ai-agent-tu-lam-mang-ve-180000-usd-moi-thang-ai-dang-thay-doi-cach-san-xuat-noi-dung-nhu-the-nao-165261231072107231.chn",
       "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-30 09:00",
-      "summary": "Người mang theo máy ảnh chuyên nghiệp, người chỉ cần một chiếc smartphone. Nhưng khi AI đã có thể tạo ra cả một bộ ảnh Tết mà chẳng cần bước chân ra khỏi nhà, điều gì khiến các bạn trẻ vẫn hào hứng rủ",
-      "title_en": "Visiting a 50-year-old sâm drink shop trending in Saigon, listening to young people talk about Tet photography in the AI era",
-      "title_vi": "Ghé tiệm nước sâm hơn 50 tuổi đang hot ở Sài Gòn, nghe người trẻ kể chuyện chụp ảnh Tết thời AI"
+      "pub_date": "2026-12-31 08:45",
+      "summary": "Từ săn xu hướng, viết kịch bản, dựng phim đến thiết kế hình đại diện và tối ưu SEO, mọi khâu từng đòi hỏi cả một ê kíp giờ có thể gom về một cho dây chuyền AI agent tự động làm việc. Câu chuyện đang l",
+      "title_en": "Japanese YouTuber hands entire channel to 7 autonomous AI Agents, earns $180,000 per month: How is AI changing content production?",
+      "title_vi": "YouTuber Nhật Bản giao cả kênh cho 7 AI Agent tự làm, mang về 180.000 USD mỗi tháng: AI đang thay đổi cách sản xuất nội dung như thế nào?"
     },
     {
-      "title": "Bác sĩ dùng AI mổ nội soi, lấy u não qua đường mũi",
-      "link": "https://vnexpress.net/bac-si-dung-ai-mo-noi-soi-lay-u-nao-qua-duong-mui-5161209.html",
+      "title": "AI Mỹ, Trung Quốc trong cuộc đua thu hút người dùng Việt",
+      "link": "https://vnexpress.net/ai-my-trung-quoc-trong-cuoc-dua-thu-hut-nguoi-dung-viet-5161131.html",
       "source": "VnExpress",
       "lang": "vi",
-      "pub_date": "2026-12-30 08:00",
-      "summary": "Ông Hoàng, 63 tuổi, tái phát u não lần ba, sẹo - xơ dính gây \"mù\" phẫu trường, được bác sĩ Bệnh viện Tâm Anh dùng hệ thống nội soi với AI dẫn đường, lấy trọn khối u qua đường mũi.",
-      "title_en": "Doctors use AI for endoscopic surgery, removing brain tumor through the nose",
-      "title_vi": "Bác sĩ dùng AI mổ nội soi, lấy u não qua đường mũi"
+      "pub_date": "2026-12-31 05:00",
+      "summary": "Ứng dụng AI của Trung Quốc áp sát Mỹ về lượt tải tại Việt Nam năm 2026, nhưng gặp thách thức khi muốn người Việt chi tiền và dùng thường xuyên.",
+      "title_en": "US and Chinese AI in race to attract Vietnamese users",
+      "title_vi": "AI Mỹ, Trung Quốc trong cuộc đua thu hút người dùng Việt"
     },
     {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "source": "TechCrunch",
       "lang": "en",
-      "pub_date": "2026-12-30 07:02",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "title_vi": "Meta đã kể một câu chuyện tươi sáng về AI, nhưng trong nội bộ, giám đốc AI của họ lại vẽ nên một bức tranh khác"
+      "pub_date": "2026-12-30 22:27",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "title_en": "How to get the AI pop-ups in your Google Docs to go away",
+      "title_vi": "Làm thế nào để tắt các cửa sổ bật lên AI trong Google Docs"
     },
     {
-      "title": "Lý do AI khiến ổ cứng HDD khan hàng",
-      "link": "https://vnexpress.net/ly-do-ai-khien-o-cung-hdd-khan-hang-5161484.html",
-      "source": "VnExpress",
+      "title": "Nhìn lại 2026: Năm buồn của hàng loạt tên tuổi công nghệ lừng danh, bị AI thổi bay hàng trăm tỷ USD vốn hóa",
+      "link": "https://genk.vn/nhin-lai-2026-ai-bung-no-danh-do-hang-loat-ten-tuoi-cong-nghe-lung-danh-thoi-bay-hang-tram-ty-usd-von-hoa-165261230150143756.chn",
+      "source": "GenK",
       "lang": "vi",
-      "pub_date": "2026-12-30 07:00",
-      "summary": "Không chỉ chip nhớ RAM, SSD, cơn sốt AI khiến cả ổ cứng HDD - công nghệ ra đời từ 70 năm trước - cũng khan hàng và tăng giá nhiều lần.",
-      "title_en": "Why AI causes HDD shortage",
-      "title_vi": "Lý do AI khiến ổ cứng HDD khan hàng"
+      "pub_date": "2026-12-30 22:17",
+      "summary": "Dù đã xuất hiện từ vài năm trước, nhưng sự bùng nổ của hàng loạt công cụ AI tự động đã tạo nên một cơn sóng thần, cuốn phăng hàng loạt tên tuổi công nghệ đình đám đang đi theo mô hình kinh doanh truyề",
+      "title_en": "Looking back at 2026: A sad year for many renowned tech names, with AI wiping out hundreds of billions of dollars in market value",
+      "title_vi": "Nhìn lại 2026: Năm buồn của hàng loạt tên tuổi công nghệ lừng danh, bị AI thổi bay hàng trăm tỷ USD vốn hóa"
     },
     {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "pub_date": "2026-12-30 06:23",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "title_vi": "Chúng tôi đã đào bới, chúng tôi đã quấy rầy, chúng tôi đã công bố: những tin sốt dẻo yêu thích của năm 2026"
-    },
-    {
-      "title": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2RrYk5KUDdVRUFEcHF0eDZ0VEtOWDIwQW5aNEV2Zzg4SVc5Mm1lLWtaOUJMWFR1OGNhbDdnWDlWdVdzWkxNU0s1d2hQbkkzYm1XaGlKRVdTN3hETmE3UG9TRE0wc3ZrQnBBVTFrYzY4clZ6RkdnVXVEMWpTdDY2MnR2OWpCWTVtTE1YMGIyV1FWVXVPYVFaX3RkZ2ZwdjhvWTVDNDVBUEVPdzFxbnF5Y3p6Um1FblBVMlFBSUlGVHk2Ul9mdGpiU2U1NGdwQQ?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-30 06:15",
-      "summary": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours. VentureBeat",
-      "title_en": "An attacker copied Gemini 4 code from a Google test environment. Here are 3 security checks for yours.",
-      "title_vi": "Kẻ tấn công đã sao chép mã Gemini 4 từ môi trường thử nghiệm của Google. Đây là 3 biện pháp bảo mật cho bạn."
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "source": "The Verge",
       "lang": "en",
-      "pub_date": "2026-12-30 05:44",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities a",
-      "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "title_vi": "Giám đốc AI của Meta gọi con người là 'ngu ngốc' và dự đoán một xã hội hậu AI nơi con người không làm việc"
+      "pub_date": "2026-12-30 19:00",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to st",
+      "title_en": "The year AI hacked it all",
+      "title_vi": "Năm AI tấn công mọi thứ"
     },
     {
-      "title": "What AI agents can do without human approval",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
-      "source": "VentureBeat",
-      "lang": "en",
-      "pub_date": "2026-12-30 05:31",
-      "summary": "What AI agents can do without human approval VentureBeat",
-      "title_en": "What AI agents can do without human approval",
-      "title_vi": "Những gì tác nhân AI có thể làm mà không cần sự chấp thuận của con người"
+      "title": "Samsung muốn thay đổi trải nghiệm TV với Agentic AI",
+      "link": "https://vnexpress.net/samsung-muon-thay-doi-trai-nghiem-tv-voi-agentic-ai-5161942.html",
+      "source": "VnExpress",
+      "lang": "vi",
+      "pub_date": "2026-12-30 17:00",
+      "summary": "Samsung cho rằng AI tác nhân (Agentic AI) có thể đưa TV vượt khỏi vai trò thiết bị giải trí, thấu hiểu bối cảnh sinh hoạt và cá nhân hóa trải nghiệm của từng thành viên.",
+      "title_en": "Samsung wants to change TV experience with Agentic AI",
+      "title_vi": "Samsung muốn thay đổi trải nghiệm TV với Agentic AI"
+    },
+    {
+      "title": "AI tự xây mô hình học máy, giúp nhóm khoa học dẫn đầu cuộc thi vũ trụ học quốc tế",
+      "link": "https://tuoitre.vn/ai-tu-xay-mo-hinh-hoc-may-giup-nhom-khoa-hoc-dan-dau-cuoc-thi-vu-tru-hoc-quoc-te-100261230120501112.htm",
+      "source": "Tuổi Trẻ",
+      "lang": "vi",
+      "pub_date": "2026-12-30 15:39",
+      "summary": "Các tác nhân AI tự phát triển mô hình học máy phân tích hình ảnh thiên hà bị biến dạng bởi lực hấp dẫn, giúp nhóm nghiên cứu giành vị trí dẫn đầu một hạng mục cuộc thi quốc tế.",
+      "title_en": "AI builds machine learning models by itself, helping science team lead international cosmology competition",
+      "title_vi": "AI tự xây mô hình học máy, giúp nhóm khoa học dẫn đầu cuộc thi vũ trụ học quốc tế"
+    },
+    {
+      "title": "AI điều tiết giao thông, giảm ùn tắc tại các nút giao ở Đà Lạt",
+      "link": "https://dantri.com.vn/cong-nghe/ai-dieu-tiet-giao-thong-giam-un-tac-tai-cac-nut-giao-o-da-lat-20261230150420922.htm",
+      "source": "Dân trí",
+      "lang": "vi",
+      "pub_date": "2026-12-30 15:30",
+      "summary": "(Dân trí) - Hệ thống đèn tín hiệu giao thông tại một số nút giao ở Đà Lạt đang được thử nghiệm ứng dụng AI để phân tích lưu lượng phương tiện, tự điều chỉnh thời gian đèn xanh, đèn đỏ theo tình hình t",
+      "title_en": "AI regulates traffic, reduces congestion at intersections in Da Lat",
+      "title_vi": "AI điều tiết giao thông, giảm ùn tắc tại các nút giao ở Đà Lạt"
     }
   ]
 }
